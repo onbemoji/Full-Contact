@@ -2,8 +2,8 @@
 <html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=apple-mobile-web-app-capable content=yes><meta name=theme-color content="#101214"><title>Full Contact</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101214;color:#f7f5ec;font:16px system-ui}main{max-width:530px;margin:auto;padding:22px 18px 60px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}small,label,summary{font:bold 12px monospace;letter-spacing:1px;text-transform:uppercase;color:#bac1c5}strong,b{color:#dbff56}header{border-bottom:1px solid #363b40;padding-bottom:17px}i{font:italic 1000 22px Arial;letter-spacing:-1px}h1{font:italic 1000 clamp(36px,11vw,56px)/.98 Arial;letter-spacing:-2px;text-transform:uppercase;margin:12px 0;overflow-wrap:anywhere}section{background:linear-gradient(110deg,#262c30,transparent),repeating-linear-gradient(120deg,#22282b 0 12px,#292f32 12px 14px);padding:20px;margin:20px 0;border-left:4px solid #dbff56;border-radius:5px}p{color:#cbd1d3;line-height:1.5}input,select,button,textarea{width:100%;background:#212629;border:1px solid #383f43;border-radius:9px;color:white;font:500 16px system-ui;padding:13px;margin:7px 0 13px;min-width:0}textarea{height:180px;font:14px monospace}button,summary{cursor:pointer}button{font-weight:700;margin:5px 0}button:first-of-type.primary,.primary{background:#dbff56;color:#121509;border:none}button:active{transform:scale(.98)}details{margin-top:22px}summary{padding:13px 0}label{display:block;margin-top:6px}meter{width:100%;height:18px;accent-color:#dbff56}#warning{color:salmon}hr{border:0;border-top:1px solid #353a3c;margin:18px 0}
-nav{display:flex;gap:4px;position:sticky;top:0;background:#101214;padding:7px 0;z-index:2}nav button{font-size:14px;padding:12px 0}article{background:#1a1e21;border:1px solid #333b40;border-radius:13px;padding:15px;margin:12px 0;overflow-wrap:anywhere}h2{margin:8px 0}h1{font-size:36px}button:disabled{opacity:.48}button small{display:block;margin-top:5px}progress{width:100%;accent-color:#dbff56;height:9px}em{color:#ffac79}body{overflow-wrap:anywhere}section{margin-bottom:8px}</style>
-<main><header><i>FULL <b>CONTACT</b></i><small>Career / 0.4</small></header><div id="warning"></div><div id="app"></div><footer><button onclick="slots()">Save slots & backups</button><button onclick="updates(true)">Check for updates</button><p id="updates"></p></footer></main>
+nav{display:flex;gap:4px;position:sticky;top:0;background:#101214;padding:7px 0;z-index:2}nav button{font-size:14px;padding:12px 0}article{background:#1a1e21;border:1px solid #333b40;border-radius:13px;padding:15px;margin:12px 0;overflow-wrap:anywhere}h2{margin:8px 0}h1{font-size:36px}button:disabled{opacity:.48}button small{display:block;margin-top:5px}progress{width:100%;accent-color:#dbff56;height:9px}em{color:#ffac79}body{overflow-wrap:anywhere}section{margin-bottom:8px}header{position:sticky;top:0;background:#101214;z-index:4;padding:7px 0;gap:8px}main{padding-top:0}header button{width:44px;margin:0;padding:8px;font-size:21px}header small{font-size:10px}header i{font-size:20px}section{padding:15px;margin:14px 0}h1{font-size:30px;margin:8px 0}dialog{background:#14181b;border:1px solid #333c41;color:#f6f6ef;width:min(92vw,410px);border-radius:16px;padding:20px}dialog::backdrop{background:#050708ba}#drawer{margin:0 auto 0 0;border-radius:0;width:min(86vw,355px);max-height:none;height:100dvh;overflow:auto;padding-bottom:50px}#drawer[open]{animation:slide .18s ease-out}@keyframes slide{from{transform:translateX(-100%)}}#links button,.quote{text-align:left}#links button{margin:3px 0}button small{margin:0 0 5px;color:#c5d0d6}button.quote small{color:#dbff56}.row button{min-width:0}#guide small{color:#dbff56}h2{font-size:22px}details{margin-top:10px}input[type=range]{accent-color:#dbff56;padding:0}footer{margin-top:20px}#updates{color:#dbff56}button{touch-action:manipulation}</style>
+<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><small>Career / 0.5</small></header><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><button id=music onclick="music()">▶ Play music</button><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small>J.S. Bach · BWV 846 · Prelude<br>Bars 1–4 · BGA XIV, 1866 · loop</small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
 <script>
 const styles=['Boxing','Kickboxing','Muay Thai','Jiu-Jitsu','Wrestling','Capoeira','Judo','Sambo']
 const stock={promotion:'Motor City Combat',fighters:['Eli Mercer','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Tomas Silva'].map((name,i)=>({name,style:styles[i],rating:38+i*4}))}
@@ -70,9 +70,106 @@ if(!res.ok)throw Error()
 let version=(await res.text()).match(/Career \/ (\d+\.\d+)/)
 if(!version)throw Error()
 let [major,minor]=version[1].split('.').map(Number)
-if(major>0||minor>4){box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
-if(manual)box.textContent=minor===4?'Up to date · 0.4':'Site still serves '+version[1]
+if(major>0||minor>5){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
+if(manual)box.textContent=minor===5?'Up to date · 0.5':'Site still serves '+version[1]
 }catch{if(manual)box.textContent='Update check unavailable. Your game still works.'}
+}
+
+let audioCtx,track,gain,volume=.32
+async function music(){
+try{
+if(track){track.stop();track=null;$('music').textContent='▶ Play music';return}
+audioCtx??=new (window.AudioContext||window.webkitAudioContext)()
+await audioCtx.resume()
+if(track)return
+// J.S. Bach BWV 846, prelude bars 1–4, BGA XIV (1866). Loop, soft synthesized keys.
+let sr=24000,step=4500,buf=audioCtx.createBuffer(1,64*step,sr),data=buf.getChannelData(0)
+let bars=[[48,52,55,60,64],[48,50,57,62,65],[47,50,55,62,65],[48,52,55,60,64]]
+for(let k=0;k<64;k++){
+let idx=[0,1,2,3,4,2,3,4][k%8],pitch=bars[k>>4][idx],freq=440*2**((pitch-69)/12),len=idx<2?36000:15500
+for(let j=0;j<len;j++){
+let t=j/sr,a=2*Math.PI*freq*t
+data[(k*step+j)%data.length]+=.16*(Math.sin(a)+.24*Math.sin(2*a)+.09*Math.sin(3*a))*Math.min(1,j/180)*Math.exp(-t*3.8)*Math.min(1,(len-j)/3500)
+}}
+gain=audioCtx.createGain();gain.gain.value=volume;gain.connect(audioCtx.destination)
+track=audioCtx.createBufferSource();track.buffer=buf;track.loop=true;track.connect(gain);track.start()
+$('music').textContent='Ⅱ Stop music'
+}catch{$('music').textContent='Audio unavailable · retry'}
+}
+const pages=['Career','Training camp','Rankings','Fighter profile','Press room','Fight history']
+function menu(){
+if(playing){playing=false;clearTimeout(timer);draw()}
+let g=game
+$('links').innerHTML=(g?.phase==='home'?pages.map((s,i)=>btn(s,'go('+i+')',tab===i)).join(''):btn(g?'Resume event':'Fighter creation','closeMenu();if(game)draw()'))+btn('Save slots & backups','closeMenu();slots();scrollTo(0,0)')+btn('How to play','closeMenu();guide(0)')+btn('Check for updates','updates(true)')
+$('drawer').showModal()
+}
+function closeMenu(){$('drawer').close()}
+function go(i){closeMenu();tab=i;draw()}
+const lessons=[
+['Your first camp','Open Training camp. You have three sessions before every fight. Try Film study for a one-fight bonus or expand your main style for permanent upgrades. The primary style costs the least XP.'],
+['Pick an opponent','Return to Career and open Scout fighter. Compare reach, skills and traits. Accepting locks in your training. Win the amateur title to get paid offers.'],
+['Meet the press','Pick a response or skip. A bold prediction can win fans, but reporters remember a broken promise. See the full exchange in Press room.'],
+['Fight night','Choose a mode above the clock. Round by round is a good start. Pressure spends stamina faster. Conserve slows the pace. You’re in red on the left.'],
+['Keep your career','Open ☰ for rankings, fight history or five save slots. Your progress saves on this device. Use Download backup before changing phones.']]
+function guide(i){
+let d=$('guide')
+d.innerHTML='<small>Getting started · '+(i+1)+' / 5</small><progress max=5 value='+(i+1)+'></progress><h2>'+lessons[i][0]+'</h2><p>'+lessons[i][1]+'</p>'+ (i<4?btn('Next →','guide('+(i+1)+')',true):btn(game?.phase==='home'?'Open training camp':'Got it',"document.getElementById('guide').close();if(game?.phase==='home')go(1)",true))+(i?btn('Back','guide('+(i-1)+')'):'')+btn('Skip tutorial',"document.getElementById('guide').close()")
+if(!d.open)d.showModal()
+}
+function pressData(g){
+g.clips??=[];g.feuds??=[];g.mic??=0
+}
+function question(g){
+let post=g.phase==='interview',name=post?g.last:g.roster[g.target].name
+let n=g.history.length,former=g.feuds.find(x=>x.name===name),q
+if(post){
+if(g.promise04)q=g.result.includes('Decision')?['You promised a finish. What got in the way?','I underestimated their defense.','I said a lot to sell this one.','The third round changed my mind.','I owe the fans another round.']:['You called the finish. When did you see it coming?','We spotted it watching tape.','The second they signed.','I felt the pace change.','Somebody get my corner a raise.']
+else if(!g.rank)q=['The belt is yours. Who gets the first call?','My coaches. They earned it too.','Whoever thought I couldn’t do this.','The next contender.','My boss. I need Monday off.']
+else if(g.result.includes('Submission'))q=['How much time went into that submission?','Years of losing that position in practice.','I could do it again right now.','We saw the opening on film.','My teammates deserve an apology.']
+else if(g.result.includes('KO'))q=['What went through your mind at the stoppage?','I wanted to make sure they were okay.','The whole division just saw that.','I knew the referee was close.','I finally get to eat.']
+else q=['What were you thinking as the cards came in?','It was closer than I wanted.','There was only one winner.','I knew I had the last round.','I forgot how to breathe.']
+}else if(g.mic===1){
+q=g.tone===1?[name+' just laughed at your answer. Any prediction?','We’ll settle it respectfully.','I’m calling a finish.','I’ll win on the cards.','Ask me again in ten minutes.']:['Give us a prediction for the fans.','A hard fight for both of us.','I’m calling a finish.','I trust myself over the distance.','I predict a very loud corner.']
+}else if(g.mic===2){
+q=g.promise04?['Your opponent says you’re selling tickets. Still confident?','They’ve earned my respect.','Put the quote on the poster.','My coaches know what we saw.','Do I get a share of those tickets?']:['Last question. What do you want people to remember?','How we handled ourselves.','Who ran this division.','How I adjusted under pressure.','Hopefully my name this time.']
+}else if(g.rival||former?.heat>=20)q=['What’s still unresolved with '+name+'?','I respect what they bring.','They talk better than they fight.','I’ve watched our footage all week.','We should start charging for these meetings.']
+else if(!g.target||!g.rank)q=['Has the belt changed how you approach this one?','I’m grateful for the opportunity.','This division belongs to me.','Same work, longer night.','I cleared a spot on the shelf.']
+else if(g.result?.startsWith('L'))q=['What changed after the loss?','I listened to my corner.','Someone else pays for that tonight.','I rebuilt my game plan.','I stopped reading the comments.']
+else q=[
+['Why take this fight now?','I want to see where I stand.','I see an easy night.','It’s the matchup I needed.','I already told everyone to come.'],
+['What surprised you about '+name+' on film?','They’re patient under pressure.','How often people let them off the hook.','Their timing late in rounds.','How much footage my coach found.'],
+['What’s the mood in camp?','Everyone pulled their weight.','They’re asking me to take it easy.','We’ve been testing my weak spots.','Everyone’s tired of my playlist.'],
+['What does a win mean tonight?','Another step for the team.','A warning to everyone above me.','Proof the adjustments worked.','A much better ride home.']][n%4]
+if(!post&&g.mic===2&&!g.promise04){
+let pool=[q,['Your corner has been quiet this week. Why?','They’ve done the work already.','They know how this ends.','We kept camp private.','I used up the microphone budget.'],['The crowd seems split. Does that get to you?','They paid to be heard.','They’ll leave as fans.','I only listen for my corner.','I hope my family picked the right side.'],['What happens after the final bell?','We shake hands.','They find a new division.','I watch the film.','I’m finding a diner.']]
+q=pool[n%pool.length]
+}
+if(!post&&g.mic===1&&g.tone!==1&&n%2)q=['If the judges are watching closely, what will they see?','Two athletes who belong here.','I’m calling a finish.','Who controls the pace.','Hopefully they brought glasses.']
+if(post&&!g.promise04&&g.rival)q=['Is the rivalry settled now?','We’re even as far as I’m concerned.','I’d do it again tomorrow.','I learned something both times.','We should probably split the gate.']
+return {q,name,post}
+}
+function interview(g){
+let {q,name,post}=question(g)
+return (g.mic&&!post?'<small>'+esc(g.clips[0]?.detail||'')+'</small><hr>':'')+'<small>'+ (post?'In the cage':g.mic?'Press conference · '+g.mic+' / 2':'Pre-fight interview')+'</small><h2>'+esc(name)+'</h2>'+(g.mic&&!post?'<article><small>Opponent reaction</small><p>'+esc(g.reaction)+'</p></article>':'')+'<article><small>'+['Mara Bell / Fight Desk','Jon Park / Ringside','Luis Cruz / Late Card'][(g.history.length+g.mic)%3]+'</small><h2>'+esc(q[0])+'</h2></article>'+q.slice(1).map((s,i)=>'<button class=quote onclick="answer('+i+')"><small>'+['Respectful','Bold','Measured','Humorous'][i]+'</small>'+esc(s)+'</button>').join('')+btn(post?'Decline interview':'Skip to fight','skipPress()')
+}
+function skipPress(){
+let g=game;g.mic=0;tab=0
+if(g.phase==='interview'){g.phase='home';tab=0;draw()}else{g.phase='bout';g.energy=100+g.gas+(g.bg===0?12:0);g.enemy=100;g.rounds=[];launch();draw()}
+}
+function answer(i){
+let g=game,{q,name,post}=question(g),x=g.feuds.find(v=>v.name===name)
+if(!x){x={name,heat:0};g.feuds.push(x)}
+let fans=[10,45,15,35][i]*(g.stage+1),rep=[6,-2,3,1][i]
+x.heat=Math.max(0,x.heat+[-8,20,0,2][i]);g.heat=x.heat;g.respect+=rep;g.fans+=fans
+g.reaction=pick([['Respect goes both ways.','I’ll shake hands after.'],['Keep that same energy tonight.','You’ve been rehearsing that one.'],['We watched the tape too.','I’ve changed since that footage.'],['Save one for the ride home.','Okay, that was pretty good.']][i])
+g.clips.unshift({name,q:q[0],a:q[i+1],week:g.week,detail:'Fans +'+fans+' · Respect '+(rep>=0?'+':'')+rep+' · Heat '+x.heat})
+g.clips.length=Math.min(100,g.clips.length)
+if(g.mic===1&&i===1&&!post)g.promise04=true
+g.tone=i
+if(post||++g.mic===3)skipPress();else draw()
+}
+function newsroom(g){
+return '<h2>Press room</h2><div class=row><small>Fans <b>'+g.fans+'</b></small><small>Respect <b>'+g.respect+'</b></small></div><h3>Rivalries</h3>'+([...g.feuds].sort((a,b)=>b.heat-a.heat).slice(0,5).map(x=>'<p class=row>'+esc(x.name)+'<b>'+x.heat+' heat</b></p>').join('')||'Your first interview sets the tone.')+'<h3>On the record</h3>'+g.clips.map(c=>'<article><small>Week '+c.week+' / '+esc(c.name)+'</small><p>'+esc(c.q)+'</p><b>“'+esc(c.a)+'”</b><p>'+esc(c.detail)+'</p></article>').join('')
 }
 
 function setup(){
@@ -82,8 +179,8 @@ $('app').innerHTML=`<section><small>01 / Fighter creation</small><h1>Amateur<br>
 ${select("division","Division",["Welterweight","Lightweight","Middleweight","Heavyweight","Light heavyweight","Featherweight","Bantamweight","Flyweight"])}${select("origin","Background",["Track athlete · more stamina","Gym regular · extra XP","Local celebrity · more fans"])}
 ${select('mainStyle','Primary style',styles)}${select('second','Secondary style',['Specialist',...styles])}
 ${select('level','Difficulty',['Normal','Casual','Hard'])}
-<div id=genes></div>${select('world' ,'Universe',['Default','Randomized','Custom database'])}
-<button class="primary" onclick="start()">Sign amateur contract →</button>
+<details><summary>Genetics & rerolls</summary><div id=genes></div></details>${select('world' ,'Universe',['Default','Randomized','Custom database'])}
+<label><input type=checkbox checked id=teach style="width:auto"> Show quick tutorial</label><button class="primary" onclick="start()">Sign amateur contract →</button>
 <details id="editor"><summary>Edit or share world database</summary><p>Choose Custom database above to use your changes. Copy this JSON to share it or paste another roster here. Use 2–50 fighters, listed from first opponent to champion. Ratings run from 1 to 100.</p><textarea spellcheck=false id="db"></textarea><button onclick="$('db').select()">Select all for copying</button></details>`
 $('level').onchange=()=>roll(true);roll(true);$('db').value=JSON.stringify(stock,null,2);$('mainStyle').value='Jiu-Jitsu';$('second').value='Wrestling'
 $('world').onchange=()=>{$('editor').open=$('world').selectedIndex===2}
@@ -102,7 +199,7 @@ let a=$('mainStyle').value,b=$('second').value,n=$('fighter').value.trim(),d=$('
 if(!n||a===b)return alert('Enter a name and choose different styles or Specialist.')
 let cap=()=>d===1?100:(d===2?65:78)+Math.floor(Math.random()*(d===2?31:23))
 game={n,db,a,b,d,skills:styles.map(s=>({s,value:s===a?(b==='Specialist'?60:50):s===b?40:20,cap:cap(),cost:s===a?(b==='Specialist'?2:3):s===b?4:5})),w:0,l:0,xp:10,fans:0,respect:0,heat:0,history:[],phase:'camp'}
-init($('origin').selectedIndex,$('division').value);game.bio={...bio(),...draft,age,cm,reach,nation};draw()
+init($('origin').selectedIndex,$('division').value);game.bio={...bio(),...draft,age,cm,reach,nation};let teach=$('teach').checked;tab=0;draw();if(teach)guide(0)
 }
 const leagues=['Amateur','Great Lakes Pro','Continental MMA','Global Fight League']
 let tab=0
@@ -130,7 +227,7 @@ else return
 g.slots--;let pos=scrollY,opened=[...document.querySelectorAll('details')].map(x=>x.open);draw();document.querySelectorAll('details').forEach((x,i)=>x.open=!!opened[i]);scrollTo(0,pos)
 }
 function book(i){if(game.rest)return alert("Complete recovery before booking.")
-let g=game;g.target=i;g.phase='press';g.rival=g.roster[i].name===g.last;draw()
+let g=game;g.promise04=false;g.verdict='';g.mic=0;g.heat=g.feuds.find(v=>v.name===g.roster[i].name)?.heat||0;g.target=i;g.phase='press';g.rival=g.roster[i].name===g.last;draw()
 }
 function media(i){
 let g=game;g.heat=i===1?g.heat+20:Math.max(0,g.heat-8);g.respect+=i===0?5:0
@@ -223,6 +320,12 @@ if(g.wear>=220){g.bio.attr[5]=Math.max(1,g.bio.attr[5]-1);g.wear-=220}
 let med='Head / body / leg damage '+x.health[0].join(' / ')+' · Cuts '+x.cuts[0]+' · Recovery '+g.rest+' weeks'
 g.last=f.name;g.won=win;g.pay=pay;g.result=(w?win?'W':'L':'D')+' · '+method+' · R'+x.rows.length+' '+clock(r.time)+' vs '+f.name
 g.history.unshift(g.result);g.archive.unshift({result:g.result,seconds,w,stop,med,rows:x.rows})
+if(g.promise04){
+let kept=win&&stop
+g.verdict=kept?'Prediction kept · +150 fans / +8 respect':'Finish prediction missed · −5 respect'
+g.respect+=kept?8:-5;if(kept)g.fans+=150
+g.clips.unshift({name:g.last,q:g.result,a:'I’m calling a finish.',week:g.week,detail:g.verdict})
+}
 g.live=null
 if(w){
 if(g.stage){
@@ -266,9 +369,9 @@ else if(!x.mode)h+=btn('Simulate to finish','run(0)',true)
 else h+='<small>'+['','One round','','Up to four exchanges','One exchange'][x.mode]+'</small><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">'+plans.slice(0,g.b==='Specialist'?3:4).map((m,i)=>btn(m,'run('+i+')',i===0)).join('')+'</div>'
 return h+x.rows.flatMap(y=>y.log).slice(-5).reverse().map(l=>'<p>'+esc(l)+'</p>').join('')+'<details><summary>Live totals</summary>'+numbers(totals(x.rows))+'</details>'
 }
-function slots(){
+function slots(){tab=0;
 playing=false;clearTimeout(timer)
-$('app').innerHTML='<h2>Careers</h2>'+Array.from({length:5},(_,i)=>{
+$('app').innerHTML=btn('‹ Back','draw()')+'<h2>Careers</h2>'+Array.from({length:5},(_,i)=>{
 let a=JSON.parse(localStorage.getItem('fc4-'+i))
 return '<article><small>Slot '+(i+1)+'</small><h2>'+esc(a?.label||a?.n||'Empty')+'</h2>'+btn(a?'Continue':'Create fighter','choose('+i+')',key==='fc4-'+i)+(a?btn('Rename','renameSlot('+i+')')+btn('Download backup','backup('+i+')')+btn('Delete','removeSlot('+i+')'):'<label>Restore own backup<input type=file accept=".json" onchange="restore(this,'+i+')"></label>')+'</article>'}).join('')
 }
@@ -279,7 +382,7 @@ function backup(i){let a=document.createElement('a');a.href=URL.createObjectURL(
 async function restore(input,i){
 try{let s=await input.files[0].text(),a=JSON.parse(s,(k,v)=>{if(typeof v==='string'&&/[<>]/.test(v))throw Error();return v})
 if(!a.bio||!Array.isArray(a.archive)||a.skills?.length!==8||!a.roster||!a.history||!['home','bout','press','result','interview'].includes(a.phase))throw Error()
-localStorage.setItem('fc4-'+i,s);slots()}catch{alert('Choose a valid v0.4 backup.')}}
+localStorage.setItem('fc4-'+i,s);slots()}catch{alert('Choose a valid career backup.')}}
 
 function round(plan){
 let g=game,f=g.roster[g.target],r=g.rounds.length+1,N=g.stage&&(!g.rank||!g.target)?5:3
@@ -328,18 +431,21 @@ g.slots=3;g.film=g.gas=0;g.phase='result'
 draw()
 }
 function league(){return game.stage?leagues[game.stage]:game.db.promotion}
-function reply(i){let g=game;g.fans+=[40,180,85][i]*(1+g.stage);g.respect+=[10,-3,4][i];g.heat=i===1?g.heat+25:0;g.phase='home';draw()}
+function reply(i){let g=game;g.fans+=[40,180,85][i]*(1+g.stage);g.respect+=[10,-3,4][i];g.heat=i===1?g.heat+25:0;g.phase='home';tab=0;draw()}
 function draw(){
 let g=game;if(!g)return setup()
-populate(g);g.archive??=[];save()
+pressData(g);populate(g);g.archive??=[];save()
 let f=g.roster[g.target],title=g.rank?'#'+g.rank:'Champion'
 let h=`<section><small>${esc(league())} · Wk ${g.week}</small><h1>${esc(g.n)}</h1><b>${g.stage?g.w-g.aw:g.aw}–${g.stage?g.l-g.al:g.al} ${g.stage?'PRO':'AM'}</b> / ${g.division} / ${g.stage?title:g.rank+' wins to belt'}</section>`
 if(g.phase==='home'){
-h+='<nav>'+['Career','Camp','Ranks','Profile'].map((s,i)=>btn(s,'tab='+i+';draw()',tab===i)).join('')+'</nav>'
+if(tab)h=btn('‹ Career home','go(0)')+'<small>'+pages[tab]+' / '+esc(g.n)+'</small>'
+if(tab===4)h+=newsroom(g)
 if(!tab){
 h+='<div class=row><small>Fans <b>'+g.fans+'</b></small><small>Cash <b>$'+g.cash.toLocaleString()+'</b></small><small>Camp <b>'+g.slots+'/3</b></small></div>'
 if(g.rest)h+=btn('Medical hold · Recover '+g.rest+' weeks','game.week+=game.rest;game.rest=0;draw()',true)
-if(g.result)h+='<article>'+esc(g.result)+'</article>'
+h+='<div class=row>'+btn('Camp · '+g.xp+' XP','go(1)',!!g.slots)+btn('Rankings','go(2)')+'</div>'
+if(g.result)h+='<details><summary>Last fight · '+esc(g.result)+'</summary>'+btn('Full history','go(5)')+'</details>'
+if(g.clips.length)h+='<details><summary>Latest media · '+g.heat+' heat</summary><p>'+esc(g.clips[0].detail)+'</p>'+btn('Press room','go(4)')+'</details>'
 if(!g.rank&&g.stage<3)h+='<h2>Championship secured</h2>'+btn('Sign with '+leagues[g.stage+1]+' →','advance()',true)
 else{
 h+='<h2>'+(!g.rank?'Defend the world title':g.rank===1?'Title opportunity':'Fight offers')+'</h2><p>'+(g.stage?'Win to take their rank. A loss can cost you a spot.':'Win the amateur belt to unlock paid contracts.')+'</p>'
@@ -348,7 +454,7 @@ for(let i of new Set(choices)){
 let x=g.roster[i]
 h+='<article><small>'+(!i||!g.rank?'Championship':g.stage?'Rank '+i:'Amateur bout')+(x.name===g.last?' · Rematch':'')+'</small><h2>'+esc(x.name)+'</h2>'+x.style+' · '+x.rating+' OVR'+(g.stage?' · '+x.w+'–'+x.l:'')+'<p>'+ (ground(x.style)?'Grappling specialist':'Stand-up specialist')+' · '+(g.stage&&(!i||!g.rank)?5:3)+' rounds</p>'+scout(x)+btn('Accept fight →','book('+i+')',true)+'</article>'
 }
-if(g.slots)h+=btn('Train before booking · '+g.xp+' XP','tab=1;draw()')
+
 }}
 if(tab===1){
 h+='<h2>'+g.slots+' sessions left · '+g.xp+' XP</h2><p>Three sessions per bout. Skills are permanent. Cardio and film last one fight. Each fight earns '+(g.bg===1?10:7)+' XP.</p>'
@@ -363,18 +469,15 @@ h+='<h2>'+esc(league())+'</h2>'
 g.roster.forEach((x,i)=>h+='<article><small>'+(i?'#'+i:'Champion')+'</small> '+(x?esc(x.name)+'<br><small>'+x.style+' · '+x.rating+' OVR'+(g.stage?' · '+x.w+'–'+x.l:'')+'</small>'+scout(x):'<b>'+esc(g.n)+' · YOU</b>')+'</article>')
 h+='<h2>League news</h2>'+g.news.slice(0,8).map(s=>'<p>'+esc(s)+'</p>').join('')
 }
-if(tab===3){h+=career(g)+summary03(g)
+if(tab===5)h+=career(g)+'<h2>Fight history</h2>'+g.history.map((s,i)=>'<details><summary>'+esc(s)+'</summary>'+(g.archive[i]?report(g.archive[i])+'<p>'+esc(g.archive[i].med)+'</p>':g.bio.reports.find(z=>z.result===s)?.lines.map(esc).join('<br>')||'Only the result was recorded in this version.')+'</details>').join('')
+if(tab===3){h+=summary03(g)
 h+='<details><summary>Edit personal details</summary><label>Nationality<input id="homeCountry" maxlength="32" value="'+esc(g.bio.nation)+'"></label><label>Starting age<input id="newAge" type=number value="'+g.bio.age+'"></label><label>Height in cm<input id="newHeight" type=number value="'+g.bio.cm+'"></label><label>Reach in cm<input id="newReach" type=number value="'+g.bio.reach+'"></label>'+btn('Save details','editBio()')+'</details>'
-h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular · +3 XP per fight','Local celebrity · +90 fans per fight'][g.bg]+'<br>Respect '+g.respect+' · Heat '+g.heat+'<br>Amateur '+g.aw+'–'+g.al+' · Pro '+(g.w-g.aw)+'–'+(g.l-g.al)+'</p><h2>Trophy room</h2>'+g.belts.map(s=>'<article>★ '+esc(s)+'</article>').join('')+'World title defenses · '+g.def+'<h2>Fight history</h2>'+g.history.map((s,i)=>'<details><summary>'+esc(s)+'</summary>'+(g.archive[i]?report(g.archive[i])+'<p>'+esc(g.archive[i].med)+'</p>':g.bio.reports.find(z=>z.result===s)?.lines.map(esc).join('<br>')||'Only the result was recorded in this version.')+'</details>').join('')+btn('Retire and start over','resetCareer()')
+h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular · +3 XP per fight','Local celebrity · +90 fans per fight'][g.bg]+'<br>Respect '+g.respect+' · Heat '+g.heat+'<br>Amateur '+g.aw+'–'+g.al+' · Pro '+(g.w-g.aw)+'–'+(g.l-g.al)+'</p><h2>Trophy room</h2>'+g.belts.map(s=>'<article>★ '+esc(s)+'</article>').join('')+'World title defenses · '+g.def+btn('Retire and start over','resetCareer()')
 }
-}else if(g.phase==='press'){
-h+='<h2>Media day</h2><p>'+esc(f.name)+' · '+f.style+'</p><article>'+(g.rival?'What changes in the rematch?':!g.rank?'What keeps you hungry as champion?':!g.target?'What would this belt mean to you?':'How do you see this matchup playing out?')+'</article>'
-h+=btn(g.rival?'I studied every exchange.':'I respect the work they put in.','media(0)')+btn('They’re going to remember my name.','media(1)')+btn('I’ll let the performance speak.','media(2)')
-}else if(g.phase==='interview'){
-h+='<h2>Post-fight interview</h2><article>'+(!g.rank?'You have the belt. Who gets the credit?':g.hype?'You called it. Anything to add?':'What did you learn against '+esc(g.last)+'?')+'</article>'+btn('My corner deserves the credit.','reply(0)')+btn('Nobody here is on my level.','reply(1)')+btn('Detroit, that one was for you.','reply(2)')
- }else if(g.live){h+=arena(g,f)
+ }else if(['press','interview'].includes(g.phase)){h=interview(g)
+}else if(g.live){h=arena(g,f)
 }else if(g.phase==='result'&&g.archive[0]?.result===g.result){
-h+='<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
+h=(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
 }else{
 let done=g.phase==='result'
 h+='<h2>'+(done?esc(g.result):'Round '+(g.rounds.length+1)+' vs '+esc(f.name))+'</h2>'
@@ -392,7 +495,7 @@ let age=+$('newAge').value,cm=+$('newHeight').value,reach=+$('newReach').value,n
 if(![age,cm,reach].every(Number.isInteger)||age<18||age>50||cm<140||cm>230||reach<130||reach>250||!nation)return alert('Enter nationality, age 18–50, height 140–230 cm and reach 130–250 cm.')
 Object.assign(game.bio,{age,cm,reach,nation});draw()
 }
-function resetCareer(){if(confirm('Delete this v0.4 career?')){game=null;save();tab=0;setup()}}
+function resetCareer(){if(confirm('Delete this v0.5 career?')){game=null;save();tab=0;setup()}}
 try{if(key==='fc4-0'&&localStorage.getItem(key)===null){if(localStorage.getItem('full-contact-v3')!==null)game=JSON.parse(localStorage.getItem('full-contact-v3'));else if(localStorage.getItem('full-contact-v2')!==null)game=JSON.parse(localStorage.getItem('full-contact-v2'))
 else{game=JSON.parse(localStorage.getItem('full-contact-v1'));if(game)init()}}}catch{}
 draw()
