@@ -2,8 +2,8 @@
 <html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=apple-mobile-web-app-capable content=yes><meta name=theme-color content="#101214"><title>Full Contact</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:var(--base,#101214);color:#f7f5ec;font:16px system-ui}main{max-width:530px;margin:auto;padding:22px 18px 60px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}small,label,summary{font:bold 12px monospace;letter-spacing:1px;text-transform:uppercase;color:#bac1c5}strong,b{color:var(--accent,#dbff56)}header{border-bottom:1px solid #363b40;padding-bottom:17px}i{font:italic 1000 22px Arial;letter-spacing:-1px}h1{font:italic 1000 clamp(36px,11vw,56px)/.98 Arial;letter-spacing:-2px;text-transform:uppercase;margin:12px 0;overflow-wrap:anywhere}section{background:linear-gradient(110deg,var(--panel,#262c30),transparent),repeating-linear-gradient(120deg,#22282b 0 12px,#292f32 12px 14px);padding:20px;margin:20px 0;border-left:4px solid var(--accent,#dbff56);border-radius:5px}p{color:#cbd1d3;line-height:1.5}input,select,button,textarea{width:100%;background:#212629;border:1px solid #383f43;border-radius:9px;color:white;font:500 16px system-ui;padding:13px;margin:7px 0 13px;min-width:0}textarea{height:180px;font:14px monospace}button,summary{cursor:pointer}button{font-weight:700;margin:5px 0}button:first-of-type.primary,.primary{background:var(--accent,#dbff56);color:#121509;border:none}button:active{transform:scale(.98)}details{margin-top:22px}summary{padding:13px 0}label{display:block;margin-top:6px}meter{width:100%;height:18px;accent-color:var(--accent,#dbff56)}#warning{color:salmon}hr{border:0;border-top:1px solid #353a3c;margin:18px 0}
-nav{display:flex;gap:4px;position:sticky;top:0;background:var(--base,#101214);padding:7px 0;z-index:2}nav button{font-size:14px;padding:12px 0}article{background:#1a1e21;border:1px solid #333b40;border-radius:13px;padding:15px;margin:12px 0;overflow-wrap:anywhere}h2{margin:8px 0}h1{font-size:36px}button:disabled{opacity:.48}button small{display:block;margin-top:5px}progress{width:100%;accent-color:var(--accent,#dbff56);height:9px}em{color:#ffac79}body{overflow-wrap:anywhere}section{margin-bottom:8px}header{position:sticky;top:0;background:var(--base,#101214);z-index:4;padding:7px 0;gap:8px}main{padding-top:0}header button{width:44px;margin:0;padding:8px;font-size:21px}header small{font-size:10px}header i{font-size:20px}section{padding:15px;margin:14px 0}h1{font-size:30px;margin:8px 0}dialog{background:#14181b;border:1px solid #333c41;color:#f6f6ef;width:min(92vw,410px);border-radius:16px;padding:20px}dialog::backdrop{background:#050708ba}#drawer{margin:0 auto 0 0;border-radius:0;width:min(86vw,355px);max-height:none;height:100dvh;overflow:auto;padding-bottom:50px}#drawer[open]{animation:slide .18s ease-out}@keyframes slide{from{transform:translateX(-100%)}}#links button,.quote{text-align:left}#links button{margin:3px 0}button small{margin:0 0 5px;color:#c5d0d6}button.quote small{color:var(--accent,#dbff56)}.row button{min-width:0}#guide small{color:var(--accent,#dbff56)}h2{font-size:22px}details{margin-top:10px}input[type=range]{accent-color:var(--accent,#dbff56);padding:0}footer{margin-top:20px}#updates{color:var(--accent,#dbff56)}button{touch-action:manipulation}.grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}#drawer select{margin:4px 0}#drawer button{padding:10px}summary{line-height:1.5}</style>
-<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><small>Career / 0.6</small></header><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
+nav{display:flex;gap:4px;position:sticky;top:0;background:var(--base,#101214);padding:7px 0;z-index:2}nav button{font-size:14px;padding:12px 0}article{background:#1a1e21;border:1px solid #333b40;border-radius:13px;padding:15px;margin:12px 0;overflow-wrap:anywhere}h2{margin:8px 0}h1{font-size:36px}button:disabled{opacity:.48}button small{display:block;margin-top:5px}progress{width:100%;accent-color:var(--accent,#dbff56);height:9px}em{color:#ffac79}body{overflow-wrap:anywhere}section{margin-bottom:8px}header{position:sticky;top:0;background:var(--base,#101214);z-index:4;padding:7px 0;gap:8px}main{padding-top:0}header button{width:44px;margin:0;padding:8px;font-size:21px}header small{font-size:10px}header i{font-size:20px}section{padding:15px;margin:14px 0}h1{font-size:30px;margin:8px 0}dialog{background:#14181b;border:1px solid #333c41;color:#f6f6ef;width:min(92vw,410px);border-radius:16px;padding:20px}dialog::backdrop{background:#050708ba}#drawer{margin:0 auto 0 0;border-radius:0;width:min(86vw,355px);max-height:none;height:100dvh;overflow:auto;padding-bottom:50px}#drawer[open]{animation:slide .18s ease-out}@keyframes slide{from{transform:translateX(-100%)}}#links button,.quote{text-align:left}#links button{margin:3px 0}button small{margin:0 0 5px;color:#c5d0d6}button.quote small{color:var(--accent,#dbff56)}.row button{min-width:0}#guide small{color:var(--accent,#dbff56)}h2{font-size:22px}details{margin-top:10px}input[type=range]{accent-color:var(--accent,#dbff56);padding:0}footer{margin-top:20px}#updates{color:var(--accent,#dbff56)}button{touch-action:manipulation}.grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}#drawer select{margin:4px 0}#drawer button{padding:10px}summary{line-height:1.5}main{padding-bottom:105px}header i{font-size:19px}section{margin:12px 0}article{padding:14px}footer{display:none}#drawer .grid button{font-size:14px}.dock{position:fixed;inset:auto 0 0;margin:auto;max-width:530px;z-index:5;background:var(--base);padding:8px 10px calc(9px + env(safe-area-inset-bottom));border-top:1px solid #ffffff25}.dock button,.strip button{padding:13px 2px;margin:0;font-size:13px}.dock button:not(.primary){background:transparent;border:0;color:#bdc4cc}.strip{display:flex;gap:5px;margin:8px 0}.node span{display:block;color:#bbc3cb;font:12px system-ui;margin-top:6px}.tree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;text-align:center;padding:14px 0;border-block:2px solid #52626b;margin:14px 0}.tree>div{position:relative;min-width:0}.tree>div:before{content:'';position:absolute;top:22px;bottom:-15px;left:50%;width:2px;background:#52626b;z-index:-1}.tree .node{min-height:106px;font-size:13px;padding:8px 3px}.tree small{font-size:10px}.node:disabled{opacity:.76}.node.owned{border-color:var(--accent);color:var(--accent)}.node:not(:disabled){border-color:var(--accent)}.post .follow7{width:auto;padding:7px;font-size:12px}.post p{white-space:pre-wrap;line-height:1.45}#text7{height:90px}.actions{margin-top:10px}details summary{cursor:pointer}h2{font-size:21px}</style>
+<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><small>Career / 0.7</small></header><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
 <script>
 const styles=['Boxing','Kickboxing','Muay Thai','Jiu-Jitsu','Wrestling','Capoeira','Judo','Sambo']
 const stock={promotion:'Motor City Combat',fighters:['Eli Mercer','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Tomas Silva'].map((name,i)=>({name,style:styles[i],rating:38+i*4}))}
@@ -46,16 +46,139 @@ function bars(a){return stats.map((s,i)=>'<div class=row><small>'+s+'</small><b>
 function bonus(a,r){
 return (r===1&&a.plus.includes(perks[0])?5:0)+(r===1&&a.minus.includes(flaws[0])?-5:0)+(r>=3&&a.plus.includes(perks[2])?5:0)-(r>=3&&a.minus.includes(flaws[1])?6:0)-(r===1&&a.minus.includes(flaws[2])?4:0)
 }
-function drill(i,j){
-let g=game,a=g.bio,t=g.skills[i],cost=t?t.cost:3
-if(!g.slots||g.xp<cost)return alert("Check your remaining sessions and XP.")
-if(t){if(a.levels[i][j]>=5||t.value<30)return;a.levels[i][j]++}
-else {if(a.attr[j]>=a.ceil[j])return;a.attr[j]=Math.min(a.ceil[j],a.attr[j]+3)}
-g.slots--;g.xp-=cost;draw()
+let branch=-1,channel=0,selectedPost=-1,preview=-1
+const paths=[
+['Range finder','Check hook','Slip counter','Ring general'],
+['Distance control','Switch kick','Angle change','Tempo breaker'],
+['Long guard','Knees','Clinch escape','Clinch master'],
+['Back takes','Choke chains','Inversions','Submission artist'],
+['Cage control','Ride pressure','Wrestle-ups','Mat general'],
+['Rhythm change','Wheel kick','Transitions','Unpredictable'],
+['Grip control','Throw chains','Counterthrows','Throw specialist'],
+['Top pressure','Rolling attacks','Leg escapes','Transition expert']]
+function upgrade(g){
+g.master??=styles.map(()=>[false,false,false,false])
+g.social??={posts:[],num:0,week:g.week-3,seen:0}
+g.kit??={owned:[0,1,2,3],coins:120}
+let a=g.social
+if(!a.num){
+postFeed(g,'Fight Desk','Welcome to the circuit, '+g.n+'. Who should be first in line?',0,true)
+let f=g.roster[g.stage?Math.max(0,g.rank-1):g.rank-1]||g.roster.find(Boolean)
+if(f)postFeed(g,f.name,'Camp is wrapping up. I hear '+g.n+' wants a fight.',f.uid,true)
 }
-function camp(g){
-let a=g.bio
-return '<h2>Skill trees</h2><p>Reach 30 in a style to unlock drills. Each level improves control, finishing or defense. Drills cost one session.</p>'+g.skills.map((t,i)=>'<details><summary>'+t.s+' · '+t.value+' / '+t.cap+'</summary>'+btn('Train style +3 · '+t.cost+' XP','train('+i+')')+(t.value<30?'Drills locked until 30':moves[i].map((m,j)=>btn(m+' · '+a.levels[i][j]+'/5 <small>'+['Control','Finishing','Defense'][j]+' · '+t.cost+' XP</small>','drill('+i+','+j+')')).join(''))+'</details>').join('')+'<details><summary>Physical & mental · 3 XP each</summary>'+stats.map((s,i)=>btn(s+' +3 · '+a.attr[i]+'/'+a.ceil[i],'drill(8,'+i+')')).join('')+'</details>'
+for(let e of [...g.world.events].reverse())if(e.at>a.week){
+let t=e.results.find(y=>y.ids.some(z=>g.world.watch.includes(z)))||e.results[0]
+postFeed(g,'Fight Desk',e.city+' / '+e.league+' — '+t.text,0,false,t.ids)
+let fighter=roster(g,t.idx).find(f=>f?.uid===t.ids[0])
+if(fighter){let update=postFeed(g,fighter.name,pick(['Got it done in '+e.city+'. Who wants the next one?', 'That one was for everyone who stayed up to watch.', 'Back in the gym Monday. Still a lot to prove.', 'My corner called it perfectly tonight.'])+' '+fighter.w+'–'+fighter.l+'.',fighter.uid);let other=roster(g,t.idx).find(f=>f?.uid===t.ids[1]);if(other)update.replies.push([other.name,pick(['Good fight. I’ll see you again.','Run that back in my hometown.','Respect. You earned that one.'])])}
+}
+a.week=g.week
+if(g.history.length>(a.record??g.history.length)){
+postFeed(g,'Fight Desk',g.n+' · '+g.result,0,true)
+postFeed(g,pick(['MatSide','Detroit Fight Club','Round Six']),g.won?'Who do you want to see '+g.n+' fight next?':'What should '+g.n+' change for the next camp?',0,true)
+g.kit.coins+=25
+}
+a.record=g.history.length
+}
+function redraw(){let y=scrollY;draw();scrollTo(0,y)}
+function node(label,detail,code,disabled=false,owned=false){
+return '<button class="node '+(owned?'owned':'')+'" '+(disabled?'disabled':'')+' onclick="'+code+'">'+label+'<span>'+detail+'</span></button>'
+}
+function buySkill(i,j){
+let g=game,a=g.bio,t=g.skills[i],m=g.master[i],v=a.levels[i],price=t?.cost||3
+if(i===8){
+if(a.attr[j]>=a.ceil[j])return
+}else if(j===-1){
+if(t.value>=t.cap)return
+}else if(j<3){
+if(t.value<30||v[j]>=5)return
+}else if(j<6){
+if(m[j-3]||v[j-3]<3||t.value<45)return
+price+=2
+}else{
+if(m[3]||m.slice(0,3).filter(Boolean).length<2||t.value<60)return
+price+=5
+}
+if(g.xp<price)return
+g.xp-=price
+if(i===8)a.attr[j]=Math.min(a.ceil[j],a.attr[j]+3)
+else if(j===-1)t.value=Math.min(t.cap,t.value+4)
+else if(j<3)v[j]++
+else m[j-3]=true
+redraw()
+}
+function skillsPage(g){
+if(branch<0)branch=styles.indexOf(g.a)
+let i=branch,t=g.skills[i],v=g.bio.levels[i],m=g.master[i]
+let h='<div class=row><h2>Skills</h2><b>'+g.xp+' XP</b></div><small>Permanent upgrades · No camp sessions</small><select aria-label="Skill tree" onchange="branch=+this.value;draw()">'+[...styles,'Physical & mental'].map((s,k)=>'<option value="'+k+'" '+(k===i?'selected':'')+'>'+s+(k===8?'':' · '+g.skills[k].value+(s===g.a?' / Primary':s===g.b?' / Secondary':''))+'</option>').join('')+'</select>'
+if(i===8)return h+stats.map((s,j)=>node(s+' · '+g.bio.attr[j]+'/'+g.bio.ceil[j],g.bio.attr[j]>=g.bio.ceil[j]?'At cap':'+3 · 3 XP','buySkill(8,'+j+')',g.bio.attr[j]>=g.bio.ceil[j]||g.xp<3)).join('')
+let c=t.cost,n=m.slice(0,3).filter(Boolean).length,cap=t.value>=t.cap
+h+=node(t.s+' · '+t.value+'/'+t.cap,cap?'At cap':'Foundation +4 · '+c+' XP','buySkill('+i+',-1)',cap||g.xp<c)
+h+='<div class=tree>'+moves[i].map((s,j)=>{
+let locked=t.value<30,ready=v[j]>=3&&t.value>=45
+return '<div><small>'+['Control','Finish','Defense'][j]+'</small>'+node(s+' '+v[j]+'/5',locked?'Style 30':v[j]>=5?'Max':c+' XP','buySkill('+i+','+j+')',locked||g.xp<c||v[j]>=5,v[j]>0)+node(paths[i][j],m[j]?'✓ Learned':ready?(c+2)+' XP':'Style 45 · 3/5','buySkill('+i+','+(j+3)+')',!ready||m[j]||g.xp<c+2,m[j])+'</div>'
+}).join('')+'</div>'
+return h+node('★ '+paths[i][3],m[3]?'Mastered · +3 edge':n<2||t.value<60?'Style 60 · Learn two advanced nodes':(c+5)+' XP','buySkill('+i+',6)',n<2||t.value<60||m[3]||g.xp<c+5,m[3])+'<details><summary>How the tree works</summary><p>Each column leads to an advanced move. Reach 30 in the style to start. At 45, three ranks in a move unlock its advanced upgrade. Mastery requires two advanced moves and 60 in the style.</p><p>Advanced control adds 2 to your exchange advantage. Finish adds 4 percentage points to submission and knockdown conversions. Defense reduces incoming damage by 12%. Mastery adds 3 to exchange advantage. Use the selected style in a fight for full effects. Each other mastered style contributes 0.5 advantage.</p></details>'
+}
+function postFeed(g,author,body,uid=0,mention=false,ids=[],mine=false){
+body=body.replaceAll('<','‹').replaceAll('>','›');let a=g.social,p={id:++a.num,author,body,uid,ids,mention,mine,week:g.week,likes:mine?Math.floor(g.fans*.06):5+rand(180),replies:[]}
+a.posts.unshift(p);a.posts.length=Math.min(90,a.posts.length);return p
+}
+function friction(g,name,d){
+let f=g.feuds.find(x=>x.name===name)
+if(!f){f={name,heat:0};g.feuds.push(f)}
+f.heat=Math.max(0,f.heat+d);g.heat=f.heat
+}
+function sendPost(){
+let g=game,a=g.social,target=g.roster[+$('target7').value],val=$('text7').value.trim().slice(0,220)
+if(!val&&!target)return
+if(target){val='@'+target.name+' '+(val||'Let’s make this fight happen.');friction(g,target.name,10)}
+let p=postFeed(g,g.n,val,0,false,[],true)
+if(a.boost!==g.week){g.fans+=target?15:6;a.boost=g.week}
+p.replies.push(target?[target.name,pick(['Tell your manager to call mine.','You’re looking past the rest of the division.','I’ll see you at media day.'])]:['Row Three',pick(['See you at the next show!','Been here since the amateur days.','When’s the next fight?'])])
+channel=0;selectedPost=p.id;draw()
+}
+function trackFromFeed(id){
+let g=game,a=g.world.watch,j=a.indexOf(id)
+if(j<0)a.push(id);else a.splice(j,1)
+redraw()
+}
+function react(id,type){
+let g=game,p=g.social.posts.find(x=>x.id===id)
+if(!p)return
+if(type===0)p.liked=!p.liked
+if(type===1)selectedPost=selectedPost===id?-1:id
+if(type===2){
+let msg=$('response7').value.trim().slice(0,180)
+if(!msg)return
+p.replies.push([g.n,msg.replaceAll('<','‹').replaceAll('>','›')])
+if(!p.mine&&p.replies.length===1)p.replies.push([p.author,pick(['Appreciate you weighing in.','Let’s revisit this after fight night.'])])
+p.replies=p.replies.slice(-12)
+}
+if(type===3){if(p.shared)return;p.shared=true;postFeed(g,g.n,'Shared · '+p.author+' — '+p.body.slice(0,220),0,false,[],true);channel=0;draw();return}
+redraw()
+}
+function network(g){
+let a=g.social;a.seen=a.num;save()
+let posts=a.posts.filter(p=>[true,p.mention||p.replies.some(r=>r[0]===g.n),g.world.watch.includes(p.uid)||p.ids.some(x=>g.world.watch.includes(x)),p.mine][channel])
+return '<div class=row><h2>Ringside</h2><b>'+g.fans+' fans</b></div><small>Simulated social network · Career only</small><details><summary>＋ Post or call out a fighter</summary><textarea maxlength=220 id=text7 placeholder="What’s on your mind?"></textarea><select id=target7 aria-label="Call out"><option value="-1">Regular post</option>'+g.roster.map((f,i)=>f?'<option value="'+i+'">Call out '+esc(f.name)+'</option>':'').join('')+'</select>'+btn('Publish in game','sendPost()',true)+'</details><div class=strip>'+['Latest','Mentions','Following','Mine'].map((s,i)=>btn(s,'channel='+i+';draw()',i===channel)).join('')+'</div>'+(posts.map(p=>'<article class=post><div class=row><b>'+esc(p.author)+'</b>'+(Number.isInteger(p.uid)&&p.uid>0?'<button class=follow7 onclick="trackFromFeed('+p.uid+')">'+(g.world.watch.includes(p.uid)?'✓ Following':'+ Follow')+'</button>':'')+'<small>W'+p.week+'</small></div><p>'+esc(p.body)+'</p><div class=strip>'+btn((p.liked?'♥ ':'♡ ')+(p.likes+Number(!!p.liked)),'react('+p.id+',0)',p.liked)+btn('Reply '+p.replies.length,'react('+p.id+',1)')+(p.mine?'':btn(p.shared?'Shared':'Share','react('+p.id+',3)'))+'</div>'+(selectedPost===p.id?p.replies.map(r=>'<p><b>'+esc(r[0])+'</b> '+esc(r[1])+'</p>').join('')+'<input id=response7 aria-label="Your reply" placeholder="Reply…" maxlength=180>'+btn('Send reply','react('+p.id+',2)'):'')+'</article>').join('')||'<p>No posts yet. Follow fighters in World tour to see their future results.</p>')
+}
+const badges=['','✦','♛','⚡']
+function shop(g){
+let k=g.kit
+return '<div class=row><h2>Shop</h2><b>'+k.coins+' credits</b></div><small>Cosmetics only · No real payments</small><p>Earn 25 credits per fight. Everything you unlock stays in this career.</p>'+looks.map(([name,a,b,c],i)=>{
+let owned=k.owned.includes(i),active=(g.look||0)===i,price=100+(i-4)*25
+return '<section style="background:linear-gradient(125deg,'+b+','+c+');border-color:'+a+'"><small style="color:'+a+'">'+name+'</small><h2>'+badges[Math.max(0,i-3)]+' '+esc(g.n)+'</h2><small>'+esc(g.a)+' · '+esc(g.division)+'</small>'+(active?'<p>✓ Equipped</p>':owned?btn('Equip','equip('+i+')'):preview===i?btn('Confirm · '+price+' credits','equip('+i+')',true)+btn('Cancel','preview=-1;redraw()'):btn(price+' credits · '+(k.coins>=price?'Unlock':'Need '+(price-k.coins)+' more'),k.coins>=price?'preview='+i+';redraw()':''))+'</section>'
+}).join('')
+}
+function equip(i){
+let k=game.kit
+if(!k.owned.includes(i)){
+let price=100+(i-4)*25
+if(preview!==i||price>k.coins)return
+k.coins-=price;k.owned.push(i)
+}
+game.look=i;preview=-1;redraw()
 }
 function summary03(g){
 let a=g.bio
@@ -70,8 +193,8 @@ if(!res.ok)throw Error()
 let version=(await res.text()).match(/Career \/ (\d+\.\d+)/)
 if(!version)throw Error()
 let [major,minor]=version[1].split('.').map(Number)
-if(major>0||minor>6){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
-if(manual)box.textContent=minor===6?'Up to date · 0.6':'Site still serves '+version[1]
+if(major>0||minor>7){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
+if(manual)box.textContent=minor===7?'Up to date · 0.7':'Site still serves '+version[1]
 }catch{if(manual)box.textContent='Update check unavailable. Your game still works.'}
 }
 
@@ -265,7 +388,7 @@ h+='<h2>Prospect watch</h2>'+young.slice(0,8).map(f=>bioRow(g,f,-1)).join('')+'<
 return h
 }
 function waitWeek(){let g=game;g.week++;g.rest=Math.max(0,(g.rest||0)-1);draw()}
-const looks=[['Original','#dbff56','#101214','#262c30'],['Glacier','#79e5ff','#081421','#124462'],['Sunset','#ffac76','#1e111c','#62233c'],['Crown','#f7d376','#151321','#493968']]
+const looks=[['Original','#dbff56','#101214','#262c30'],['Glacier','#79e5ff','#081421','#124462'],['Sunset','#ffac76','#1e111c','#62233c'],['Crown','#f7d376','#151321','#493968'],['Aurora','#79ffd6','#091818','#155956'],['Royal','#ccb0ff','#110d26','#532e88'],['Afterburn','#ff9878','#211211','#943520']]
 function paint(i){
 let [name,a,b,c]=looks[i]||looks[0]
 document.documentElement.style.setProperty('--accent',a)
@@ -273,20 +396,17 @@ document.documentElement.style.setProperty('--base',b)
 document.documentElement.style.setProperty('--panel',c)
 document.querySelector('meta[name=theme-color]').content=b
 }
-function looksUI(g){
-return '<h2>Locker room</h2><p>Free preview · Try any look. Your record, ratings, training and opponents stay the same.</p>'+looks.map(([name,a,b,c],i)=>'<section style="background:linear-gradient(120deg,'+b+','+c+');border-color:'+a+'"><small style="color:'+a+'">'+name+'</small><h2>'+esc(g.n)+'</h2><small>'+esc(g.a)+' / '+esc(g.division)+'</small><button style="background:'+a+';color:#101214" onclick="game.look='+i+';draw()">'+((g.look||0)===i?'✓ Equipped':'Equip free')+'</button></section>').join('')
-}
-const pages=['Career','Training camp','Rankings','Fighter profile','Press room','Fight history','World tour','Locker room']
+const pages=['Career','Training camp','Rankings','Fighter profile','Press room','Fight history','World tour','Shop','Skills','Ringside']
 function menu(){
 if(playing){playing=false;clearTimeout(timer);draw()}
 let g=game
-$('links').innerHTML=(g?.phase==='home'?pages.map((s,i)=>btn(s,'go('+i+')',tab===i)).join(''):btn(g?'Resume event':'Fighter creation','closeMenu();if(game)draw()'))+btn('Save slots & backups','closeMenu();slots();scrollTo(0,0)')+btn('How to play','closeMenu();guide(0)')+btn('Check for updates','updates(true)')
+$('links').innerHTML=(g?.phase==='home'?'<div class=grid>'+pages.map((s,i)=>btn(s,'go('+i+')',tab===i)).join('')+'</div>':btn(g?'Resume event':'Fighter creation','closeMenu();if(game)draw()'))+btn('Save slots & backups','closeMenu();slots();scrollTo(0,0)')+btn('How to play','closeMenu();guide(0)')+btn('Check for updates','updates(true)')
 $('drawer').showModal()
 }
 function closeMenu(){$('drawer').close()}
-function go(i){closeMenu();tab=i;draw()}
+function go(i){closeMenu();tab=i;preview=-1;draw()}
 const lessons=[
-['Your first camp','Open Training camp. You have three sessions before every fight. Try Film study for a one-fight bonus or expand your main style for permanent upgrades. The primary style costs the least XP.'],
+['Your first camp','Open Training camp. You have three sessions before every fight. Use Film study for a one-fight bonus or a Technical session to earn XP. Skills cost XP only, even when camp is over.'],
 ['Pick an opponent','Return to Career and open Scout fighter. Compare reach, skills and traits. Accepting locks in your training. Win the amateur title to get paid offers.'],
 ['Meet the press','Pick a response or skip. A bold prediction can win fans, but reporters remember a broken promise. See the full exchange in Press room.'],
 ['Fight night','Choose a mode above the clock. Round by round is a good start. Pressure spends stamina faster. Conserve slows the pace. You’re in red on the left.'],
@@ -342,6 +462,7 @@ if(!x){x={name,heat:0};g.feuds.push(x)}
 let fans=[10,45,15,35][i]*(g.stage+1),rep=[6,-2,3,1][i]
 x.heat=Math.max(0,x.heat+[-8,20,0,2][i]);g.heat=x.heat;g.respect+=rep;g.fans+=fans
 g.reaction=pick([['Respect goes both ways.','I’ll shake hands after.'],['Keep that same energy tonight.','You’ve been rehearsing that one.'],['We watched the tape too.','I’ve changed since that footage.'],['Save one for the ride home.','Okay, that was pretty good.']][i])
+postFeed(g,'Fight Desk',g.n+' on '+name+' — “'+q[i+1]+'”',0,true)
 g.clips.unshift({name,q:q[0],a:q[i+1],week:g.week,detail:'Fans +'+fans+' · Respect '+(rep>=0?'+':'')+rep+' · Heat '+x.heat})
 g.clips.length=Math.min(100,g.clips.length)
 if(g.mic===1&&i===1&&!post)g.promise04=true
@@ -397,7 +518,7 @@ signUp(g)
 function train(i){
 let g=game,t=g.skills[i]
 if(!g.slots)return alert("Camp complete. Return to Career for your fight.")
-if(i>=0){if(t.value>=t.cap||g.xp<t.cost)return;g.xp-=t.cost;t.value=Math.min(t.cap,t.value+3)}
+if(i===-4)g.xp+=3
 else if(i===-1)g.gas+=12
 else if(i===-2)g.film+=3
 else if(i===-3&&g.cash>=500){g.cash-=500;g.xp+=8}
@@ -445,7 +566,8 @@ function score(s){return s[1]+s[0]*8+s[8]*2+s[10]*3+s[12]/24+s[3]*.2}
 function tick(plan){
 let g=game,x=g.live,f=g.roster[g.target],a=g.bio,b=f.scout03,r=x.rows.at(-1),n=x.rows.length
 let style=plan===3&&g.b!=='Specialist'?g.b:g.a,L=a.levels[styles.indexOf(style)],delta=i=>a.attr[i]-b.attr[i]
-let edge=(power(g,style)-f.rating)*.62+bonus(a,n)-bonus(b,n)+[0,5,-4,2][plan]+(g.energy-g.enemy)*.18+delta(0)*.07+delta(3)*.08+delta(4)*.06+L[0]+L[2]*.7+(x.pos==='Standing'?Math.max(-3,Math.min(3,(a.reach-b.reach)/5)):x.owner===0?4:-4)+(x.health[1][2]-x.health[0][2])*.1
+let M=g.master[styles.indexOf(style)],extra=g.master.filter(z=>z[3]).length
+let edge=extra*.5+M[3]*2.5+M[0]*2+(power(g,style)-f.rating)*.62+bonus(a,n)-bonus(b,n)+[0,5,-4,2][plan]+(g.energy-g.enemy)*.18+delta(0)*.07+delta(3)*.08+delta(4)*.06+L[0]+L[2]*.7+(x.pos==='Standing'?Math.max(-3,Math.min(3,(a.reach-b.reach)/5)):x.owner===0?4:-4)+(x.health[1][2]-x.health[0][2])*.1
 let i=Math.random()<1/(1+Math.exp(-edge/26))?0:1,j=1-i,s=r.stats[i],d=x.health[j],art=i?f.style:style,att=i?b:a,opp=i?a:b
 let sec=Math.min(300-r.time,12+rand(14)),msg='',stop='',gr=ground(art)
 r.time+=sec
@@ -455,17 +577,17 @@ if(x.pos==='Ground'&&i!==x.owner&&roll<.65){
 if(roll<.24){s[11]++;x.owner=i;msg='Reversal into top position'}else{x.pos='Standing';msg='Scrambles back to the feet'}
 }else if(x.pos==='Ground'&&roll<(gr?.43:.14)){
 s[10]++;let move=pick(['Triangle choke','Armbar','Rear naked choke','Guillotine','Kimura','D’Arce choke','Anaconda choke','Heel hook','Straight ankle lock','Kneebar','Toe hold','Calf slicer','Omoplata','Arm triangle','Americana'])
-if(Math.random()<.115+(i?0:L[1]*.022)+(att.plus.includes('Finisher')?.06:0)){stop='Submission · '+move;msg=move+' draws the tap'}else msg=move+' attempt defended'
+if(Math.random()<.115+(i?0:L[1]*.022+M[1]*.04)+(att.plus.includes('Finisher')?.06:0)){stop='Submission · '+move;msg=move+' draws the tap'}else msg=move+' attempt defended'
 }else if(x.pos!=='Ground'&&roll<(gr?.43:.09)){
 s[9]++;if(Math.random()<.48+(x.pos==='Clinch'?.16:0)){s[8]++;x.pos='Ground';x.owner=i;msg='Takedown into '+pick(['half guard','side control','guard'])}else msg='Takedown denied'
 }else if(x.pos==='Standing'&&roll>.89){x.pos='Clinch';x.owner=i;msg='Closes into the clinch'}
 else{
 let zone=pick([0,0,0,1,2]),tries=2+rand(6),hits=1+rand(tries),sig=Math.ceil(hits*.72)
 s[1]+=sig;s[2]+=tries;s[3]+=hits;s[4]+=tries+rand(3);s[5+zone]+=sig
-d[zone]+=Math.max(1,Math.round(sig*(1.9+att.attr[1]/100-opp.attr[5]/170)))
+d[zone]+=Math.max(1,Math.round((i&&M[2]?.88:1)*sig*(1.9+att.attr[1]/100-opp.attr[5]/170)))
 msg=hits+' landed · '+['head','body','leg'][zone]
 if(zone===0&&Math.random()<.09)x.cuts[j]++
-if(!zone&&Math.random()<.075+d[0]/650){s[0]++;msg+=' · KNOCKDOWN';if(Math.random()<.28+(i?0:L[1]*.025)+(att.plus.includes('Finisher')?.1:0))stop=x.pos==='Ground'?'TKO · Ground and pound':pick(['KO','TKO'])}
+if(!zone&&Math.random()<.075+d[0]/650){s[0]++;msg+=' · KNOCKDOWN';if(Math.random()<.28+(i?0:L[1]*.025+M[1]*.04)+(att.plus.includes('Finisher')?.1:0))stop=x.pos==='Ground'?'TKO · Ground and pound':pick(['KO','TKO'])}
 if(x.cuts[j]>=3)stop='TKO · Doctor stoppage'
 if(d[zone]>=100)stop='TKO · '+(zone?'Injury':'Referee stoppage')
 if(x.pos==='Clinch'&&roll>.6)x.pos='Standing'
@@ -489,7 +611,7 @@ function settle(w,method,stop){
 let g=game,x=g.live,win=w===1,f=g.roster[g.target],r=x.rows.at(-1),seconds=(x.rows.length-1)*300+r.time
 playing=false
 let pay=g.stage?([0,700,4500,22000][g.stage]*(win?2:1)*(!g.rank||!g.target?2:1)+Math.floor(g.fans/10)):0
-g.cash+=pay;g.xp+=7+(g.bg===1?3:0);g.week+=6;g.fans+=(win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat
+g.cash+=pay;g.xp+=9+(g.bg===1?3:0)+(win?2:0);g.week+=6;g.fans+=(win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat
 if(w){g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++}else g.draws=(g.draws||0)+1
 let harm=Math.max(...x.health[0])
 g.rest=harm>=75?6:harm>=45||x.cuts[0]?2:0
@@ -536,15 +658,16 @@ function arena(g,f){
 let x=g.live,r=x.rows.at(-1),p=Math.max(3,Math.min(97,Math.round(100/(1+Math.exp((f.rating-power(g,g.a))/13)))))
 let odds=n=>n>=50?'−'+Math.round(100*n/(100-n)):'+'+Math.round(100*(100-n)/n)
 let h='<h2>'+esc(g.n)+' vs '+esc(f.name)+'</h2>'
-if(!x.started)h+=table([['Record',(g.stage?g.w-g.aw:g.aw)+'–'+(g.stage?g.l-g.al:g.al),g.stage?f.w+'–'+f.l:'—'],['Height',g.bio.cm,Math.round(f.scout03.reach*.95+6)],['Division',g.division,g.division],['Age',g.bio.age+Math.floor((g.week-1)/52),f.scout03.age],['Reach',g.bio.reach,f.scout03.reach],['Style',g.a,f.style],['Rating',Math.round(power(g,g.a)),f.rating],['Estimate',p+'%',100-p+'%'],['Sim odds',odds(p),odds(100-p)]])+'<p>Desk pick · '+esc(p>=50?g.n:f.name)+' based on camp and style ratings. '+(g.bio.reach>f.scout03.reach?'You have the reach advantage.':g.bio.reach===f.scout03.reach?'Reach is even.':'Your opponent has the reach advantage.')+'</p>'
+if(!x.started)h+='<details><summary>Tale of the tape</summary>'+table([['Record',(g.stage?g.w-g.aw:g.aw)+'–'+(g.stage?g.l-g.al:g.al),g.stage?f.w+'–'+f.l:'—'],['Height',g.bio.cm,Math.round(f.scout03.reach*.95+6)],['Division',g.division,g.division],['Age',g.bio.age+Math.floor((g.week-1)/52),f.scout03.age],['Reach',g.bio.reach,f.scout03.reach],['Style',g.a,f.style],['Rating',Math.round(power(g,g.a)),f.rating],['Estimate',p+'%',100-p+'%'],['Sim odds',odds(p),odds(100-p)]])+'<p>Desk pick · '+esc(p>=50?g.n:f.name)+' based on camp and style ratings. '+(g.bio.reach>f.scout03.reach?'You have the reach advantage.':g.bio.reach===f.scout03.reach?'Reach is even.':'Your opponent has the reach advantage.')+'</p></details>'
 h+='<select aria-label="Mode" onchange="playing=false;clearTimeout(timer);game.live.mode=+this.value;draw()">'+modes.map((m,i)=>'<option value="'+i+'" '+(x.mode===i?'selected':'')+'>'+m+'</option>').join('')+'</select>'
 h+='<div class=row><b>R'+x.rows.length+' / '+x.max+'</b><h2>'+clock(300-r.time)+'</h2>'+x.pos+'</div>'
 h+='<div style="display:grid;grid-template-columns:1fr 1fr;gap:15px">'+[0,1].map(i=>'<div><small>'+(i?'Blue':'Red')+' · Health / Gas</small>'+[100-Math.max(...x.health[i]),i?g.enemy:g.energy].map(v=>'<div style="background:#363b40;margin:6px 0;height:6px"><div style="height:6px;background:'+(i?'#82c6ff':'#ff938a')+';width:'+Math.min(100,v)+'%"></div></div>').join('')+'</div>').join('')+'</div>'
-h+=table([['Stamina',Math.round(g.energy),Math.round(g.enemy)],...['Head','Body','Leg'].map((k,j)=>[k+' HP',...x.health.map(a=>100-a[j])]),['Cuts',...x.cuts]])
+let detail=table([['Stamina',Math.round(g.energy),Math.round(g.enemy)],...['Head','Body','Leg'].map((k,j)=>[k+' HP',...x.health.map(a=>100-a[j])]),['Cuts',...x.cuts]])
 if(x.mode===2)h+='<div class=row>'+[1,2,5,10].map(k=>btn(k+'×','speed='+k+';draw()',k===speed)).join('')+'</div>'+btn(playing?'Pause':'Play live','run(0)',true)
 else if(!x.mode)h+=btn('Simulate to finish','run(0)',true)
 else h+='<small>'+['','One round','','Up to four exchanges','One exchange'][x.mode]+'</small><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">'+plans.slice(0,g.b==='Specialist'?3:4).map((m,i)=>btn(m,'run('+i+')',i===0)).join('')+'</div>'
-return h+x.rows.flatMap(y=>y.log).slice(-5).reverse().map(l=>'<p>'+esc(l)+'</p>').join('')+'<details><summary>Live totals</summary>'+numbers(totals(x.rows))+'</details>'
+let log=x.rows.flatMap(y=>y.log).reverse()
+return h+(log.length?'<article>'+esc(log[0])+'</article>':'')+'<details><summary>Damage & stats</summary>'+detail+numbers(totals(x.rows))+'</details><details><summary>Commentary</summary>'+log.map(l=>'<p>'+esc(l)+'</p>').join('')+'</details>'
 }
 function slots(){tab=0;
 playing=false;clearTimeout(timer)
@@ -558,6 +681,7 @@ function renameSlot(i){let k='fc4-'+i,a=JSON.parse(localStorage.getItem(k)),s=pr
 function backup(i){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([localStorage.getItem('fc4-'+i)],{type:'application/json'}));a.download='FullContact-'+(i+1)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 async function restore(input,i){
 try{let s=await input.files[0].text(),a=JSON.parse(s,(k,v)=>{if(typeof v==='string'&&/[<>]/.test(v))throw Error();return v})
+if(a.social&&(!Array.isArray(a.social.posts)||a.social.posts.some(p=>!Number.isSafeInteger(p.id))))throw Error()
 if(!a.bio||!Array.isArray(a.archive)||a.skills?.length!==8||!a.roster||!a.history||!['home','bout','press','result','interview'].includes(a.phase))throw Error()
 localStorage.setItem('fc4-'+i,s);slots()}catch{alert('Choose a valid career backup.')}}
 
@@ -589,7 +713,7 @@ if(finish||r===N){
 let wins=g.rounds.filter(x=>x.win).length
 if(!finish)win=wins>N/2
 let pay=g.stage?([0,700,4500,22000][g.stage]*(win?2:1)*(!g.rank||!g.target?2:1)+Math.floor(g.fans/10)):0
-g.cash+=pay;g.xp+=7+(g.bg===1?3:0);g.week+=6;g.fans+=(win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat
+g.cash+=pay;g.xp+=9+(g.bg===1?3:0)+(win?2:0);g.week+=6;g.fans+=(win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat
 g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++
 g.last=f.name;g.won=win;g.pay=pay;g.result=(win?'W':'L')+' · '+(finish?method+' · R'+r:'Decision '+(N*9+wins)+'–'+(N*10-wins))+' vs '+f.name
 g.history.unshift(g.result);g.bio.reports.unshift({result:g.result,lines:g.rounds.map((x,i)=>'R'+(i+1)+' · '+x.line)})
@@ -610,23 +734,19 @@ function league(){return game.stage?leagues[game.stage]:game.db.promotion}
 function reply(i){let g=game;g.fans+=[40,180,85][i]*(1+g.stage);g.respect+=[10,-3,4][i];g.heat=i===1?g.heat+25:0;g.phase='home';tab=0;draw()}
 function draw(){
 let g=game;if(!g)return setup()
-pressData(g);populate(g);syncWorld(g);paint(g.look);g.archive??=[];save()
+pressData(g);populate(g);syncWorld(g);upgrade(g);paint(g.look);g.archive??=[];save()
 let f=g.roster[g.target],title=g.rank?'#'+g.rank:'Champion'
-let h=`<section><small>${esc(league())} · Wk ${g.week}</small><h1>${esc(g.n)}</h1><b>${g.stage?g.w-g.aw:g.aw}–${g.stage?g.l-g.al:g.al} ${g.stage?'PRO':'AM'}</b> / ${g.division} / ${g.stage?title:g.rank+' wins to belt'}</section>`
+let h=`<section><small>${esc(league())} · Wk ${g.week}</small><h1>${badges[Math.max(0,(g.look||0)-3)]||""} ${esc(g.n)}</h1><b>${g.stage?g.w-g.aw:g.aw}–${g.stage?g.l-g.al:g.al} ${g.stage?'PRO':'AM'}</b> / ${g.division} / ${g.stage?title:g.rank+(g.rank===1?' win to belt':' wins to belt')}</section>`
 if(g.phase==='home'){
-if(tab)h=btn('‹ Career home','go(0)')+'<small>'+pages[tab]+' / '+esc(g.n)+'</small>'
-if(tab===6)h+=feed(g);if(tab===7)h+=looksUI(g);if(tab===4)h+=newsroom(g)
+if(tab)h='<div class=row><button style="width:auto" onclick="go(0)">‹ Home</button><small>'+pages[tab]+'</small></div>'
+if(tab===6)h+=feed(g);if(tab===7)h+=shop(g);if(tab===8)h+=skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
 if(!tab){
 h+='<div class=row><small>Fans <b>'+g.fans+'</b></small><small>Cash <b>$'+g.cash.toLocaleString()+'</b></small><small>Camp <b>'+g.slots+'/3</b></small></div>'
 if(g.rest)h+=btn('Medical hold · Recover '+g.rest+' weeks','game.week+=game.rest;game.rest=0;draw()',true)
-h+='<div class=row>'+btn('Camp · '+g.xp+' XP','go(1)',!!g.slots)+btn('Rankings','go(2)')+'</div>'
-let latest=g.world.events[0],next=schedule(g,g.week+1)
-h+='<article><small>World tour · '+(latest?'Week '+latest.at:'Coming up')+'</small><p>'+esc(latest?latest.results[0].text:next.city+' · '+next.bouts[0].left.name+' vs '+next.bouts[0].right.name)+'</p>'+btn('Explore events →','pane=0;go(6)')+'</article>'
-if(g.result)h+='<details><summary>Last fight · '+esc(g.result)+'</summary>'+btn('Full history','go(5)')+'</details>'
-if(g.clips.length)h+='<details><summary>Latest media · '+g.heat+' heat</summary><p>'+esc(g.clips[0].detail)+'</p>'+btn('Press room','go(4)')+'</details>'
+h+='<div class="grid actions">'+btn('Camp','go(1)')+btn('Skills · '+g.xp+' XP','go(8)')+'</div>'
 if(!g.rank&&g.stage<3)h+='<h2>Championship secured</h2>'+btn('Sign with '+leagues[g.stage+1]+' →','advance()',true)
 else{
-h+='<h2>'+(!g.rank?'Defend the world title':g.rank===1?'Title opportunity':'Fight offers')+'</h2><p>'+(g.stage?'Win to take their rank. A loss can cost you a spot.':'Win the amateur belt to unlock paid contracts.')+'</p>'
+h+='<h2>'+(!g.rank?'Title defense':g.rank===1?'Title fight':'Next fight')+'</h2>'
 let choices=!g.stage?[g.rank-1]:!g.rank?[1,2]:g.rank===1?[0]:[g.rank-1,Math.max(1,g.rank-3)]
 for(let i of new Set(choices)){
 let x=g.roster[i]
@@ -635,12 +755,9 @@ h+='<article><small>'+(!i||!g.rank?'Championship':g.stage?'Rank '+i:'Amateur bou
 
 }}
 if(tab===1){
-h+='<h2>'+g.slots+' sessions left · '+g.xp+' XP</h2><p>Three sessions per bout. Skills are permanent. Cardio and film last one fight. Each fight earns '+(g.bg===1?10:7)+' XP.</p>'
-if(g.slots)h+=btn('Cardio +12 stamina · Free','train(-1)')+btn('Film study +3 edge · Free','train(-2)')+(g.cash>=500?btn('Private coaching +8 XP · $500','train(-3)'):'')
-h+='<p>Camp bonuses +'+g.gas+' stamina / +'+g.film+' edge</p>'
-h+=camp(g)
-// '<button '+(!g.slots||t.value>=t.cap||t.cost>g.xp?'disabled':'')+' onclick="train('+i+')"><div class=row>'+t.s+' <b>'+t.value+' / '+t.cap+'</b></div><progress max="100" value="'+t.value+'"></progress><small>+3 · '+t.cost+' XP</small></button>')
-h+=btn('Back to offers','tab=0;draw()',true)
+h+='<h2>Camp · '+g.slots+'/3 left</h2><p>Pick three sessions before booking. Stamina and film expire after the bout. Earned XP carries over.</p><article class=row><b>+'+g.gas+' stamina</b><b>+'+g.film+' edge</b></article>'
+if(g.slots)h+=node('Cardio','+12 stamina','train(-1)')+node('Film study','+3 fight edge','train(-2)')+node('Technical session','+3 XP','train(-4)')+node('Private coaching','+8 XP · $500','train(-3)',g.cash<500)
+h+=btn('Spend XP · '+g.xp+' available','go(8)')+btn('Back to offers','go(0)',true)
 }
 if(tab===2){
 h+='<h2>'+esc(league())+'</h2>'
@@ -655,7 +772,7 @@ h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular 
  }else if(['press','interview'].includes(g.phase)){h=interview(g)
 }else if(g.live){h=arena(g,f)
 }else if(g.phase==='result'&&g.archive[0]?.result===g.result){
-h=(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
+h=(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +25 shop credits · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
 }else{
 let done=g.phase==='result'
 h+='<h2>'+(done?esc(g.result):'Round '+(g.rounds.length+1)+' vs '+esc(f.name))+'</h2>'
@@ -666,6 +783,7 @@ h+=btn('Simulate remaining rounds','while(game.phase===\'bout\')round(0)')
 }else h+='<p>Fight pay $'+g.pay.toLocaleString()+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)
 g.rounds.forEach((x,i)=>h+='<article><small>Round '+(i+1)+'</small><br>'+esc(x.line)+'</article>')
 }
+if(g.phase==='home')h+='<nav class=dock>'+[0,8,9,6,7].map((k,i)=>btn(['Home','Skills','Feed'+(g.social.num>g.social.seen?' •':''),'World','Shop'][i],'go('+k+')',k===tab)).join('')+'</nav>'
 $('app').innerHTML=h;scrollTo(0,0)
 }
 function editBio(){
@@ -673,7 +791,7 @@ let age=+$('newAge').value,cm=+$('newHeight').value,reach=+$('newReach').value,n
 if(![age,cm,reach].every(Number.isInteger)||age<18||age>50||cm<140||cm>230||reach<130||reach>250||!nation)return alert('Enter nationality, age 18–50, height 140–230 cm and reach 130–250 cm.')
 Object.assign(game.bio,{age,cm,reach,nation});draw()
 }
-function resetCareer(){if(confirm('Delete this v0.6 career?')){game=null;save();tab=0;setup()}}
+function resetCareer(){if(confirm('Delete this v0.7 career?')){game=null;save();tab=0;setup()}}
 try{if(key==='fc4-0'&&localStorage.getItem(key)===null){if(localStorage.getItem('full-contact-v3')!==null)game=JSON.parse(localStorage.getItem('full-contact-v3'));else if(localStorage.getItem('full-contact-v2')!==null)game=JSON.parse(localStorage.getItem('full-contact-v2'))
 else{game=JSON.parse(localStorage.getItem('full-contact-v1'));if(game)init()}}}catch{}
 draw()
