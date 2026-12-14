@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=apple-mobile-web-app-capable content=yes><meta name=theme-color content="#101214"><title>Full Contact</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#101214;color:#f7f5ec;font:16px system-ui}main{max-width:530px;margin:auto;padding:22px 18px 60px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}small,label,summary{font:bold 12px monospace;letter-spacing:1px;text-transform:uppercase;color:#bac1c5}strong,b{color:#dbff56}header{border-bottom:1px solid #363b40;padding-bottom:17px}i{font:italic 1000 22px Arial;letter-spacing:-1px}h1{font:italic 1000 clamp(36px,11vw,56px)/.98 Arial;letter-spacing:-2px;text-transform:uppercase;margin:12px 0;overflow-wrap:anywhere}section{background:linear-gradient(110deg,#262c30,transparent),repeating-linear-gradient(120deg,#22282b 0 12px,#292f32 12px 14px);padding:20px;margin:20px 0;border-left:4px solid #dbff56;border-radius:5px}p{color:#cbd1d3;line-height:1.5}input,select,button,textarea{width:100%;background:#212629;border:1px solid #383f43;border-radius:9px;color:white;font:500 16px system-ui;padding:13px;margin:7px 0 13px;min-width:0}textarea{height:180px;font:14px monospace}button,summary{cursor:pointer}button{font-weight:700;margin:5px 0}button:first-of-type.primary,.primary{background:#dbff56;color:#121509;border:none}button:active{transform:scale(.98)}details{margin-top:22px}summary{padding:13px 0}label{display:block;margin-top:6px}meter{width:100%;height:18px;accent-color:#dbff56}#warning{color:salmon}hr{border:0;border-top:1px solid #353a3c;margin:18px 0}
-nav{display:flex;gap:4px;position:sticky;top:0;background:#101214;padding:7px 0;z-index:2}nav button{font-size:14px;padding:12px 0}article{background:#1a1e21;border:1px solid #333b40;border-radius:13px;padding:15px;margin:12px 0;overflow-wrap:anywhere}h2{margin:8px 0}h1{font-size:36px}button:disabled{opacity:.48}button small{display:block;margin-top:5px}progress{width:100%;accent-color:#dbff56;height:9px}em{color:#ffac79}body{overflow-wrap:anywhere}section{margin-bottom:8px}header{position:sticky;top:0;background:#101214;z-index:4;padding:7px 0;gap:8px}main{padding-top:0}header button{width:44px;margin:0;padding:8px;font-size:21px}header small{font-size:10px}header i{font-size:20px}section{padding:15px;margin:14px 0}h1{font-size:30px;margin:8px 0}dialog{background:#14181b;border:1px solid #333c41;color:#f6f6ef;width:min(92vw,410px);border-radius:16px;padding:20px}dialog::backdrop{background:#050708ba}#drawer{margin:0 auto 0 0;border-radius:0;width:min(86vw,355px);max-height:none;height:100dvh;overflow:auto;padding-bottom:50px}#drawer[open]{animation:slide .18s ease-out}@keyframes slide{from{transform:translateX(-100%)}}#links button,.quote{text-align:left}#links button{margin:3px 0}button small{margin:0 0 5px;color:#c5d0d6}button.quote small{color:#dbff56}.row button{min-width:0}#guide small{color:#dbff56}h2{font-size:22px}details{margin-top:10px}input[type=range]{accent-color:#dbff56;padding:0}footer{margin-top:20px}#updates{color:#dbff56}button{touch-action:manipulation}</style>
-<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><small>Career / 0.5</small></header><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><button id=music onclick="music()">▶ Play music</button><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small>J.S. Bach · BWV 846 · Prelude<br>Bars 1–4 · BGA XIV, 1866 · loop</small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
+*{box-sizing:border-box}body{margin:0;background:var(--base,#101214);color:#f7f5ec;font:16px system-ui}main{max-width:530px;margin:auto;padding:22px 18px 60px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}small,label,summary{font:bold 12px monospace;letter-spacing:1px;text-transform:uppercase;color:#bac1c5}strong,b{color:var(--accent,#dbff56)}header{border-bottom:1px solid #363b40;padding-bottom:17px}i{font:italic 1000 22px Arial;letter-spacing:-1px}h1{font:italic 1000 clamp(36px,11vw,56px)/.98 Arial;letter-spacing:-2px;text-transform:uppercase;margin:12px 0;overflow-wrap:anywhere}section{background:linear-gradient(110deg,var(--panel,#262c30),transparent),repeating-linear-gradient(120deg,#22282b 0 12px,#292f32 12px 14px);padding:20px;margin:20px 0;border-left:4px solid var(--accent,#dbff56);border-radius:5px}p{color:#cbd1d3;line-height:1.5}input,select,button,textarea{width:100%;background:#212629;border:1px solid #383f43;border-radius:9px;color:white;font:500 16px system-ui;padding:13px;margin:7px 0 13px;min-width:0}textarea{height:180px;font:14px monospace}button,summary{cursor:pointer}button{font-weight:700;margin:5px 0}button:first-of-type.primary,.primary{background:var(--accent,#dbff56);color:#121509;border:none}button:active{transform:scale(.98)}details{margin-top:22px}summary{padding:13px 0}label{display:block;margin-top:6px}meter{width:100%;height:18px;accent-color:var(--accent,#dbff56)}#warning{color:salmon}hr{border:0;border-top:1px solid #353a3c;margin:18px 0}
+nav{display:flex;gap:4px;position:sticky;top:0;background:var(--base,#101214);padding:7px 0;z-index:2}nav button{font-size:14px;padding:12px 0}article{background:#1a1e21;border:1px solid #333b40;border-radius:13px;padding:15px;margin:12px 0;overflow-wrap:anywhere}h2{margin:8px 0}h1{font-size:36px}button:disabled{opacity:.48}button small{display:block;margin-top:5px}progress{width:100%;accent-color:var(--accent,#dbff56);height:9px}em{color:#ffac79}body{overflow-wrap:anywhere}section{margin-bottom:8px}header{position:sticky;top:0;background:var(--base,#101214);z-index:4;padding:7px 0;gap:8px}main{padding-top:0}header button{width:44px;margin:0;padding:8px;font-size:21px}header small{font-size:10px}header i{font-size:20px}section{padding:15px;margin:14px 0}h1{font-size:30px;margin:8px 0}dialog{background:#14181b;border:1px solid #333c41;color:#f6f6ef;width:min(92vw,410px);border-radius:16px;padding:20px}dialog::backdrop{background:#050708ba}#drawer{margin:0 auto 0 0;border-radius:0;width:min(86vw,355px);max-height:none;height:100dvh;overflow:auto;padding-bottom:50px}#drawer[open]{animation:slide .18s ease-out}@keyframes slide{from{transform:translateX(-100%)}}#links button,.quote{text-align:left}#links button{margin:3px 0}button small{margin:0 0 5px;color:#c5d0d6}button.quote small{color:var(--accent,#dbff56)}.row button{min-width:0}#guide small{color:var(--accent,#dbff56)}h2{font-size:22px}details{margin-top:10px}input[type=range]{accent-color:var(--accent,#dbff56);padding:0}footer{margin-top:20px}#updates{color:var(--accent,#dbff56)}button{touch-action:manipulation}.grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}#drawer select{margin:4px 0}#drawer button{padding:10px}summary{line-height:1.5}</style>
+<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><small>Career / 0.6</small></header><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
 <script>
 const styles=['Boxing','Kickboxing','Muay Thai','Jiu-Jitsu','Wrestling','Capoeira','Judo','Sambo']
 const stock={promotion:'Motor City Combat',fighters:['Eli Mercer','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Tomas Silva'].map((name,i)=>({name,style:styles[i],rating:38+i*4}))}
@@ -70,33 +70,213 @@ if(!res.ok)throw Error()
 let version=(await res.text()).match(/Career \/ (\d+\.\d+)/)
 if(!version)throw Error()
 let [major,minor]=version[1].split('.').map(Number)
-if(major>0||minor>5){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
-if(manual)box.textContent=minor===5?'Up to date · 0.5':'Site still serves '+version[1]
+if(major>0||minor>6){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
+if(manual)box.textContent=minor===6?'Up to date · 0.6':'Site still serves '+version[1]
 }catch{if(manual)box.textContent='Update check unavailable. Your game still works.'}
 }
 
-let audioCtx,track,gain,volume=.32
+let audioCtx,track,gain,volume=.32,trackNo=0,order='cycle'
+const playlist=['Bach · C major prelude','Beethoven · Für Elise','Mozart · Sonata in C','Beethoven · Moonlight']
+const sources=['BWV 846 · BGA XIV, 1866','WoO 59 · Nohl, 1867','K.545 I · Mozart Werke XX, 19th c.','Op.27/2 I · Beethoven Werke No.137, 19th c.']
+function notes(i){
+let ev=[],time=0
+const n=(p,t,d,v=.8)=>ev.push([p,t,d,v])
+function seq(a,t,dt,v=.8){a.forEach((p,k)=>{if(p)n(p,t+dt*k,dt*1.15,v)})}
+if(!i){
+let bars=[[48,52,55,60,64],[48,50,57,62,65],[47,50,55,62,65],[48,52,55,60,64],[48,52,57,64,69],[48,50,54,57,62],[47,50,55,62,67],[47,48,52,55,60],[45,48,52,55,60],[38,45,50,54,60],[43,47,50,55,59]]
+for(let b of bars)for(let j=0;j<2;j++){[0,1,2,3,4,2,3,4].forEach((q,k)=>n(b[q],time+k*.1875,q<2?1.2:.34));time+=1.5}
+}else if(i===1){
+let dt=.235
+for(let r=0;r<2;r++){
+let melody=[76,75,76,75,76,71,74,72,69,0,0,60,64,69,71,0,0,64,68,71,72,0,0,64,76,75,76,75,76,71,74,72,69,0,0,60,64,69,71,0,0,64,72,71,69,0,0,0]
+melody.forEach((p,k)=>{if(p)n(p,time+k*dt,dt*(melody[k+1]?1:3))})
+for(let k of [8,14,20,32,38,44])seq(k===14||k===38?[40,52,56]:[45,52,57],time+k*dt,dt,.54)
+time+=dt*48}
+}else if(i===2){
+let dt=.32
+for(let r=0;r<2;r++){
+let bars=[[48,55,52,55,48,55,52,55],[47,55,50,55,48,55,52,55],[48,57,53,57,48,55,52,55],[47,55,50,55,47,55,50,55]]
+bars.forEach((b,k)=>seq(b,time+8*k*dt,dt,.52))
+for(let [p,k,d] of [[60,0,4],[64,4,2],[67,6,2],[71,8,3],[72,11,.5],[71,11.5,.5],[69,12,1],[67,13,3],[69,16,4],[67,20,2],[72,22,2],[67,24,3],[69,27,.5],[67,27.5,.5],[65,28,1],[64,29,1],[62,30,2]])n(p,time+dt*k,dt*d)
+time+=32*dt}
+}else{
+let dt=.33
+for(let r=0;r<2;r++){
+for(let [bass,reps,ch] of [[37,4,[56,61,64]],[35,4,[56,61,64]],[33,2,[57,61,64]],[30,2,[57,62,66]],[32,2,[56,60,66]],[32,1,[56,61,64]],[32,1,[56,60,63]]]){
+for(let p of [bass,bass+12])n(p,time,reps*3*dt,.52)
+for(let j=0;j<reps;j++){seq(ch,time,dt,.7);time+=dt*3}
+}}
+}
+return [ev,time]
+}
+function stopSong(){if(track){track.onended=null;track.stop();track.disconnect();track=null}$('music').textContent='▶ Play music'}
+function setSong(i){trackNo=(i+playlist.length)%playlist.length;$('song').selectedIndex=trackNo;$('credit').textContent=sources[trackNo]+' · synthesized excerpt';if(track){stopSong();music()}}
 async function music(){
 try{
-if(track){track.stop();track=null;$('music').textContent='▶ Play music';return}
+if(track)return stopSong()
 audioCtx??=new (window.AudioContext||window.webkitAudioContext)()
 await audioCtx.resume()
 if(track)return
-// J.S. Bach BWV 846, prelude bars 1–4, BGA XIV (1866). Loop, soft synthesized keys.
-let sr=24000,step=4500,buf=audioCtx.createBuffer(1,64*step,sr),data=buf.getChannelData(0)
-let bars=[[48,52,55,60,64],[48,50,57,62,65],[47,50,55,62,65],[48,52,55,60,64]]
-for(let k=0;k<64;k++){
-let idx=[0,1,2,3,4,2,3,4][k%8],pitch=bars[k>>4][idx],freq=440*2**((pitch-69)/12),len=idx<2?36000:15500
-for(let j=0;j<len;j++){
+if(!gain){gain=audioCtx.createGain();gain.connect(audioCtx.destination)}
+gain.gain.value=volume
+let [events,time]=notes(trackNo),sr=24000,buf=audioCtx.createBuffer(1,Math.ceil((time+1)*sr),sr),data=buf.getChannelData(0)
+for(let [pitch,t0,d,v] of events){
+let freq=440*2**((pitch-69)/12),start=Math.round(t0*sr)
+for(let j=0;j<(d+.75)*sr&&j+start<data.length;j++){
 let t=j/sr,a=2*Math.PI*freq*t
-data[(k*step+j)%data.length]+=.16*(Math.sin(a)+.24*Math.sin(2*a)+.09*Math.sin(3*a))*Math.min(1,j/180)*Math.exp(-t*3.8)*Math.min(1,(len-j)/3500)
+data[start+j]+=.159*v*(Math.sin(a)+.23*Math.sin(2*a)+.085*Math.sin(3*a))*Math.min(1,j/220)*Math.exp(-t*1.8-7*Math.max(0,t-d))
 }}
-gain=audioCtx.createGain();gain.gain.value=volume;gain.connect(audioCtx.destination)
-track=audioCtx.createBufferSource();track.buffer=buf;track.loop=true;track.connect(gain);track.start()
-$('music').textContent='Ⅱ Stop music'
+track=audioCtx.createBufferSource();track.buffer=buf;track.connect(gain)
+track.onended=()=>{track=null;setSong(trackNo+(order==='repeat'?0:order==='shuffle'?1+Math.floor(Math.random()*(playlist.length-1)):1));music()}
+track.start();$('music').textContent='■ Stop music'
 }catch{$('music').textContent='Audio unavailable · retry'}
 }
-const pages=['Career','Training camp','Rankings','Fighter profile','Press room','Fight history']
+$('song').innerHTML=playlist.map(x=>'<option>'+x+'</option>').join('')
+setSong(0)
+const divisions=['Flyweight','Bantamweight','Featherweight','Lightweight','Welterweight','Middleweight','Light heavyweight','Heavyweight']
+const cities=[['Detroit','Toledo','Chicago','Lansing','Cleveland','Milwaukee'],['Toronto','New York','Denver','Miami','Dallas','Montreal'],['Tokyo','London','Rio','Las Vegas','Sydney','Seoul']]
+let pane=0,focusBoard=-1
+function recruit(g,k,i,young=false){
+let w=g.world,id=++w.serial,seed=(id*233+w.seed)%1296
+let first='Rui Kenji Marcus Theo Dante Yusuf Leo Luca Arman Omar Milo Felix Andre Sergei Marco Rafael Luis Kai Ian Noel Dario Jonas Ilya Hugo Aiden Enzo Nico Pablo Isaac Ben Kaito Silas Vaughn Devin Emil Cesar'.split(' ')
+let last='Reyes Hart Yamada Kwon Banks Morel Hayes Park Cruz Silva Ortega Almeida Petrov Silvaev Ward Parkin Chen Vidal Cruzado Rossi Grant Rocha Mendes King Mills Costa Vega Khan Lewis Ortiz Foster Schmidt Hall Ito Reed Santos'.split(' ')
+let f={uid:id,name:first[seed%36]+' '+last[Math.floor(seed/36)]+(id>1296?' '+id:''),style:styles[rand(8)],rating:Math.min(97,70+10*(k%3)-i+rand(5)),w:young?rand(4)+1:14-i+5*(k%3)+rand(5),l:young?0:rand(7),streak:0}
+populate({roster:[f],bio:{}})
+f.scout03.age=young?19+rand(4):22+rand(15)
+return f
+}
+function active(g){return g.stage?divisions.indexOf(g.division)*3+g.stage-1:-1}
+function roster(g,k){return k===active(g)?g.roster:g.world.boards[k].list}
+function org(k){return leagues[1+k%3]+' · '+divisions[Math.floor(k/3)]}
+function champ(g,k){return roster(g,k)[0]?.name||g.n}
+function reign(g,k,at){
+let b=g.world.boards[k],name=champ(g,k)
+if(b.line[0]?.name!==name)b.line.unshift({name,at})
+}
+function worldInit(g){
+if(g.world)return
+let w=g.world={serial:0,seed:rand(1296),time:g.week,start:g.week,boards:[],events:[],watch:[],retired:[]}
+for(let k=0;k<24;k++){
+let b={list:[],line:[]};w.boards.push(b)
+if(k===active(g)){for(let f of g.roster)if(f){f.uid=++w.serial;f.streak=0}}
+else b.list=Array.from({length:13},(_,i)=>recruit(g,k,i))
+reign(g,k,w.time)
+}
+}
+function signUp(g){
+let w=g.world,old=active(g)
+if(old>=0){
+let b=w.boards[old];b.list=g.roster.filter(Boolean);b.list.push(recruit(g,old,12,true));reignAfterVacancy(b,w.time)
+}
+g.stage++;g.rank=12;g.slots=3;focusBoard=-1
+let k=active(g),b=w.boards[k];g.roster=b.list.slice(0,12);g.roster.push(null);b.list=[]
+tab=0;draw()
+}
+function reignAfterVacancy(b,at){b.line.unshift({name:b.list[0].name,at})}
+function schedule(g,at){
+let n=at-g.world.start-1,k=n%3,group=Math.floor(n/3)%2,cycle=Math.floor(n/6)
+let bouts=[]
+for(let j=0;j<4;j++){
+let idx=(group*4+(j+cycle)%4)*3+k,list=roster(g,idx)
+let p=j===0?0:1+((cycle*3+j*4+idx)%11)
+if(!list[p]||!list[p+1])p=list.findIndex((x,i)=>i>0&&x&&list[i+1])
+if(p>=0)bouts.push({idx,p,left:list[p],right:list[p+1]})
+}
+return {at,city:cities[k][(Math.floor(n/3)+k)%6],league:leagues[k+1],bouts}
+}
+function simulateCard(g,at){
+let w=g.world,c=schedule(g,at),results=[]
+for(let {idx,p,left,right} of c.bouts){
+let list=roster(g,idx),up=Math.random()<1/(1+Math.exp((left.rating-right.rating+2)/9)),winner=up?right:left,loser=up?left:right
+winner.w++;loser.l++;winner.streak=(winner.streak||0)+1;loser.streak=0
+let how=pick(['Decision','Decision','TKO','KO','Submission']),title=!p
+if(up)[list[p],list[p+1]]=[right,left]
+if(title)reign(g,idx,at)
+for(let f of [winner,loser]){
+let change=f.scout03.age<26&&rand(3)===0?1:f.scout03.age>34&&rand(3)===0?-1:0
+f.rating=Math.max(35,Math.min(99,f.rating+change))
+f.scout03.attr=f.scout03.attr.map(v=>Math.min(99,Math.max(1,v+change)))
+}
+results.push({idx,ids:[winner.uid,loser.uid],text:winner.name+(title?(up?' takes the belt from ':' defends against '):' beats ')+loser.name+' · '+how+(winner.streak>=3?' · '+winner.streak+' straight':'')})
+}
+w.events.unshift({at,city:c.city,league:c.league,results});w.events.length=Math.min(w.events.length,40)
+if((at-w.start)%52===0){
+w.boards.forEach((b,k)=>{
+let a=roster(g,k)
+for(let i=a.length-1;i>=0;i--){
+let f=a[i];if(!f)continue
+let age=++f.scout03.age
+if(age>=41||age>=36&&rand(4)===0){
+a.splice(i,1);let rookie=recruit(g,k,12,true);a.push(rookie)
+w.retired.unshift({at,text:f.name+' ('+f.w+'–'+f.l+') retires at '+age+'. '+rookie.name+' joins '+org(k)+'.'})
+if(k===active(g))g.rank=a.indexOf(null)
+if(i===0){
+if(!a[0]){[a[0],a[1]]=[a[1],a[0]];g.rank=1}
+reign(g,k,at)
+}
+}
+}
+})
+w.retired.length=Math.min(w.retired.length,50)
+}
+}
+function syncWorld(g){
+worldInit(g)
+let w=g.world
+if(active(g)>=0&&w.time===g.week)reign(g,active(g),w.time)
+while(w.time<g.week){
+w.time++
+if(active(g)>=0)reign(g,active(g),w.time)
+simulateCard(g,w.time)
+}
+if(w.events.length)g.news=w.events.slice(0,8).map(e=>e.city+' · '+e.results[0].text)
+}
+function follow(id){
+let a=game.world.watch,j=a.indexOf(id),pos=scrollY
+if(j<0)a.push(id);else a.splice(j,1)
+save();for(let b of document.querySelectorAll('[data-watch="'+id+'"]'))b.textContent=j<0?'★ Following':'☆ Follow'
+}
+function bioRow(g,f,i){
+if(!f)return '<article><b>'+esc(g.n)+' · You</b></article>'
+return '<details><summary>'+(i===0?'C':i>0?'#'+i:'★')+' · '+esc(f.name)+' · '+f.w+'–'+f.l+'</summary><p>'+esc(f.style)+' · '+f.rating+' OVR · '+f.streak+' straight</p>'+scout(f)+'<button data-watch="'+f.uid+'" onclick="follow('+f.uid+')">'+(g.world.watch.includes(f.uid)?'★ Following':'☆ Follow')+'</button>'+g.world.events.flatMap(e=>e.results.filter(x=>x.ids.includes(f.uid)).map(x=>'<p>W'+e.at+' · '+esc(x.text)+'</p>')).slice(0,5).join('')+'</details>'
+}
+function feed(g){
+let w=g.world,k=focusBoard<0?(active(g)<0?divisions.indexOf(g.division)*3:active(g)):focusBoard
+let h='<h2>World tour</h2><small>Week '+g.week+' · 24 divisions across 3 leagues</small><div class=grid>'+['Events','Divisions','Following','Careers'].map((n,i)=>btn(n,'pane='+i+';draw()',pane===i)).join('')+'</div>'
+if(pane===0){
+h+='<p>One show per week. Fights advance six weeks. You can also let the world move on between camps.</p>'+btn('Advance one week →','waitWeek()',true)
+for(let j=1;j<=3;j++){
+let c=schedule(g,g.week+j)
+h+='<details '+(j===1?'open':'')+'><summary>W'+c.at+' · '+c.city+' / '+c.league+'</summary>'+c.bouts.map(x=>'<article><small>'+divisions[Math.floor(x.idx/3)]+(x.p?'':' · Title')+'</small><p>'+esc(x.left.name)+' vs '+esc(x.right.name)+'</p>'+btn('Division →','focusBoard='+x.idx+';pane=1;draw()')+'</article>').join('')+'</details>'
+}
+h+='<h2>Results</h2>'+w.events.map(e=>'<details><summary>W'+e.at+' · '+e.city+' / '+e.league+'</summary>'+e.results.map(x=>'<p>'+esc(x.text)+'</p>').join('')+'</details>').join('')
+}
+if(pane===1){
+h+='<select aria-label="League and weight" onchange="focusBoard=+this.value;draw()">'+w.boards.map((b,i)=>'<option value="'+i+'" '+(i===k?'selected':'')+'>'+org(i)+'</option>').join('')+'</select><section><small>Champion</small><h2>'+esc(champ(g,k))+'</h2></section><details><summary>Title lineage</summary>'+w.boards[k].line.map(x=>'<p>Week '+x.at+' · '+esc(x.name)+'</p>').join('')+'</details>'+roster(g,k).map((x,i)=>bioRow(g,x,i)).join('')
+}
+if(pane===2){
+let followed=w.boards.flatMap((b,i)=>roster(g,i).filter(f=>f&&w.watch.includes(f.uid)))
+h+=followed.map(f=>bioRow(g,f,-1)).join('')||'<p>Open a fighter under Divisions and tap ☆ Follow to track their results here.</p>'
+}
+if(pane===3){
+let young=w.boards.flatMap((b,i)=>roster(g,i).filter(f=>f&&f.scout03.age<=24)).sort((a,b)=>b.streak-a.streak||b.rating-a.rating)
+h+='<h2>Prospect watch</h2>'+young.slice(0,8).map(f=>bioRow(g,f,-1)).join('')+'<h2>Retirements</h2>'+(w.retired.map(x=>'<p>Week '+x.at+' · '+esc(x.text)+'</p>').join('')||'<p>Careers are reviewed every 52 weeks.</p>')
+}
+return h
+}
+function waitWeek(){let g=game;g.week++;g.rest=Math.max(0,(g.rest||0)-1);draw()}
+const looks=[['Original','#dbff56','#101214','#262c30'],['Glacier','#79e5ff','#081421','#124462'],['Sunset','#ffac76','#1e111c','#62233c'],['Crown','#f7d376','#151321','#493968']]
+function paint(i){
+let [name,a,b,c]=looks[i]||looks[0]
+document.documentElement.style.setProperty('--accent',a)
+document.documentElement.style.setProperty('--base',b)
+document.documentElement.style.setProperty('--panel',c)
+document.querySelector('meta[name=theme-color]').content=b
+}
+function looksUI(g){
+return '<h2>Locker room</h2><p>Free preview · Try any look. Your record, ratings, training and opponents stay the same.</p>'+looks.map(([name,a,b,c],i)=>'<section style="background:linear-gradient(120deg,'+b+','+c+');border-color:'+a+'"><small style="color:'+a+'">'+name+'</small><h2>'+esc(g.n)+'</h2><small>'+esc(g.a)+' / '+esc(g.division)+'</small><button style="background:'+a+';color:#101214" onclick="game.look='+i+';draw()">'+((g.look||0)===i?'✓ Equipped':'Equip free')+'</button></section>').join('')
+}
+const pages=['Career','Training camp','Rankings','Fighter profile','Press room','Fight history','World tour','Locker room']
 function menu(){
 if(playing){playing=false;clearTimeout(timer);draw()}
 let g=game
@@ -212,9 +392,7 @@ if(!g.rank)g.belts.push(g.db.promotion)
 function advance(){
 let g=game
 if(g.rank||g.stage>=3)return
-g.stage++;g.rank=12;g.slots=3
-g.roster=Array.from({length:12},(_,i)=>({name:pick(['Luis','Andrei','Kai','Bo','Mateo','Caleb','Rami','Danny','Ivan','Arthur','Ken','Jules'])+' '+['Bento','Fox','Rios','Ford','Kim','Stone','Morel','Hart','Kato','Lane','Dunn','Reyes'][i],style:pick(styles),rating:61+g.stage*10-i,w:5*g.stage+13-i,l:Math.floor(Math.random()*5)}))
-g.roster.push(null);tab=0;draw()
+signUp(g)
 }
 function train(i){
 let g=game,t=g.skills[i]
@@ -329,13 +507,12 @@ g.clips.unshift({name:g.last,q:g.result,a:'I’m calling a finish.',week:g.week,
 g.live=null
 if(w){
 if(g.stage){
-f[win?'l':'w']++
+f[win?'l':'w']++;f.streak=win?0:(f.streak||0)+1
 if(win&&!g.rank)g.def++
 if((win&&g.target<g.rank)||(!win&&g.target>g.rank)){
 g.roster[g.rank]=f;g.rank=g.target;g.roster[g.rank]=null
 }else if(!win&&g.rank<12){g.roster[g.rank]=g.roster[g.rank+1];g.roster[++g.rank]=null}
-let j=1+Math.floor(Math.random()*11),a=g.roster[j-1],b=g.roster[j]
-if(a&&b&&a!==f&&b!==f){b.w++;a.l++;g.roster[j-1]=b;g.roster[j]=a;g.news.unshift(b.name+' beats '+a.name+' and moves to '+(j===1?'champion':'#'+(j-1)))}
+
 }else if(win)g.rank--
 if(!g.rank&&win&&!g.belts.includes(league()))g.belts.push(league())
 
@@ -417,13 +594,12 @@ g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++
 g.last=f.name;g.won=win;g.pay=pay;g.result=(win?'W':'L')+' · '+(finish?method+' · R'+r:'Decision '+(N*9+wins)+'–'+(N*10-wins))+' vs '+f.name
 g.history.unshift(g.result);g.bio.reports.unshift({result:g.result,lines:g.rounds.map((x,i)=>'R'+(i+1)+' · '+x.line)})
 if(g.stage){
-f[win?'l':'w']++
+f[win?'l':'w']++;f.streak=win?0:(f.streak||0)+1
 if(win&&!g.rank)g.def++
 if((win&&g.target<g.rank)||(!win&&g.target>g.rank)){
 g.roster[g.rank]=f;g.rank=g.target;g.roster[g.rank]=null
 }else if(!win&&g.rank<12){g.roster[g.rank]=g.roster[g.rank+1];g.roster[++g.rank]=null}
-let j=1+Math.floor(Math.random()*11),a=g.roster[j-1],b=g.roster[j]
-if(a&&b&&a!==f&&b!==f){b.w++;a.l++;g.roster[j-1]=b;g.roster[j]=a;g.news.unshift(b.name+' beats '+a.name+' and moves to '+(j===1?'champion':'#'+(j-1)))}
+
 }else if(win)g.rank--
 if(!g.rank&&win&&!g.belts.includes(league()))g.belts.push(league())
 g.slots=3;g.film=g.gas=0;g.phase='result'
@@ -434,16 +610,18 @@ function league(){return game.stage?leagues[game.stage]:game.db.promotion}
 function reply(i){let g=game;g.fans+=[40,180,85][i]*(1+g.stage);g.respect+=[10,-3,4][i];g.heat=i===1?g.heat+25:0;g.phase='home';tab=0;draw()}
 function draw(){
 let g=game;if(!g)return setup()
-pressData(g);populate(g);g.archive??=[];save()
+pressData(g);populate(g);syncWorld(g);paint(g.look);g.archive??=[];save()
 let f=g.roster[g.target],title=g.rank?'#'+g.rank:'Champion'
 let h=`<section><small>${esc(league())} · Wk ${g.week}</small><h1>${esc(g.n)}</h1><b>${g.stage?g.w-g.aw:g.aw}–${g.stage?g.l-g.al:g.al} ${g.stage?'PRO':'AM'}</b> / ${g.division} / ${g.stage?title:g.rank+' wins to belt'}</section>`
 if(g.phase==='home'){
 if(tab)h=btn('‹ Career home','go(0)')+'<small>'+pages[tab]+' / '+esc(g.n)+'</small>'
-if(tab===4)h+=newsroom(g)
+if(tab===6)h+=feed(g);if(tab===7)h+=looksUI(g);if(tab===4)h+=newsroom(g)
 if(!tab){
 h+='<div class=row><small>Fans <b>'+g.fans+'</b></small><small>Cash <b>$'+g.cash.toLocaleString()+'</b></small><small>Camp <b>'+g.slots+'/3</b></small></div>'
 if(g.rest)h+=btn('Medical hold · Recover '+g.rest+' weeks','game.week+=game.rest;game.rest=0;draw()',true)
 h+='<div class=row>'+btn('Camp · '+g.xp+' XP','go(1)',!!g.slots)+btn('Rankings','go(2)')+'</div>'
+let latest=g.world.events[0],next=schedule(g,g.week+1)
+h+='<article><small>World tour · '+(latest?'Week '+latest.at:'Coming up')+'</small><p>'+esc(latest?latest.results[0].text:next.city+' · '+next.bouts[0].left.name+' vs '+next.bouts[0].right.name)+'</p>'+btn('Explore events →','pane=0;go(6)')+'</article>'
 if(g.result)h+='<details><summary>Last fight · '+esc(g.result)+'</summary>'+btn('Full history','go(5)')+'</details>'
 if(g.clips.length)h+='<details><summary>Latest media · '+g.heat+' heat</summary><p>'+esc(g.clips[0].detail)+'</p>'+btn('Press room','go(4)')+'</details>'
 if(!g.rank&&g.stage<3)h+='<h2>Championship secured</h2>'+btn('Sign with '+leagues[g.stage+1]+' →','advance()',true)
@@ -495,7 +673,7 @@ let age=+$('newAge').value,cm=+$('newHeight').value,reach=+$('newReach').value,n
 if(![age,cm,reach].every(Number.isInteger)||age<18||age>50||cm<140||cm>230||reach<130||reach>250||!nation)return alert('Enter nationality, age 18–50, height 140–230 cm and reach 130–250 cm.')
 Object.assign(game.bio,{age,cm,reach,nation});draw()
 }
-function resetCareer(){if(confirm('Delete this v0.5 career?')){game=null;save();tab=0;setup()}}
+function resetCareer(){if(confirm('Delete this v0.6 career?')){game=null;save();tab=0;setup()}}
 try{if(key==='fc4-0'&&localStorage.getItem(key)===null){if(localStorage.getItem('full-contact-v3')!==null)game=JSON.parse(localStorage.getItem('full-contact-v3'));else if(localStorage.getItem('full-contact-v2')!==null)game=JSON.parse(localStorage.getItem('full-contact-v2'))
 else{game=JSON.parse(localStorage.getItem('full-contact-v1'));if(game)init()}}}catch{}
 draw()
