@@ -3,8 +3,9 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:var(--base,#101214);color:#f7f5ec;font:16px system-ui}main{max-width:530px;margin:auto;padding:22px 18px 60px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}small,label,summary{font:bold 12px monospace;letter-spacing:1px;text-transform:uppercase;color:#bac1c5}strong,b{color:var(--accent,#dbff56)}header{border-bottom:1px solid #363b40;padding-bottom:17px}i{font:italic 1000 22px Arial;letter-spacing:-1px}h1{font:italic 1000 clamp(36px,11vw,56px)/.98 Arial;letter-spacing:-2px;text-transform:uppercase;margin:12px 0;overflow-wrap:anywhere}section{background:linear-gradient(110deg,var(--panel,#262c30),transparent),repeating-linear-gradient(120deg,#22282b 0 12px,#292f32 12px 14px);padding:20px;margin:20px 0;border-left:4px solid var(--accent,#dbff56);border-radius:5px}p{color:#cbd1d3;line-height:1.5}input,select,button,textarea{width:100%;background:#212629;border:1px solid #383f43;border-radius:9px;color:white;font:500 16px system-ui;padding:13px;margin:7px 0 13px;min-width:0}textarea{height:180px;font:14px monospace}button,summary{cursor:pointer}button{font-weight:700;margin:5px 0}button:first-of-type.primary,.primary{background:var(--accent,#dbff56);color:#121509;border:none}button:active{transform:scale(.98)}details{margin-top:22px}summary{padding:13px 0}label{display:block;margin-top:6px}meter{width:100%;height:18px;accent-color:var(--accent,#dbff56)}#warning{color:salmon}hr{border:0;border-top:1px solid #353a3c;margin:18px 0}
 nav{display:flex;gap:4px;position:sticky;top:0;background:var(--base,#101214);padding:7px 0;z-index:2}nav button{font-size:14px;padding:12px 0}article{background:#1a1e21;border:1px solid #333b40;border-radius:13px;padding:15px;margin:12px 0;overflow-wrap:anywhere}h2{margin:8px 0}h1{font-size:36px}button:disabled{opacity:.48}button small{display:block;margin-top:5px}progress{width:100%;accent-color:var(--accent,#dbff56);height:9px}em{color:#ffac79}body{overflow-wrap:anywhere}section{margin-bottom:8px}header{position:sticky;top:0;background:var(--base,#101214);z-index:4;padding:7px 0;gap:8px}main{padding-top:0}header button{width:44px;margin:0;padding:8px;font-size:21px}header small{font-size:10px}header i{font-size:20px}section{padding:15px;margin:14px 0}h1{font-size:30px;margin:8px 0}dialog{background:#14181b;border:1px solid #333c41;color:#f6f6ef;width:min(92vw,410px);border-radius:16px;padding:20px}dialog::backdrop{background:#050708ba}#drawer{margin:0 auto 0 0;border-radius:0;width:min(86vw,355px);max-height:none;height:100dvh;overflow:auto;padding-bottom:50px}#drawer[open]{animation:slide .18s ease-out}@keyframes slide{from{transform:translateX(-100%)}}#links button,.quote{text-align:left}#links button{margin:3px 0}button small{margin:0 0 5px;color:#c5d0d6}button.quote small{color:var(--accent,#dbff56)}.row button{min-width:0}#guide small{color:var(--accent,#dbff56)}h2{font-size:22px}details{margin-top:10px}input[type=range]{accent-color:var(--accent,#dbff56);padding:0}footer{margin-top:20px}#updates{color:var(--accent,#dbff56)}button{touch-action:manipulation}.grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}#drawer select{margin:4px 0}#drawer button{padding:10px}summary{line-height:1.5}main{padding-bottom:105px}header i{font-size:19px}section{margin:12px 0}article{padding:14px}footer{display:none}#drawer .grid button{font-size:14px}.dock{position:fixed;inset:auto 0 0;margin:auto;max-width:530px;z-index:5;background:var(--base);padding:8px 10px calc(9px + env(safe-area-inset-bottom));border-top:1px solid #ffffff25}.dock button,.strip button{padding:13px 2px;margin:0;font-size:13px}.dock button:not(.primary){background:transparent;border:0;color:#bdc4cc}.strip{display:flex;gap:5px;margin:8px 0}.node span{display:block;color:#bbc3cb;font:12px system-ui;margin-top:6px}.tree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;text-align:center;padding:14px 0;border-block:2px solid #52626b;margin:14px 0}.tree>div{position:relative;min-width:0}.tree>div:before{content:'';position:absolute;top:22px;bottom:-15px;left:50%;width:2px;background:#52626b;z-index:-1}.tree .node{min-height:106px;font-size:13px;padding:8px 3px}.tree small{font-size:10px}.node:disabled{opacity:.76}.node.owned{border-color:var(--accent);color:var(--accent)}.node:not(:disabled){border-color:var(--accent)}.post .follow7{width:auto;padding:7px;font-size:12px}.post p{white-space:pre-wrap;line-height:1.45}#text7{height:90px}.actions{margin-top:10px}details summary{cursor:pointer}h2{font-size:21px}.meters8{display:grid;grid-template-columns:repeat(3,1fr);padding:10px 6px;gap:7px;background:#171d21}.meters8 small,.anatomy small,.mid8 small{font-size:10px;letter-spacing:.4px}.meters8 progress,.mid8 progress{display:block;height:6px;margin-top:4px}.meters8 span:last-child progress{accent-color:#ff936c}.event8{border-left:3px solid var(--accent)}.ring8,.clock8,.names8,.cmp{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;text-align:center;gap:4px}.names8{grid-template-columns:1fr auto 1fr;margin:10px 0;font-size:15px}.names8 b:first-child,.cmp b:first-child,.mid8 b:first-child{color:#ff827d}.names8 b:last-child,.cmp b:last-child,.mid8 b:last-child{color:#77bdff}.clock8{font:700 13px monospace;letter-spacing:1px}.clock8 strong{font:900 29px system-ui;color:white;font-variant-numeric:tabular-nums}.ring8{padding:8px 0;background:radial-gradient(ellipse at bottom,#303a46,#12181e);border-radius:14px}.anatomy svg{display:block;margin:auto;height:127px}.gas8,.split8{height:6px;border-radius:8px;margin:4px 8px;background:linear-gradient(90deg,var(--side) var(--fill),#424953 0)}.mid8 div{display:flex;justify-content:space-between;align-items:center;font:700 11px system-ui;margin:10px 0}.mid8 b{font-size:15px;min-width:23px}.corner8{margin:9px 0;padding:9px 12px;border-left:3px solid var(--accent);background:#1f2828;border-radius:4px;font-size:14px}.urgent{background:#47221d;border-color:coral}.urgent small{color:#ffc69a}.split8{background:linear-gradient(90deg,#ff7569 var(--split),#68b8ff 0);width:100%;margin:4px 0}.cmp{grid-template-columns:1fr 1.6fr 1fr;padding:8px 0}.cmp b{font-size:19px}.roundline{display:grid;grid-template-columns:28px 1fr 40px;gap:12px;margin:12px 0;font:12px monospace}.log8{max-height:245px;overflow:auto}.recap8{background:linear-gradient(120deg,#303841,#181b1d);border-radius:14px;margin:12px 0;padding:17px}.rally{background:linear-gradient(125deg,#802221,#4d2542 58%,#101731);border:1px solid #ff9657}.rally h1{color:#ffe098;font-size:clamp(28px,9vw,43px);letter-spacing:-1px}.rally small{color:white}@media(prefers-reduced-motion:no-preference){.rally{animation:hit8 .45s ease-out}}@keyframes hit8{0%{transform:scale(.93);filter:brightness(2.1)}100%{transform:scale(1);filter:brightness(1)}}.fast8{display:flex;gap:8px}.fast8 button{font-size:14px;padding:13px 2px}.last8{font-size:14px;padding:8px 0;color:#ced6df}#app select[aria-label=Mode]{margin:2px 0;padding:10px}button:disabled{cursor:default}
-</style>
-<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><small>Career / 0.8</small></header><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
+body{background:radial-gradient(ellipse at 70% 0%,#25303862,transparent 52%),var(--base,#0c1013);min-height:100vh}main{max-width:560px;padding-inline:15px}header{padding:10px 0;border-color:#ffffff20}header i{font-size:22px}button{border-radius:12px;background:#23292e;border-color:#ffffff10;font-size:15px}button.primary{font-weight:850}article{border:1px solid #ffffff12;background:linear-gradient(125deg,#20262b,#161b20);border-radius:16px}summary{color:#d5d9dc}.ticket,.demo9{isolation:isolate;position:relative;overflow:hidden;border-radius:18px;background:repeating-linear-gradient(122deg,#ffffff06 0 2px,transparent 2px 9px),linear-gradient(120deg,#121821 30%,var(--shade,#395240));border:1px solid #ffffff22;padding:20px 15px;margin:12px 0}.ticket:after,.demo9:after{content:"";position:absolute;z-index:-1;right:-50px;top:-46px;width:180px;height:180px;transform:rotate(22.5deg);border:18px double var(--ink,var(--accent,#dbff56));opacity:.16;border-radius:31%}.pack2:after{border-radius:100%;background:repeating-linear-gradient(#f795d9 0 6px,transparent 6px 10px)}.pack3:after{transform:rotate(45deg);border-radius:8%}.pack4:after{border-radius:0;transform:skew(-24deg);background:repeating-linear-gradient(90deg,#fff 0 9px,#000 9px 20px)}.pack6:after{border-radius:50%;border-width:42px}.ticket h1{max-width:87%;font:italic 1000 clamp(28px,8.3vw,43px)/1 Arial;margin:10px 0 4px}.ticket strong{color:var(--ink);text-transform:uppercase;letter-spacing:1.4px;font-size:13px}.stamp{position:absolute;right:14px;bottom:7px;font:italic 1000 42px Arial;color:var(--ink);opacity:.58;z-index:-1}.rec9{margin-top:14px;font:700 12px monospace;max-width:82%}.ticket small{font-size:10px}.list9{text-align:left}.mini9,.tip9 button{width:auto;padding:8px 12px;font-size:13px}.tip9{padding:12px;background:#293533;border-left:3px solid var(--accent);font-size:14px;line-height:1.5;border-radius:8px;margin:9px 0;display:flow-root}.tip9 button{float:right;margin:0 0 0 8px}.dock{box-shadow:0 -12px 25px #0004;max-width:560px}.dock button{font-weight:750}.dock button.primary{background:#ffffff10;color:var(--accent);border-bottom:3px solid var(--accent)}.match9{border-top:3px solid var(--accent)}.match9 h2{font:italic 900 25px Arial;text-transform:uppercase}.match9 small{font-size:11px}.chip9{font:bold 11px monospace;letter-spacing:1px;text-transform:uppercase;color:var(--accent)}.broadcast9{border-top:4px solid var(--ink);padding:6px 0;background:linear-gradient(var(--shade),transparent);font:700 11px monospace;letter-spacing:2px;text-align:center}.fast8 button{font-size:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}select{max-width:100%}
+@media(prefers-reduced-motion:no-preference){.ticket:not(.pack0):before,.broadcast9:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(114deg,transparent 40%,#ffffff20 49%,transparent 55%);animation:gloss9 7s ease-in-out infinite}@keyframes gloss9{0%,60%{transform:translateX(-110%)}100%{transform:translateX(110%)}}}.broadcast9{position:relative;overflow:hidden}.stamp{line-height:1}.demo9 small{color:#d6ff97}.names8 b{overflow-wrap:anywhere}.ticket .stamp{font-size:35px;opacity:.5}.ticket .rec9{max-width:76%}.ticket h1{text-wrap:balance}.grid button{overflow-wrap:anywhere}.fast8 button{font-size:13px}body{overflow-x:hidden}</style>
+<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><small>Career / 0.9</small></header><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
 <script>
 const styles=['Boxing','Kickboxing','Muay Thai','Jiu-Jitsu','Wrestling','Capoeira','Judo','Sambo']
 const stock={promotion:'Motor City Combat',fighters:['Eli Mercer','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Tomas Silva'].map((name,i)=>({name,style:styles[i],rating:38+i*4}))}
@@ -165,7 +166,7 @@ src.connect(filter).connect(gain8).connect(c.destination);src.start();src.onende
 }
 function figure8(d,side,cuts,energy){
 let base=side?'#69bbff':'#ff7976',color=v=>v>=70?'#ff3e35':v>=42?'#ff8734':v>=18?'#ffd36d':'#bccad3'
-return '<div class=anatomy style="--side:'+base+'"><svg viewBox="0 0 100 178" role="img" aria-label="Damage '+d.join(', ')+'"><ellipse cx="50" cy="173" rx="31" ry="3" fill="#0006"/><g stroke="#10161c" stroke-width="1.6" stroke-linejoin="round"><path fill="'+color(d[0])+'" d="M39 14Q39 2 50 2T61 14L59 23L54 29H46L41 23Z"/><path fill="'+color(d[1])+'" d="M43 28L37 32L23 36L19 47L25 53L32 48L34 64L38 75L36 86H64L62 75L66 64L68 48L75 53L81 47L77 36L63 32L57 28L50 33Z"/><g fill="'+color(d[2])+'">'+[0,1].map(i=>'<g transform="'+(i?'translate(100 0) scale(-1 1)':'')+'"><path d="M36 91L30 110L29 128L25 143L23 162L15 169L17 173L31 171L32 164L39 145L39 132L47 113L50 99Z"/><path fill="#8895a6" d="M20 45L15 65L11 86L15 94L20 90L20 83L26 68L30 49Z"/><path fill="'+base+'" d="M11 82L19 83L20 92L15 98L9 94Z"/></g>').join('')+'</g><path fill="'+base+'" d="M35 82H65L72 106L55 110L50 99L45 110L28 106Z"/><path fill="none" opacity=".4" d="M34 50L49 54L66 50M50 40V77M39 63H61M39 71H61M35 88H65"/>'+(cuts?'<path stroke="#ce1d30" stroke-width="4" d="M40 15l8 -4"/>':'')+'</g></svg><div class=gas8 style="--fill:'+clamp8(energy)+'%"></div><small>Gas '+Math.round(energy)+' · '+cuts+' cuts</small></div>'
+return '<div class=anatomy style="--side:'+base+'"><svg viewBox="0 0 100 178" role="img" aria-label="Damage '+d.join(', ')+'"><ellipse cx="50" cy="173" rx="31" ry="3" fill="#0006"/><g stroke="#10161c" stroke-width="1.6" stroke-linejoin="round"><path fill="'+color(d[0])+'" d="M39 14Q39 2 50 2T61 14L59 23L54 29H46L41 23Z"/><path fill="'+color(d[1])+'" d="M43 28L37 32L23 36L19 47L25 53L32 48L34 64L38 75L36 86H64L62 75L66 64L68 48L75 53L81 47L77 36L63 32L57 28L50 33Z"/><g fill="'+color(d[2])+'">'+[0,1].map(i=>'<g transform="'+(i?'translate(100 0) scale(-1 1)':'')+'"><path d="M36 91L30 110L29 128L25 143L23 162L15 169L17 173L31 171L32 164L39 145L39 132L47 113L50 99Z"/><path fill="#8895a6" d="M20 45L15 65L11 86L15 94L20 90L20 83L26 68L30 49Z"/><path fill="'+base+'" d="M11 82L19 83L20 92L15 98L9 94Z"/></g>').join('')+'</g>'+(side?'<path fill="#69bbff" d="M35 82H65L72 106L55 110L50 99L45 110L28 106Z"/>':trunks9(game.brand.gear))+'<path fill="none" opacity=".4" d="M34 50L49 54L66 50M50 40V77M39 63H61M39 71H61M35 88H65"/>'+(cuts?'<path stroke="#ce1d30" stroke-width="4" d="M40 15l8 -4"/>':'')+'</g></svg><div class=gas8 style="--fill:'+clamp8(energy)+'%"></div><small>Gas '+Math.round(energy)+' · '+cuts+' cuts</small></div>'
 }
 function read8(rows){
 let w=0,l=0
@@ -323,7 +324,7 @@ redraw()
 function network(g){
 let a=g.social;a.seen=a.num;save()
 let posts=a.posts.filter(p=>[true,p.mention||p.replies.some(r=>r[0]===g.n),g.world.watch.includes(p.uid)||p.ids.some(x=>g.world.watch.includes(x)),p.mine,true][channel]);if(channel===4)posts.sort((a,b)=>b.likes+5*b.replies.length-a.likes-5*a.replies.length)
-return meter8(g)+'<div class=row><h2>Ringside</h2><b>'+g.fans+' fans</b></div><small>Simulated social network · Career only</small><details><summary>＋ Post or call out a fighter</summary><textarea maxlength=220 id=text7 placeholder="What’s on your mind?"></textarea><select id=target7 aria-label="Call out"><option value="-1">Regular post</option>'+g.roster.map((f,i)=>f?'<option value="'+i+'">Call out '+esc(f.name)+'</option>':'').join('')+'</select>'+btn('Publish in game','sendPost()',true)+'</details><div class=strip>'+['New','Tags','Watch','Mine','Hot'].map((s,i)=>btn(s,'channel='+i+';draw()',i===channel)).join('')+'</div>'+(posts.map(p=>'<article class=post><div class=row><b>'+esc(p.author)+'</b>'+(Number.isInteger(p.uid)&&p.uid>0?'<button class=follow7 onclick="trackFromFeed('+p.uid+')">'+(g.world.watch.includes(p.uid)?'✓ Following':'+ Follow')+'</button>':'')+'<small>W'+p.week+'</small></div><p>'+esc(p.body)+'</p><div class=strip>'+btn((p.liked?'♥ ':'♡ ')+(p.likes+Number(!!p.liked)),'react('+p.id+',0)',p.liked)+btn('Reply '+p.replies.length,'react('+p.id+',1)')+(p.mine?'':btn(p.shared?'Shared':'Share','react('+p.id+',3)'))+'</div>'+(selectedPost===p.id?p.replies.map(r=>'<p><b>'+esc(r[0])+'</b> '+esc(r[1])+'</p>').join('')+'<input id=response7 aria-label="Your reply" placeholder="Reply…" maxlength=180>'+btn('Send reply','react('+p.id+',2)'):'')+'</article>').join('')||'<p>No posts yet. Follow fighters in World tour to see their future results.</p>')
+return meter8(g)+'<div class=row><h2>Ringside</h2><b>'+g.fans+' fans</b></div><small>Simulated social network · Career only</small><details><summary>＋ Post or call out a fighter</summary><textarea maxlength=220 id=text7 placeholder="What’s on your mind?"></textarea><select id=target7 aria-label="Call out"><option value="-1">Regular post</option>'+g.roster.map((f,i)=>f?'<option value="'+i+'">Call out '+esc(f.name)+'</option>':'').join('')+'</select>'+btn('Publish in game','sendPost()',true)+'</details><div class=strip>'+['New','Tags','Watch','Mine','Hot'].map((s,i)=>btn(s,'channel='+i+';draw()',i===channel)).join('')+'</div>'+(posts.map(p=>'<article class=post><div class=row><b>'+esc(p.author)+'</b>'+(Number.isInteger(p.uid)&&p.uid>0?'<button class=follow7 onclick="trackFromFeed('+p.uid+')">'+(g.world.watch.includes(p.uid)?'✓ Following':'+ Follow')+'</button>':'')+'<small>W'+p.week+'</small></div><p>'+esc(p.body)+'</p><div class=strip>'+btn((p.liked?'♥ ':'♡ ')+(p.likes+Number(!!p.liked)),'react('+p.id+',0)',p.liked)+btn('Reply '+p.replies.length,'react('+p.id+',1)')+(p.mine?'':btn(p.shared?'Shared':'Share','react('+p.id+',3)'))+'</div>'+(selectedPost===p.id?p.replies.map(r=>'<p><b>'+esc(r[0])+'</b> '+esc(r[1])+'</p>').join('')+'<input id=response7 aria-label="Your reply" placeholder="Reply…" maxlength=180>'+btn('Send reply','react('+p.id+',2)'):'')+'</article>').join('')||'<p>No posts yet. Follow fighters in Fight World to see their future results.</p>')
 }
 const badges=['','✦','♛','⚡']
 function shop(g){
@@ -355,8 +356,8 @@ if(!res.ok)throw Error()
 let version=(await res.text()).match(/Career \/ (\d+\.\d+)/)
 if(!version)throw Error()
 let [major,minor]=version[1].split('.').map(Number)
-if(major>0||minor>8){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
-if(manual)box.textContent=minor===8?'Up to date · 0.8':'Site still serves '+version[1]
+if(major>0||minor>9){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
+if(manual)box.textContent=minor===9?'Up to date · 0.9':'Site still serves '+version[1]
 }catch{if(manual)box.textContent='Update check unavailable. Your game still works.'}
 }
 
@@ -453,7 +454,7 @@ let w=g.world,old=active(g)
 if(old>=0){
 let b=w.boards[old];b.list=g.roster.filter(Boolean);b.list.push(recruit(g,old,12,true));reignAfterVacancy(b,w.time)
 }
-g.stage++;g.rank=12;g.slots=3;focusBoard=-1
+g.ind.deal=null;g.ind.run=0;g.stage++;g.rank=12;g.slots=3;focusBoard=-1
 let k=active(g),b=w.boards[k];g.roster=b.list.slice(0,12);g.roster.push(null);b.list=[]
 tab=0;draw()
 }
@@ -475,6 +476,7 @@ for(let {idx,p,left,right} of c.bouts){
 let list=roster(g,idx),up=Math.random()<1/(1+Math.exp((left.rating-right.rating+2)/9)),winner=up?right:left,loser=up?left:right
 winner.w++;loser.l++;winner.streak=(winner.streak||0)+1;loser.streak=0
 let how=pick(['Decision','Decision','TKO','KO','Submission']),title=!p
+honors(g,winner.name,how,idx%3+1,title,winner.rating+5<=loser.rating)
 if(up)[list[p],list[p+1]]=[right,left]
 if(title)reign(g,idx,at)
 for(let f of [winner,loser]){
@@ -485,6 +487,7 @@ f.scout03.attr=f.scout03.attr.map(v=>Math.min(99,Math.max(1,v+change)))
 results.push({idx,ids:[winner.uid,loser.uid],text:winner.name+(title?(up?' takes the belt from ':' defends against '):' beats ')+loser.name+' · '+how+(winner.streak>=3?' · '+winner.streak+' straight':'')})
 }
 w.events.unshift({at,city:c.city,league:c.league,results});w.events.length=Math.min(w.events.length,40)
+if(at%52===0)awards9(g,at)
 if((at-w.start)%52===0){
 w.boards.forEach((b,k)=>{
 let a=roster(g,k)
@@ -523,13 +526,13 @@ save();for(let b of document.querySelectorAll('[data-watch="'+id+'"]'))b.textCon
 }
 function bioRow(g,f,i){
 if(!f)return '<article><b>'+esc(g.n)+' · You</b></article>'
-return '<details><summary>'+(i===0?'C':i>0?'#'+i:'★')+' · '+esc(f.name)+' · '+f.w+'–'+f.l+'</summary><p>'+esc(f.style)+' · '+f.rating+' OVR · '+f.streak+' straight</p>'+scout(f)+'<button data-watch="'+f.uid+'" onclick="follow('+f.uid+')">'+(g.world.watch.includes(f.uid)?'★ Following':'☆ Follow')+'</button>'+g.world.events.flatMap(e=>e.results.filter(x=>x.ids.includes(f.uid)).map(x=>'<p>W'+e.at+' · '+esc(x.text)+'</p>')).slice(0,5).join('')+'</details>'
+return '<details><summary>'+(i===0?'C':i>0?'#'+i:'★')+' · '+esc(f.name)+' · '+f.w+'–'+f.l+'</summary><p>'+esc(f.style)+' · '+f.rating+' OVR · '+f.streak+' straight · '+personality(f)+'</p>'+scout(f)+'<button data-watch="'+f.uid+'" onclick="follow('+f.uid+')">'+(g.world.watch.includes(f.uid)?'★ Following':'☆ Follow')+'</button>'+g.world.events.flatMap(e=>e.results.filter(x=>x.ids.includes(f.uid)).map(x=>'<p>W'+e.at+' · '+esc(x.text)+'</p>')).slice(0,5).join('')+'</details>'
 }
 function feed(g){
 let w=g.world,k=focusBoard<0?(active(g)<0?divisions.indexOf(g.division)*3:active(g)):focusBoard
-let h='<h2>World tour</h2><small>Week '+g.week+' · 24 divisions across 3 leagues</small><div class=grid>'+['Events','Divisions','Following','Careers'].map((n,i)=>btn(n,'pane='+i+';draw()',pane===i)).join('')+'</div>'
+let h=''
 if(pane===0){
-h+='<p>One show per week. Fights advance six weeks. You can also let the world move on between camps.</p>'+btn('Advance one week →','waitWeek()',true)
+h+='<article><small>On deck · Week '+(g.week+1)+'</small><h2>'+schedule(g,g.week+1).city+'</h2><p>Simulating advances pay, bills and recovery.</p>'+btn('Simulate event · 1 week','waitWeek()',true)+'</article>'
 for(let j=1;j<=3;j++){
 let c=schedule(g,g.week+j)
 h+='<details '+(j===1?'open':'')+'><summary>W'+c.at+' · '+c.city+' / '+c.league+'</summary>'+c.bouts.map(x=>'<article><small>'+divisions[Math.floor(x.idx/3)]+(x.p?'':' · Title')+'</small><p>'+esc(x.left.name)+' vs '+esc(x.right.name)+'</p>'+btn('Division →','focusBoard='+x.idx+';pane=1;draw()')+'</article>').join('')+'</details>'
@@ -537,7 +540,7 @@ h+='<details '+(j===1?'open':'')+'><summary>W'+c.at+' · '+c.city+' / '+c.league
 h+='<h2>Results</h2>'+w.events.map(e=>'<details><summary>W'+e.at+' · '+e.city+' / '+e.league+'</summary>'+e.results.map(x=>'<p>'+esc(x.text)+'</p>').join('')+'</details>').join('')
 }
 if(pane===1){
-h+='<select aria-label="League and weight" onchange="focusBoard=+this.value;draw()">'+w.boards.map((b,i)=>'<option value="'+i+'" '+(i===k?'selected':'')+'>'+org(i)+'</option>').join('')+'</select><section><small>Champion</small><h2>'+esc(champ(g,k))+'</h2></section><details><summary>Title lineage</summary>'+w.boards[k].line.map(x=>'<p>Week '+x.at+' · '+esc(x.name)+'</p>').join('')+'</details>'+roster(g,k).map((x,i)=>bioRow(g,x,i)).join('')
+h+='<p>Tap a fighter to see their record and follow them. C marks the champion.</p><select aria-label="League and weight" onchange="focusBoard=+this.value;draw()">'+w.boards.map((b,i)=>'<option value="'+i+'" '+(i===k?'selected':'')+'>'+org(i)+'</option>').join('')+'</select><section><small>Champion</small><h2>'+esc(champ(g,k))+'</h2></section><details><summary>Title lineage</summary>'+w.boards[k].line.map(x=>'<p>Week '+x.at+' · '+esc(x.name)+'</p>').join('')+'</details>'+roster(g,k).map((x,i)=>bioRow(g,x,i)).join('')
 }
 if(pane===2){
 let followed=w.boards.flatMap((b,i)=>roster(g,i).filter(f=>f&&w.watch.includes(f.uid)))
@@ -558,7 +561,7 @@ document.documentElement.style.setProperty('--base',b)
 document.documentElement.style.setProperty('--panel',c)
 document.querySelector('meta[name=theme-color]').content=b
 }
-const pages=['Career','Training camp','Rankings','Fighter profile','Press room','Fight history','World tour','Shop','Skills','Ringside','Calendar & life','Reputation']
+const pages=['Career','Training camp','Rankings','Fighter profile','Press room','Fight history','Fight World','Shop','Skills','Ringside','Calendar & life','Reputation']
 function menu(){
 if(playing){playing=false;clearTimeout(timer);draw()}
 let g=game
@@ -566,18 +569,164 @@ $('links').innerHTML=(g?.phase==='home'?'<div class=grid>'+pages.map((s,i)=>btn(
 $('drawer').showModal()
 }
 function closeMenu(){$('drawer').close()}
-function go(i){closeMenu();tab=i;preview=-1;draw()}
-const lessons=[
-['Your first camp','Open Training camp. You have three sessions before every fight. Use Film study for a one-fight bonus or a Technical session to earn XP. Skills cost XP only, even when camp is over.'],
-['Pick an opponent','Return to Career and open Scout fighter. Compare reach, skills and traits. Accepting locks in your training. Win the amateur title to get paid offers.'],
-['Meet the press','Pick a response or skip. A bold prediction can win fans, but reporters remember a broken promise. See the full exchange in Press room.'],
-['Fight night','Choose a mode above the clock. Round by round is a good start. Pressure spends stamina faster. Conserve slows the pace. You’re in red on the left.'],
-['Keep your career','Open ☰ for rankings, fight history or five save slots. Your progress saves on this device. Use Download backup before changing phones.']]
+function go(i){closeMenu();if(i===6&&tab!==6)pane=0;tab=i;preview=-1;draw()}
+let storeTab=0,pressTab=0,search9=''
+const packs=[
+['Original','Lime / FC','',0,'#dbff56','#343e2e'],
+['Motor City','Steel grille','313',75,'#59dcff','#15365f'],
+['Osaka Nights','Neon sun','夜',125,'#ff7aad','#442073'],
+['Main Event','Champagne foil','★',175,'#ffdb83','#805018'],
+['White Noise','Monochrome','///',100,'#faf6ed','#535769'],
+['After Hours','Ultraviolet','✦',150,'#c4a1ff','#3b218a'],
+['Rio Heat','Tropical','◆',100,'#ffb840','#006755']]
+function identity(g,i=g.brand.skin){
+let p=packs[i]||packs[0]
+return '<div class="ticket pack'+i+'" style="--ink:'+p[4]+';--shade:'+p[5]+'"><div class=stamp>'+(p[2]||'FC')+'</div><small>'+esc(league())+' / '+esc(g.division)+'</small><h1>'+esc(g.n)+'</h1><strong>'+esc(g.brand.alias||p[1])+'</strong><div class=rec9>'+g.w+'–'+g.l+' · '+esc(g.a)+' · '+(g.stage?(g.rank?'#'+g.rank:'Champion'):'Amateur')+'</div></div>'
+}
+function export9(){
+let g=game,p=packs[g.brand.skin],c=document.createElement('canvas');c.width=1080;c.height=1920
+let ctx=c.getContext('2d'),gr=ctx.createLinearGradient(0,100,1080,1800)
+gr.addColorStop(0,'#0a0d10');gr.addColorStop(.56,p[5]);gr.addColorStop(1,'#090d12');ctx.fillStyle=gr;ctx.fillRect(0,0,1080,1920)
+function label(t,y,size,color='#fff',font='900'){ctx.font=font+' '+size+'px Arial';ctx.fillStyle=color;ctx.fillText(t,80,y,920)}
+for(let i=0;i<7;i++){ctx.strokeStyle=p[4]+'4a';ctx.lineWidth=5;ctx.beginPath();for(let n=0;n<9;n++){let x=(n+.5)*Math.PI/4;ctx.lineTo(850+Math.cos(x)*(240+i*44),640+Math.sin(x)*(240+i*44))}ctx.stroke()}
+label('FULL CONTACT',208,78,p[4],'italic 900');label(league().toUpperCase(),295,40);label(g.division.toUpperCase(),355,36)
+label(p[2]||'FC',717,190,p[4]);if(g.belts.length){label('★  '.repeat(g.belts.length)+' / '+g.def+' DEFENSES',805,38,p[4])}label(g.brand.alias.toUpperCase()||p[0].toUpperCase(),900,55,p[4]);label(g.n.toUpperCase(),1040,120,'white','italic 900')
+label(g.w+'–'+g.l+'   /   '+g.a,1175,85);label(g.result||'AMATEUR DEBUT',1350,49);label(g.fans+' FANS     /     '+g.life.buzz+' HYPE',1490,38,p[4]);label('MMA CAREER SIMULATOR    •    '+date8(g),1670,33)
+let a=document.createElement('a');a.href=c.toDataURL();a.download='Full-Contact-Card.png';a.click()
+}
+function style9(i){
+let g=game,b=g.brand
+if(!b.items.includes(i)){
+if(preview!==i||g.kit.coins<packs[i][3])return
+g.kit.coins-=packs[i][3];b.items.push(i)
+}
+b.skin=i;preview=-1;redraw()
+}
+const kits9=[['Corner red','#ec4f55','#fff','FC',0],['Night shift','#151c27','#dbff56','01',50],['Motor City','#1350a7','#f7f3dc','313',85],['Ronin','#f7f1ea','#d61e3c','●',95],['Black label','#171414','#ebbf61','★',140],['Deep water','#133343','#35ffdb','FC',65],['Heatwave','#ce3965','#ffea70','07',105]]
+function trunks9(i){
+let [name,b,c,mark]=kits9[i]||kits9[0]
+return '<g><path fill="'+b+'" d="M35 82H65L72 106L55 110L50 99L45 110L28 106Z"/><path fill="'+c+'" stroke="none" d="M35 83H65V87H35Z M29 105L34 90L36 90L32 105Z M71 105L66 90L64 90L68 105Z"/><path stroke="'+c+'" stroke-width="1.5" d="M30 105L44 108M56 108L70 105"/><text x="59" y="100" text-anchor="middle" font-size="6" fill="'+c+'" stroke="none" font-family="Arial" font-weight="900">'+mark+'</text></g>'
+}
+function wardrobe9(g){
+let b=g.brand
+return '<h2>Fight kits · '+g.kit.coins+' cr</h2><p>Wear these in the live damage view. Your corner markers stay red. Every kit is cosmetic.</p><div class=grid>'+kits9.map(([name,bg,ink,mark,cost],i)=>'<article style="margin:3px;padding:10px"><svg viewBox="22 77 56 40" aria-label="'+name+'"><g stroke="#06080c">'+trunks9(i)+'</g></svg><b>'+name+'</b>'+(b.gear===i?'<p>Equipped</p>':b.kits.includes(i)?btn('Wear','wear9('+i+')'):preview===i?btn('Confirm '+cost,'wear9('+i+')',true)+btn('Cancel','preview=-1;redraw()'):node(cost+' credits','Unlock','preview='+i+';redraw()',g.kit.coins<cost))+'</article>').join('')+'</div>'
+}
+function wear9(i){
+let g=game,b=g.brand,c=kits9[i][4]
+if(!b.kits.includes(i)){
+if(preview!==i||g.kit.coins<c)return
+b.kits.push(i);g.kit.coins-=c
+}
+b.gear=i;preview=-1;redraw()
+}
+
+function store9(g){
+let b=g.brand
+let h='<div class=strip>'+['Packs','Themes','My card','Kits'].map((s,i)=>btn(s,'storeTab='+i+';preview=-1;draw()',storeTab===i)).join('')+'</div>'
+if(storeTab===3)return h+wardrobe9(g)
+if(storeTab===1)return h+shop(g)
+h+='<div class=row><h2>Fight packs</h2><b>'+g.kit.coins+' credits</b></div><p>Banner, broadcast colors and a downloadable story card. Earn 25 credits per fight. No cash purchases.</p>'
+if(storeTab===2)return h+identity(g)+'<label>Nickname<input id=alias9 maxlength=22 value="'+esc(b.alias)+'"></label>'+btn('Save nickname',"game.brand.alias=document.getElementById('alias9').value.trim().replace(/[<>]/g,'');draw()")+btn('Download story card ↓','export9()',true)
+return h+packs.map((p,i)=>'<article><div class=row><b>'+p[0]+'</b><small>'+p[1]+'</small></div>'+identity(g,i)+(b.skin===i?btn('Equipped · My card →','storeTab=2;draw()'):b.items.includes(i)?btn('Equip','style9('+i+')'):preview===i?btn('Confirm · '+p[3]+' credits','style9('+i+')',true)+btn('Cancel','preview=-1;redraw()'):node('Unlock · '+p[3]+' credits',g.kit.coins<p[3]?'Need '+(p[3]-g.kit.coins)+' more':'Preview above','preview='+i+';redraw()',g.kit.coins<p[3]))+'</article>').join('')
+}
+function personality(f){return ['Showman','Technician','Respectful','Trash talker','Quiet','Joker'][((f.uid||0)+f.name.length)%6]}
+function all9(g){
+return g.world.boards.flatMap((b,k)=>roster(g,k).map((f,i)=>({k,i,f:f||{name:g.n,w:g.w-g.aw,l:g.l-g.al,rating:g.skills.find(t=>t.s===g.a).value,streak:g.ind.run,style:g.a}})))
+}
+function board9(g){
+let h='<p>Watch the pro leagues here. Book your own fights on Home.</p><div class=grid>'+['Fight cards','Rankings','Following','Prospects','Pound for pound','Awards'].map((s,i)=>btn(s,'pane='+i+';draw()',pane===i)).join('')+'</div>'
+h+='<div class=row><input aria-label="Find fighter" placeholder="Find a pro fighter" id=find9 maxlength=45 value="'+esc(search9)+'"><button style="width:88px" onclick="search9=document.getElementById(\'find9\').value.trim();pane=6;draw()">Find</button></div>'
+if(pane<4)return h+feed(g)
+let list=all9(g)
+if(pane===5)return h+'<h2>Annual honors</h2><p>Next ceremony in '+(52-g.week%52)+' weeks. Results are counted from v0.9 onward.</p>'+g.ind.awards.map(a=>'<article><small>Season '+a.year+'</small>'+a.prizes.map(([n,v])=>'<p>'+n+'<br><b>'+esc(v)+'</b></p>').join('')+'</article>').join('')
+if(pane===4){let points=({f,i,k})=>f.rating+Math.min(16,f.streak*3)+(12-i)*1.5+(k%3)*4+Math.min(6,f.w*.25)-f.l*.5
+list.sort((a,b)=>points(b)-points(a));h+='<h2>Top 15</h2><p>Across all weights. Form, rating, league, rank and record count.</p>'}
+else list=list.filter(x=>x.f.name.toLowerCase().includes(search9.toLowerCase()))
+return h+(list.slice(0,pane===4?15:35).map(({f,k,i},j)=>'<button class=list9 onclick="focusBoard='+k+';pane=1;draw()"><b>'+(pane===4?j+1+'. ':'')+esc(f.name)+'</b> · '+f.w+'–'+f.l+'<small>'+org(k)+' / '+(i?'#'+i:'Champion')+' ↗</small></button>').join('')||'<p>No matches. Try part of a surname.</p>')
+}
+function honors(g,name,method,stage,title,upset=false){
+let all=g.ind.pool,entry=all.find(x=>x.name===name)
+if(!entry){entry={name,points:0,w:0,subs:0,ko:0,titles:0,upsets:0};all.push(entry)}
+entry.points+=stage+1+(title?5:0)+(upset?2:0);entry.w++;entry.subs+=Number(method.includes('Sub'));entry.ko+=Number(method.includes('KO'));entry.titles+=Number(title);entry.upsets+=Number(upset)
+}
+function awards9(g,week){
+let a=g.ind,prizes=[]
+for(let [label,key] of [['Fighter of the year','points'],['Knockout leader','ko'],['Submission leader','subs'],['Title wins','titles'],['Upset leader','upsets']]){
+let top=[...a.pool].sort((x,y)=>y[key]-x[key]||y.points-x.points)[0]
+if(top?.[key])prizes.push([label,top.name+' · '+top[key]])
+}
+if(prizes.length){a.awards.unshift({year:week/52,prizes});postFeed(g,'Fight Desk','Season '+week/52+' honors · '+prizes[0][1]+' points. See all awards in Fight World.')}
+a.pool=[]
+}
+const dealTypes=['Guaranteed','Win bonus','Short contract']
+function terms9(g,i){
+let base=[0,700,4500,22000][g.stage]*(1+Math.min(.65,(g.life.buzz+g.life.rep)/330))
+return {i,left:[4,3,2][i]+Number(!!g.ind.counter),show:Math.round(base*[1.5,.8,1][i]*(g.ind.counter?1.15:1)),bonus:Math.round(base*[.35,1.9,.85][i])}
+}
+function deal9(g){
+let a=g.ind.deal
+if(a?.left)return '<details><summary>'+dealTypes[a.i]+' · '+a.left+' fights left</summary><p>$'+a.show+' guaranteed / $'+a.bonus+' win bonus. Both double for title fights.</p></details>'
+return '<h2>Choose a contract</h2><p>Hype and reputation set your offers. Renegotiate after the last fight.</p>'+btn(g.ind.counter?'✓ Longer term · +15% guaranteed · Undo':'Counter for 15% more guaranteed / +1 fight','game.ind.counter=!game.ind.counter;draw()')+dealTypes.map((n,i)=>{let d=terms9(g,i);return node(n+' · '+d.left+' fights','$'+d.show+' guaranteed + $'+d.bonus+' to win','game.ind.deal=terms9(game,'+i+');game.ind.counter=false;draw()')}).join('')
+}
+function pay9(g,win){
+if(!g.stage)return 0
+let d=g.ind.deal||terms9(g,2);g.ind.deal=d;d.left=Math.max(0,d.left-1)
+return (d.show+(win?d.bonus:0))*(!g.rank||!g.target?2:1)+Math.floor(g.fans/10)
+}
+function matches(g){
+if(!g.stage)return [g.rank-1]
+if(!g.rank)return [1,2]
+if(g.rank===1)return [0]
+let jump=g.ind.run>=2||g.life.buzz>=50?4:2
+let rivals=g.roster.map((f,i)=>({i,h:g.feuds.find(x=>x.name===f?.name)?.heat||0})).filter(x=>x.i>0&&x.i<g.rank&&g.rank-x.i<=5&&x.h>=20).sort((a,b)=>b.h-a.h)
+return [g.rank-1,rivals[0]?.i??Math.max(1,g.rank-jump)]
+}
+function prepare9(g){
+g.brand??={skin:0,items:[0],alias:''}
+g.brand.gear??=0;g.brand.kits??=[0]
+g.ind??={pool:[],awards:[],run:0,deal:null,spoken:-1,mentions:[]}
+}
+const lessons9=[
+['Start in Detroit','Win your amateur bouts to earn a belt and a pro contract. A loss lets you try again. Your career saves automatically on this device.','Home · your next opponent',0],
+['Spend your three sessions','Technical sessions earn XP. Cardio and film give temporary bonuses. Try one of each before your debut. Booking locks your camp.','Camp · three sessions',1],
+['Build your style','Spend XP under Skills without using camp sessions. Upgrade your primary discipline first. A rating of 30 opens three paths.','Skills · permanent upgrades',8],
+['Make rent','You start as a barback. Calendar shows your pay after expenses. Rest to reduce fatigue. Accepting a fight fast-forwards unused weeks.','Calendar · work and rest',10],
+['Read your opponent','Use Scout fighter on Home. For your first bout, try Round by round. Red is you. Compare damage and gas on Live. Your corner estimates the score.','Fight night · you are red',0],
+['Build an audience','Callouts build rivalries. Press promises affect reputation. Fight World tracks other athletes. Your own offers stay on Home.','Feed · local simulation',9],
+['Ready for camp','Follow the checklist on Home. Get a backup under ☰ → Save slots before switching devices. Reopen this guide anytime from ☰.','Start your first camp',1]]
 function guide(i){
-let d=$('guide')
-d.innerHTML='<small>Getting started · '+(i+1)+' / 5</small><progress max=5 value='+(i+1)+'></progress><h2>'+lessons[i][0]+'</h2><p>'+lessons[i][1]+'</p>'+ (i<4?btn('Next →','guide('+(i+1)+')',true):btn(game?.phase==='home'?'Open training camp':'Got it',"document.getElementById('guide').close();if(game?.phase==='home')go(1)",true))+(i?btn('Back','guide('+(i-1)+')'):'')+btn('Skip tutorial',"document.getElementById('guide').close()")
+let d=$('guide'),[title,body,action,dest]=lessons9[i],can=game?.phase==='home'
+d.innerHTML='<div class=row><small>First career · '+(i+1)+' / 7</small><button class=mini9 onclick="skip9()">Skip tutorial</button></div><progress max=7 value='+(i+1)+'></progress><section class=demo9><small>'+action+'</small><h2>'+title+'</h2></section><p>'+body+'</p>'+(i<6?btn('Next →','guide('+(i+1)+')',true):btn(can?'Begin guided camp':'Finish',"document.getElementById('guide').close();if(game?.phase==='home'){game.ind.help=true;go(1)}",true))+(i?btn('Back','guide('+(i-1)+')'):'')
 if(!d.open)d.showModal()
 }
+function skip9(){$('guide').close();if(game){game.ind.help=false;save()}}
+function hints9(g){
+if(!g.ind.help)return ''
+let t=g.phase==='bout'?'Watch the gas bars. Pressure costs more. Conserve gives up some output.':g.phase==='press'?'Choose a tone or skip to the fight. A finish prediction puts reputation on the line.':tab===1?'Use up to three sessions. Then tap Spend XP.':tab===8?'Tap your foundation to upgrade. Head Home when ready to book.':g.slots?'Open Camp and use your remaining sessions.':'Scout your opponent below, then accept the fight.'
+return '<aside class=tip9><button onclick="game.ind.help=false;draw()">Skip</button><b>Coach</b> · '+t+'</aside>'
+}
+const topics=[
+['The crowd wants a name. Who do you want next?','Whoever earned the spot.','Give me the highest rank available.','I want a style I haven’t faced.','Whoever brings the loudest fans.'],
+['A clip of your last camp is going around. Was that the real game plan?','My team deserves the credit.','They still couldn’t stop it.','You saw one part of one session.','That was the warmup.'],
+['Would you accept a short-notice main event?','I’d check with my team.','Send the contract tonight.','Depends on the offer.','Only if the hotel has breakfast.'],
+['Fans keep asking about the belt. Does it get to you?','I’m grateful they believe in me.','It already has my name on it.','One camp at a time.','I have a shelf picked out.']]
+function presser9(i){
+let g=game,a=g.ind;if(a.spoken===g.week)return
+let q=topics[g.week%4],rep=[5,-2,3,1][i],buzz=[1,7,2,5][i]
+a.spoken=g.week;trend8(g,'Press conference',rep,buzz);g.fans+=buzz*4;g.respect+=rep
+let clip={week:g.week,name:'Open media',q:q[0],a:q[i+1],detail:'Rep '+signed8(rep)+' · Hype +'+buzz}
+g.clips.unshift(clip);g.clips.length=Math.min(100,g.clips.length)
+let p=postFeed(g,'Round Six',g.n+' at media day — “'+clip.a+'”',0,true)
+p.replies.push(['Row Three',['That’s how you carry yourself.','Get that booked.','Waiting for the announcement.','Somebody get them a mic every week.'][i]])
+draw()
+}
+function newsroom(g){
+let q=topics[g.week%4],h='<section class=demo9><small>Media center / Week '+g.week+'</small><h2>Press room</h2>'+g.fans+' fans · '+g.life.rep+' rep · '+g.life.buzz+' hype</section><div class=strip>'+['On air','Rivals','Quotes'].map((n,i)=>btn(n,'pressTab='+i+';draw()',pressTab===i)).join('')+'</div>'
+if(!pressTab)return h+(g.ind.spoken===g.week?'<article><b>Interview published</b><p>See the reaction in your feed. The next briefing opens next week.</p>'+btn('Read reactions','channel=1;go(9)')+'</article>':'<article><small>Round Six / Weekly briefing</small><h2>'+q[0]+'</h2>'+q.slice(1).map((v,i)=>node(v,['Respect +5','Hype +7 · Rep −2','Rep +3','Hype +5'][i],'presser9('+i+')')).join('')+'</article>')
+if(pressTab===1)return h+([...g.feuds].sort((a,b)=>b.heat-a.heat).map(x=>'<article><b>'+esc(x.name)+'</b> · '+x.heat+' heat<progress value="'+Math.min(100,x.heat)+'" max=100></progress><p>'+esc(g.clips.find(c=>c.name===x.name)?.a||'Ringside callout')+'</p></article>').join('')||'<p>Call someone out in the Feed to start a rivalry.</p>')+btn('Open Feed','channel=0;go(9)')
+return h+(g.clips.map(c=>'<article><small>W'+c.week+' · '+esc(c.name)+'</small><p>'+esc(c.q)+'</p><b>“'+esc(c.a)+'”</b><p>'+esc(c.detail)+'</p></article>').join('')||'<p>Your interviews will appear here.</p>')
+}
+
 function pressData(g){
 g.clips??=[];g.feuds??=[];g.mic??=0
 }
@@ -628,23 +777,23 @@ g.reaction=pick([['Respect goes both ways.','I’ll shake hands after.'],['Keep 
 postFeed(g,'Fight Desk',g.n+' on '+name+' — “'+q[i+1]+'”',0,true)
 g.clips.unshift({name,q:q[0],a:q[i+1],week:g.week,detail:'Fans +'+fans+' · Respect '+(rep>=0?'+':'')+rep+' · Heat '+x.heat})
 g.clips.length=Math.min(100,g.clips.length)
+if(!post){
+let type=personality(g.roster[g.target])
+g.reaction=({Quiet:['I’ll answer on fight night.','I heard you.'],Joker:['They should put us on a podcast.','Save that one for the highlight reel.'],Technician:['We both know the tape.','Predictions don’t win rounds.'],Respectful:['It’s an honor to share this card.','I respect the confidence.'],Showman:['Listen to that crowd.','They came for a show.'], 'Trash talker':['Keep smiling.','I hope they play that back.']})[type][i===1?1:0]
+}
 if(g.mic===1&&i===1&&!post)g.promise04=true
 g.tone=i
 if(post||++g.mic===3)skipPress();else draw()
 }
-function newsroom(g){
-return '<h2>Press room</h2><div class=row><small>Fans <b>'+g.fans+'</b></small><small>Respect <b>'+g.respect+'</b></small></div><h3>Rivalries</h3>'+([...g.feuds].sort((a,b)=>b.heat-a.heat).slice(0,5).map(x=>'<p class=row>'+esc(x.name)+'<b>'+x.heat+' heat</b></p>').join('')||'Your first interview sets the tone.')+'<h3>On the record</h3>'+g.clips.map(c=>'<article><small>Week '+c.week+' / '+esc(c.name)+'</small><p>'+esc(c.q)+'</p><b>“'+esc(c.a)+'”</b><p>'+esc(c.detail)+'</p></article>').join('')
-}
-
 function setup(){
 $('app').innerHTML=`<section><small>01 / Fighter creation</small><h1>Amateur<br><b>debut</b></h1>Detroit, MI · Road to the world title</section>
 <label>Fighter name<input maxlength=32 id="fighter" value="Thurston Worden"></label>
-<label>Nationality<input id=nation value=USA maxlength=32></label><div class=row><label style="min-width:0">Age<input id=years type=number value=21></label><label style="min-width:0">Height cm<input id=cm type=number value=183></label><label style="min-width:0">Reach cm<input id=reach type=number value=185></label></div>
+<details><summary>Personal details · age, height and reach</summary><label>Nationality<input id=nation value=USA maxlength=32></label><div class=row><label style="min-width:0">Age<input id=years type=number value=21></label><label style="min-width:0">Height cm<input id=cm type=number value=183></label><label style="min-width:0">Reach cm<input id=reach type=number value=185></label></div></details>
 ${select("division","Division",["Welterweight","Lightweight","Middleweight","Heavyweight","Light heavyweight","Featherweight","Bantamweight","Flyweight"])}${select("origin","Background",["Track athlete · more stamina","Gym regular · extra XP","Local celebrity · more fans"])}
 ${select('mainStyle','Primary style',styles)}${select('second','Secondary style',['Specialist',...styles])}
 ${select('level','Difficulty',['Normal','Casual','Hard'])}
 <details><summary>Genetics & rerolls</summary><div id=genes></div></details>${select('world' ,'Universe',['Default','Randomized','Custom database'])}
-<label><input type=checkbox checked id=teach style="width:auto"> Show quick tutorial</label><button class="primary" onclick="start()">Sign amateur contract →</button>
+<label><input type=checkbox checked id=teach style="width:auto"> Show guided first career</label><button class="primary" onclick="start()">Sign amateur contract →</button>
 <details id="editor"><summary>Edit or share world database</summary><p>Choose Custom database above to use your changes. Copy this JSON to share it or paste another roster here. Use 2–50 fighters, listed from first opponent to champion. Ratings run from 1 to 100.</p><textarea spellcheck=false id="db"></textarea><button onclick="$('db').select()">Select all for copying</button></details>`
 $('level').onchange=()=>roll(true);roll(true);$('db').value=JSON.stringify(stock,null,2);$('mainStyle').value='Jiu-Jitsu';$('second').value='Wrestling'
 $('world').onchange=()=>{$('editor').open=$('world').selectedIndex===2}
@@ -688,7 +837,7 @@ else if(i===-3&&g.cash>=500){g.cash-=500;g.xp+=8}
 else return
 g.life.stress=clamp8(g.life.stress+4);g.slots--;let pos=scrollY,opened=[...document.querySelectorAll('details')].map(x=>x.open);draw();document.querySelectorAll('details').forEach((x,i)=>x.open=!!opened[i]);scrollTo(0,pos)
 }
-function book(i){if(game.rest)return alert("Complete recovery before booking.")
+function book(i){if(game.stage&&!game.ind.deal?.left)return alert('Choose a contract first.');if(game.rest)return alert("Complete recovery before booking.")
 let g=game;g.promise04=false;g.verdict='';g.mic=0;g.heat=g.feuds.find(v=>v.name===g.roster[i].name)?.heat||0;g.target=i;g.phase='press';g.rival=g.roster[i].name===g.last;draw()
 }
 function media(i){
@@ -774,7 +923,7 @@ x.rows.push(fresh());x.pos='Standing';g.energy+=7+(perks8[2]?6:0);g.enemy+=7;x.p
 function settle(w,method,stop){
 let g=game,x=g.live,win=w===1,f=g.roster[g.target],r=x.rows.at(-1),seconds=(x.rows.length-1)*300+r.time
 playing=false
-let pay=g.stage?([0,700,4500,22000][g.stage]*(win?2:1)*(!g.rank||!g.target?2:1)+Math.floor(g.fans/10)):0
+let pay=pay9(g,win)
 g.cash+=pay;g.xp+=9+(g.bg===1?3:0)+(win?2:0);pass8(g,Math.max(0,42-g.life.weeks*7-g.life.day));g.life.weeks=0;g.fans+=(win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat
 if(w){g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++}else g.draws=(g.draws||0)+1
 let harm=Math.max(...x.health[0])
@@ -790,7 +939,10 @@ g.verdict=kept?'Prediction kept · +150 fans / +8 respect':'Finish prediction mi
 g.respect+=kept?8:-5;if(kept)g.fans+=150
 g.clips.unshift({name:g.last,q:g.result,a:'I’m calling a finish.',week:g.week,detail:g.verdict})
 }
+g.ind.run=win?g.ind.run+1:0
+if(g.stage&&w)honors(g,win?g.n:f.name,method,g.stage,!g.rank||!g.target,win&&power(g,g.a)+5<f.rating)
 finish8(g,x,w,stop)
+g.ind.help=false
 if(pay)g.life.ledger.unshift('W'+g.week+' · Fight purse +'+pay)
 g.live=null
 if(w){
@@ -847,6 +999,7 @@ function backup(i){let a=document.createElement('a');a.href=URL.createObjectURL(
 async function restore(input,i){
 try{let s=await input.files[0].text(),a=JSON.parse(s,(k,v)=>{if(typeof v==='string'&&/[<>]/.test(v))throw Error();return v})
 if(a.social&&(!Array.isArray(a.social.posts)||a.social.posts.some(p=>!Number.isSafeInteger(p.id))))throw Error()
+if(a.brand&&(!Number.isInteger(a.brand.skin)||!packs[a.brand.skin]))throw Error()
 if(!a.bio||!Array.isArray(a.archive)||a.skills?.length!==8||!a.roster||!a.history||!['home','bout','press','result','interview'].includes(a.phase))throw Error()
 localStorage.setItem('fc4-'+i,s);slots()}catch{alert('Choose a valid career backup.')}}
 
@@ -877,7 +1030,7 @@ g.rounds.push({win,line:side+' · '+action+' / '+line+' · '+tempo+' Stamina '+g
 if(finish||r===N){
 let wins=g.rounds.filter(x=>x.win).length
 if(!finish)win=wins>N/2
-let pay=g.stage?([0,700,4500,22000][g.stage]*(win?2:1)*(!g.rank||!g.target?2:1)+Math.floor(g.fans/10)):0
+let pay=pay9(g,win)
 g.cash+=pay;g.xp+=9+(g.bg===1?3:0)+(win?2:0);pass8(g,Math.max(0,42-g.life.weeks*7-g.life.day));g.life.weeks=0;g.fans+=(win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat
 g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++
 g.last=f.name;g.won=win;g.pay=pay;g.result=(win?'W':'L')+' · '+(finish?method+' · R'+r:'Decision '+(N*9+wins)+'–'+(N*10-wins))+' vs '+f.name
@@ -899,24 +1052,27 @@ function league(){return game.stage?leagues[game.stage]:game.db.promotion}
 function reply(i){let g=game;g.fans+=[40,180,85][i]*(1+g.stage);g.respect+=[10,-3,4][i];g.heat=i===1?g.heat+25:0;g.phase='home';tab=0;draw()}
 function draw(){
 let g=game;if(!g)return setup()
-pressData(g);populate(g);syncWorld(g);setup8(g);upgrade(g);paint(g.look);g.archive??=[];save()
+prepare9(g);pressData(g);populate(g);syncWorld(g);setup8(g);upgrade(g);paint(g.look);g.archive??=[];save()
 let f=g.roster[g.target],title=g.rank?'#'+g.rank:'Champion'
-let h=`<section><small>${esc(league())} ·  ${date8(g)}</small><h1>${badges[Math.max(0,(g.look||0)-3)]||""} ${esc(g.n)}</h1><b>${g.stage?g.w-g.aw:g.aw}–${g.stage?g.l-g.al:g.al} ${g.stage?'PRO':'AM'}</b> / ${g.division} / ${g.stage?title:g.rank+(g.rank===1?' win to belt':' wins to belt')}</section>`
+let h=identity(g)+'<div class=row><small>'+date8(g)+'</small><small>'+(g.stage?'Pro · '+title:g.rank+' wins to belt')+'</small></div>'
 if(g.phase==='home'){
 if(tab)h='<div class=row><button style="width:auto" onclick="go(0)">‹ Home</button><small>'+pages[tab]+'</small></div>'
-if(tab===10)h+=life8(g);if(tab===11)h+=rep8(g);if(tab===6)h+=feed(g);if(tab===7)h+=shop(g);if(tab===8)h+=skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
+if(tab===10)h+=life8(g);if(tab===11)h+=rep8(g);if(tab===6)h+=board9(g);if(tab===7)h+=store9(g);if(tab===8)h+=skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
 if(!tab){
 h+='<div class=row><small>Fans <b>'+g.fans+'</b></small><small>Cash <b>$'+g.cash.toLocaleString()+'</b></small><small>Camp <b>'+g.slots+'/3</b></small></div>'
 h+=meter8(g)
 if(g.rest)h+=btn('Medical hold · Recover '+g.rest+' weeks',"skip8(game.rest*7,'rest')",true)
-h+='<div class="fast8">'+btn('Calendar','go(10)')+btn('Camp','go(1)')+btn('Skills · '+g.xp+' XP','go(8)')+'</div>'
-if(g.life.event)h+=btn('Inbox · 1 opportunity →','go(10)');if(!g.rank&&g.stage<3)h+='<h2>Championship secured</h2>'+btn('Sign with '+leagues[g.stage+1]+' →','advance()',true)
+h+='<div class="fast8">'+btn('Calendar','go(10)')+btn('Camp · '+g.xp+' XP','go(1)')+btn(g.ind.spoken===g.week?'Press':'Press •','go(4)')+'</div>'
+if(g.life.event)h+=btn('Inbox · 1 opportunity →','go(10)')
+if(g.stage&&(g.rank||g.stage===3))h+=deal9(g)
+if(g.stage&&!g.ind.deal?.left&&(g.rank||g.stage===3)){}
+else if(!g.rank&&g.stage<3)h+='<h2>Championship secured</h2>'+btn('Sign with '+leagues[g.stage+1]+' →','advance()',true)
 else{
 h+='<h2>'+(!g.rank?'Title defense':g.rank===1?'Title fight':'Next fight')+'</h2>'
-let choices=!g.stage?[g.rank-1]:!g.rank?[1,2]:g.rank===1?[0]:[g.rank-1,Math.max(1,g.rank-3)]
+let choices=matches(g)
 for(let i of new Set(choices)){
 let x=g.roster[i]
-h+='<article><small>'+(!i||!g.rank?'Championship':g.stage?'Rank '+i:'Amateur bout')+(x.name===g.last?' · Rematch':'')+'</small><h2>'+esc(x.name)+'</h2>'+x.style+' · '+x.rating+' OVR'+(g.stage?' · '+x.w+'–'+x.l:'')+'<p>'+ (ground(x.style)?'Grappling specialist':'Stand-up specialist')+' · '+(g.stage&&(!i||!g.rank)?5:3)+' rounds</p>'+scout(x)+btn('Accept fight →','book('+i+')',true)+'</article>'
+h+='<article class=match9><small>'+(!i||!g.rank?'Championship':g.stage?'Rank '+i:'Amateur bout')+(x.name===g.last?' · Rematch':'')+'</small><h2>'+esc(x.name)+'</h2>'+x.style+' · '+x.rating+' OVR · '+personality(x)+(g.stage?' · '+x.w+'–'+x.l:'')+'<p>'+ (ground(x.style)?'Grappling specialist':'Stand-up specialist')+' · '+(g.stage&&(!i||!g.rank)?5:3)+' rounds</p>'+scout(x)+btn('Accept fight →','book('+i+')',true)+'</article>'
 }
 
 }}
@@ -927,16 +1083,16 @@ h+=btn('Spend XP · '+g.xp+' available','go(8)')+btn('Back to offers','go(0)',tr
 }
 if(tab===2){
 h+='<h2>'+esc(league())+'</h2>'
-g.roster.forEach((x,i)=>h+='<article><small>'+(i?'#'+i:'Champion')+'</small> '+(x?esc(x.name)+'<br><small>'+x.style+' · '+x.rating+' OVR'+(g.stage?' · '+x.w+'–'+x.l:'')+'</small>'+scout(x):'<b>'+esc(g.n)+' · YOU</b>')+'</article>')
+g.roster.forEach((x,i)=>h+='<article><small>'+(i?'#'+i:'Champion')+'</small> '+(x?esc(x.name)+'<br><small>'+x.style+' · '+x.rating+' OVR · '+personality(x)+(g.stage?' · '+x.w+'–'+x.l:'')+'</small>'+scout(x):'<b>'+esc(g.n)+' · YOU</b>')+'</article>')
 h+='<h2>League news</h2>'+g.news.slice(0,8).map(s=>'<p>'+esc(s)+'</p>').join('')
 }
 if(tab===5)h+=career(g)+'<h2>Fight history</h2>'+g.history.map((s,i)=>'<details><summary>'+esc(s)+'</summary>'+(g.archive[i]?report(g.archive[i])+'<p>'+esc(g.archive[i].med)+'</p>':g.bio.reports.find(z=>z.result===s)?.lines.map(esc).join('<br>')||'Only the result was recorded in this version.')+'</details>').join('')
-if(tab===3){h+=summary03(g)
+if(tab===3){h+=identity(g)+btn('Export fighter card ↓','export9()')+summary03(g)
 h+='<details><summary>Edit personal details</summary><label>Nationality<input id="homeCountry" maxlength="32" value="'+esc(g.bio.nation)+'"></label><label>Starting age<input id="newAge" type=number value="'+g.bio.age+'"></label><label>Height in cm<input id="newHeight" type=number value="'+g.bio.cm+'"></label><label>Reach in cm<input id="newReach" type=number value="'+g.bio.reach+'"></label>'+btn('Save details','editBio()')+'</details>'
 h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular · +3 XP per fight','Local celebrity · +90 fans per fight'][g.bg]+'<br>Respect '+g.respect+' · Heat '+g.heat+'<br>Amateur '+g.aw+'–'+g.al+' · Pro '+(g.w-g.aw)+'–'+(g.l-g.al)+'</p><h2>Trophy room</h2>'+g.belts.map(s=>'<article>★ '+esc(s)+'</article>').join('')+'World title defenses · '+g.def+btn('Retire and start over','resetCareer()')
 }
  }else if(['press','interview'].includes(g.phase)){h=interview(g)
-}else if(g.live){h=arena(g,f)
+}else if(g.live){h='<div class=broadcast9 style="--ink:'+packs[g.brand.skin][4]+';--shade:'+packs[g.brand.skin][5]+'">'+esc(g.brand.alias||packs[g.brand.skin][0])+' / FIGHT NIGHT</div>'+arena(g,f)
 }else if(g.phase==='result'&&g.archive[0]?.result===g.result){
 h=recap8(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +25 shop credits · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
 }else{
@@ -949,6 +1105,8 @@ h+=btn('Simulate remaining rounds','while(game.phase===\'bout\')round(0)')
 }else h+='<p>Fight pay $'+g.pay.toLocaleString()+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)
 g.rounds.forEach((x,i)=>h+='<article><small>Round '+(i+1)+'</small><br>'+esc(x.line)+'</article>')
 }
+
+if(g.ind.help&&((g.phase==='home'&&[0,1,8].includes(tab))||g.phase==='press'||g.phase==='bout'))h=hints9(g)+h
 if(g.phase==='home')h+='<nav class=dock>'+[0,8,9,6,7].map((k,i)=>btn(['Home','Skills','Feed'+(g.social.num>g.social.seen?' •':''),'World','Shop'][i],'go('+k+')',k===tab)).join('')+'</nav>'
 $('app').innerHTML=h;scrollTo(0,0)
 }
@@ -957,7 +1115,7 @@ let age=+$('newAge').value,cm=+$('newHeight').value,reach=+$('newReach').value,n
 if(![age,cm,reach].every(Number.isInteger)||age<18||age>50||cm<140||cm>230||reach<130||reach>250||!nation)return alert('Enter nationality, age 18–50, height 140–230 cm and reach 130–250 cm.')
 Object.assign(game.bio,{age,cm,reach,nation});draw()
 }
-function resetCareer(){if(confirm('Delete this v0.8 career?')){game=null;save();tab=0;setup()}}
+function resetCareer(){if(confirm('Delete this v0.9 career?')){game=null;save();tab=0;setup()}}
 try{if(key==='fc4-0'&&localStorage.getItem(key)===null){if(localStorage.getItem('full-contact-v3')!==null)game=JSON.parse(localStorage.getItem('full-contact-v3'));else if(localStorage.getItem('full-contact-v2')!==null)game=JSON.parse(localStorage.getItem('full-contact-v2'))
 else{game=JSON.parse(localStorage.getItem('full-contact-v1'));if(game)init()}}}catch{}
 draw()
