@@ -35,7 +35,7 @@ return [b,k,salt]
 }
 function message11(s){notice11=s;let el=$('state11');if(el)el.textContent=s;let badge=$('badge11');if(badge)badge.textContent=cloudName()}
 function vaultChange11(){
-dirty11++;if(connected11)statusCloud('pending','Saving to cloud…')
+dirty11++;if(googleMode)return stageGoogle();if(connected11)statusCloud('pending','Saving to cloud…')
 if(!pending11)pending11=write11().finally(()=>pending11=null)
 }
 async function write11(){
@@ -470,7 +470,7 @@ return Math.min(100,Math.round(.42*s+.2*t+.28*a+.1*g.skills.reduce((x,y)=>x+y.va
 }
 function title12(){
 mode12='title';apply12();clearTimeout(timer);playing=false;closeMenu();paint(game?.look||0);head12()
-$('app').innerHTML='<div class="cover12 cover15"><small>CAREER SIMULATOR &nbsp; / &nbsp; 1.5</small><div class=cage12></div><div class=badge15>FC<br>15</div><h1>FULL<br><b>COMBAT</b></h1><div class=player12>'+esc(profile11?'Signed in · '+profile11:'Guest · This browser')+'</div></div><div class=eyebrow12>Choose a mode</div><button class="tile12 start12" onclick="enter12()"><small>01 &nbsp; / &nbsp; '+(game?'CONTINUE':'PLAY')+'</small><h2>MMA Career Mode <span>↗</span></h2>'+(game?esc(game.n)+' · '+rec14(game):'Start your amateur career')+'</button><button class=tile12 disabled><small>02 &nbsp; / &nbsp; 🔒 LOCKED</small><h2>Promoter Mode</h2>In development</button><div class=grid>'+btn('Careers · 5 slots','slots()')+btn('Settings','settings12()')+'</div>'+(profile11?btn('Account · '+esc(profile11),'accounts11()'):'<div class=grid>'+btn('Log in',"accounts11('login')")+btn('Create account',"accounts11('create')",true)+'</div>')+btn('Open playbook','guide(0)')
+$('app').innerHTML='<div class="cover12 cover15"><small>CAREER SIMULATOR &nbsp; / &nbsp; 1.5</small><div class=cage12></div><div class=badge15>FC<br>15</div><h1>FULL<br><b>COMBAT</b></h1><div class=player12>'+esc(profile11?'Signed in · '+profile11:'Guest · This browser')+'</div></div><div class=eyebrow12>Choose a mode</div><button class="tile12 start12" onclick="enter12()"><small>01 &nbsp; / &nbsp; '+(game?'CONTINUE':'PLAY')+'</small><h2>MMA Career Mode <span>↗</span></h2>'+(game?esc(game.n)+' · '+rec14(game):'Start your amateur career')+'</button><button class=tile12 disabled><small>02 &nbsp; / &nbsp; 🔒 LOCKED</small><h2>Promoter Mode</h2>In development</button><div class=grid>'+btn('Careers · 5 slots','slots()')+btn('Settings','settings12()')+'</div>'+(profile11?btn('Account · '+esc(profile11),'accounts11()'):'<div class=grid>'+btn('Google login',"accounts11()",true)+btn('Local profiles',"accounts11('local')")+'</div>')+btn('Open playbook','guide(0)')
 scrollTo(0,0)
 }
 function enter12(){mode12='career';tab=0;draw()}
@@ -508,7 +508,7 @@ $('confirm12').scrollIntoView({block:'nearest'})
 }
 function edit12(){for(let id of ['user11','pass11','again11','copy11'])if($(id))$(id).disabled=false
 if($('confirm12'))$('confirm12').innerHTML=''}
-function welcome12(create){if(CLOUD11.url){message11('Local account open. Verify your email to enable cloud saves.');accounts11();return}
+function welcome12(create){if(CLOUD11.url){message11('Local only. To import, log out, choose Google and select this local profile on first setup.');accounts11();return}
 let d=$('account11');d.innerHTML='<section><small>✓ '+(create?'Account created':'Login successful')+'</small><h2>'+esc(profile11)+'</h2>Saved in this browser</section><p>Keep your passphrase. Export a backup before switching devices.</p>'+btn('Continue to menu',"document.getElementById('account11').close();title12()",true)+btn('Manage account','accounts11()');if(!d.open)d.showModal();d.scrollTop=0
 }
 function rest12(){
@@ -752,16 +752,102 @@ return h+'<small>Game</small><div class=grid>'+btn('Settings','settings12()')+bt
 }
 
 let challenge='',verified='',syncState='local',retryTimer
-const cloudName=()=>profile11?(connected11?(syncState==='saved'?'✓ Saved':syncState==='pending'?'↑ Saving':'Retry sync'):'Local · '+profile11.slice(0,7)):'Log in'
+const cloudName=()=>profile11?(googleMode&&!connected11?'Conflict':connected11?(syncState==='saved'?'✓ Saved':syncState==='pending'?'↑ Saving':'Retry sync'):'Local · '+profile11.slice(0,7)):'Log in'
 function statusCloud(state,msg){
 syncState=state;message11(msg);let b=$('badge11');if(b){b.textContent=cloudName();b.title=msg}
 }
-function emailBox(mode){
-let signup=mode==='create',link=!!profile11
-return '<article class=cloudcard><small>Full Combat / Cloud saves</small><h2>'+(link?'Sync this profile':signup?'Create cloud account':'Cloud login')+'</h2><p>'+(link?'Verify your email to connect all five slots.':signup?'Copy your careers into an encrypted cloud account. Guest originals stay here.':'Enter your email and save passphrase. Use Local if you previously played without cloud saves.')+'</p><label>Email<input type=email id=email11 autocomplete=email autocapitalize=none placeholder="you@example.com"></label>'+
-(link?'':(signup?'<label>Player name<input id=user11 autocomplete=username maxlength=24 autocapitalize=none placeholder="3–24 letters, digits, _ or -"></label>':'<input type=hidden id=user11>')+'<label>Save passphrase<input type=password id=pass11 placeholder="12+ characters" autocomplete="'+(signup?'new-password':'current-password')+'"></label>'+(signup?'<label>Confirm passphrase<input type=password id=again11 autocomplete=new-password></label><label class=switch12>Copy guest progress<input type=checkbox id=copy11 checked></label><p>Keep this passphrase. Losing it means losing access to your encrypted save, even with email access.</p>':'')+'<label class=switch12>Show passphrase<input type=checkbox onchange="showPass12(this.checked)"></label>')+
-btn('Email me a code','otp11()',true)+'<div id=codebox hidden><label>Email code<input id=pin11 autocomplete=one-time-code inputmode=numeric></label>'+btn(link?'Confirm & sync':signup?'Confirm & create account':'Log in & load save','verify11()',true)+'</div></article>'
+const returnURL='https://onbemoji.github.io/Full-Contact/'
+let googleMode=false,loginStage=null
+const url64=a=>b6411(a).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')
+function googlePanel(){
+return '<article class=cloudcard><small>Full Combat / Cloud saves</small><h2>Take your career with you</h2><p>Use the same Google account on every device. All five careers, coins and settings sync together.</p>'+btn('Continue with Google','beginGoogle()',true)+'<p>New players can copy guest progress or import a local profile. Wait for ✓ Saved before switching devices.</p><small>Cloud saves use account access controls. Project admins can read cloud data. Keep personal information out of your fighter profile.</small></article>'
 }
+async function beginGoogle(){
+if(busy11||profile11)return
+busy11=true
+try{
+if(location.origin!==new URL(returnURL).origin)throw Error('Use the live Full Combat site to sign in.')
+let verifier=url64(crypto.getRandomValues(new Uint8Array(48)))
+let challenge=url64(new Uint8Array(await crypto.subtle.digest('SHA-256',utf11.encode(verifier))))
+sessionStorage.setItem('fc-google-verifier',verifier)
+let u=new URL(CLOUD11.url+'/auth/v1/authorize')
+u.search=new URLSearchParams({provider:'google',redirect_to:returnURL,code_challenge:challenge,code_challenge_method:'s256',prompt:'select_account'})
+location.assign(u.href)
+}catch(err){error11(err)}finally{busy11=false}
+}
+function validateBag(b){
+name11(b.name)
+if(!b.id||!/^[0-4]$/.test(b['fc-active']))throw Error('Invalid cloud data.')
+for(let i=0;i<5;i++){let g=JSON.parse(b['fc4-'+i]||'null');if(g&&(!g.bio||g.skills?.length!==8||!g.roster||!g.history))throw Error('Unsupported save. Your original is untouched.')}
+return b
+}
+async function googleReturn(){
+let url=new URL(location.href),v=sessionStorage.getItem('fc-google-verifier')
+let code=url.searchParams.get('code')
+if(!v||(!code&&!url.searchParams.has('error')&&!location.hash.includes('error=')))return
+history.replaceState(null,'',url.pathname);sessionStorage.removeItem('fc-google-verifier')
+busy11=true
+let d=$('account11')
+d.innerHTML='<p>Opening cloud careers…</p>';d.showModal()
+try{
+if(!code)throw Error('Google sign-in cancelled. Guest progress is unchanged.')
+session11=await api11('/auth/v1/token?grant_type=pkce',{auth_code:code,code_verifier:v})
+let user=await api11('/auth/v1/user',null,true)
+if(!user.id||!user.email_confirmed_at||!user.identities?.some(x=>x.provider==='google'))throw Error('Could not confirm your Google identity.')
+session11.user=user
+let [row]=await api11('/rest/v1/fc_vaults?select=revision,vault&owner=eq.'+encodeURIComponent(user.id),null,true)
+let data=row?JSON.parse(row.vault):null
+loginStage={user,row,data}
+let pending=sessionStorage.getItem('fc-pending-'+user.id)
+if(pending&&pending!==row?.vault){
+let p=JSON.parse(pending)
+if(p.base=== (row?.revision||0)&&confirm('This tab still has unsynced progress. Resume it?')){await openGoogle(validateBag(p.bag),true);return}
+if(!confirm('Keep your existing cloud version? Unsynced progress in this tab will be discarded.'))throw Error('Sign-in cancelled. Unsynced progress is still in this tab.')
+}
+if(data?.v===2){await openGoogle(validateBag(data.bag),false);return}
+let names=Object.keys(guest).filter(k=>k.startsWith(vaultPrefix)).map(k=>k.slice(vaultPrefix.length)).filter(n=>/^[a-z0-9_-]{3,24}$/.test(n))
+let selectLocal=names.length?'<label>Starting progress<select id=sourceG><option value="guest">Copy guest careers</option><option value="blank">Start fresh</option>'+names.map(n=>'<option value="local-'+n+'">Local · '+esc(n)+'</option>').join('')+'</select></label>':'<label class=switch12>Copy guest progress<input type=checkbox id=copyG checked></label>'
+d.innerHTML='<h2>'+(data?'Unlock old save':'Create your player')+'</h2><p>'+esc(user.email)+'</p><p id=state11 role=status></p>'+(data?'<p>Enter your old passphrase once to migrate this encrypted save to Google login.</p>':'<label>Player name<input id=nameG maxlength=24 autocapitalize=none placeholder="3–24 letters, digits, _ or -"></label>'+selectLocal)+'<label id=passLabelG>Old save passphrase<input id=oldG type=password autocomplete=current-password></label><p>After migration you only need Google. Cloud data can be read by project admins. Local originals stay on this device.</p>'+btn(data?'Migrate cloud save':'Create & sync','finishGoogle()',true)+btn('Cancel','cancelGoogle()')
+let change=()=>{$('passLabelG').hidden=!data&&!$('sourceG')?.value.startsWith('local-');$('passLabelG').style.display=$('passLabelG').hidden?'none':'block'}
+if($('sourceG'))$('sourceG').onchange=change
+change()
+}catch(e){cancelGoogle();$('warning').textContent=e.message||'Cloud unavailable. Try again.'}finally{busy11=false}
+}
+function cancelGoogle(){if(!googleMode){loginStage=session11=null;$('account11').close()}}
+async function finishGoogle(){
+if(!loginStage||busy11)return
+busy11=true
+try{
+let b,src=$('sourceG')?.value||($('copyG')?.checked?'guest':'blank')
+if(loginStage.data)[b]=await unlock11(loginStage.row.vault,$('oldG').value)
+else{
+let name=name11($('nameG').value)
+if(src.startsWith('local-')){[b]=await unlock11(guest.getItem(vaultPrefix+src.slice(6)),$('oldG').value);b.name=name}
+else b=newBag(name,src==='guest')
+}
+if(b.link&&b.link!==loginStage.user.id)throw Error('This save is linked to another account.')
+await openGoogle(validateBag(b),true)
+}catch(err){error11(err)}finally{busy11=false}
+}
+async function openGoogle(b,upload){
+let {user,row}=loginStage
+if(b.link&&b.link!==user.id)throw Error('Different account. Original save preserved.')
+b.link=user.id;googleMode=connected11=true;profile11=b.name;bag11=b;rev11=row?.revision||0
+dirty11=persisted11=sent11=0;packed11=row?.vault||null;loginStage=null
+sessionStorage.removeItem('fc-pending-'+user.id)
+read11()
+if(upload){vaultChange11();await sync11()}else statusCloud('saved','Saved to cloud · revision '+rev11)
+accounts11()
+}
+function stageGoogle(){
+packed11=JSON.stringify({v:2,base:rev11,bag:bag11})
+persisted11=dirty11
+try{sessionStorage.setItem('fc-pending-'+bag11.link,packed11)}catch{$('warning').textContent='Keep this tab open until the cloud save finishes.'}
+if(!connected11){statusCloud('conflict','Newer cloud save found. Export your careers before logging out.');return}
+statusCloud('pending','Saving to cloud…')
+if(!cloudTimer11)cloudTimer11=setTimeout(()=>{cloudTimer11=null;sync11()},1500)
+}
+
 function accounts11(mode='login'){
 if(busy11&&!profile11)return
 clearTimeout(timer);if(playing){playing=false;draw()}closeMenu()
@@ -769,17 +855,16 @@ let d=$('account11'),list=Object.keys(guest).filter(k=>k.startsWith(vaultPrefix)
 let online=!!(CLOUD11.url&&CLOUD11.key),local=mode.startsWith('local')||mode==='restore'
 entry12=mode.replace('local','')||'login'
 let body=''
-if(!connected11){challenge=verified='';session11=null}
+if(!connected11&&!googleMode){challenge=verified='';session11=null}
 if(profile11){
 body='<section><small>'+(connected11?'Cloud linked':'Device copy')+'</small><h2>'+esc(profile11)+'</h2>'+Array.from({length:5},(_,i)=>JSON.parse(bag11['fc4-'+i]||'null')).filter(Boolean).length+' / 5 careers</section>'
-if(online&&!connected11)body+=emailBox('login')
-if(connected11)body+=btn('Sync now','sync11()',true)
-body+=btn('Continue playing',"$('account11').close()",!connected11)+btn('Manage careers',"$('account11').close();slots()")+btn('Export encrypted backup','download11()')+btn('Log out · Lock account','lock11()')
+if(googleMode&&connected11)body+=btn('Sync now','sync11()',true)
+body+=btn('Continue playing',"$('account11').close()",!connected11)+btn('Manage careers',"$('account11').close();slots()")+(!googleMode?btn('Export encrypted backup','download11()'):'')+btn('Log out','lock11()')
 }else{
 notice11=''
-if(online)body='<div class=strip>'+['login','create','local'].map((m,i)=>btn(['Cloud login','Create','Local'][i],"accounts11('"+m+"')",local?i===2:m===mode)).join('')+'</div>'
-body+=online&&!local?emailBox(mode):auth12(list)
+body=local?auth12(list)+btn('Back to Google login','accounts11()'):googlePanel()+btn('Local profiles & backups',"accounts11('local')")
 }
+
 d.innerHTML='<div class=row><h2>Account</h2><button class=mini9 onclick="this.closest(\'dialog\').close()">Close</button></div><p role=status id=state11>'+esc(notice11)+'</p>'+body+(online?'':'<p>Device saves only. The game owner has not connected cloud storage yet.</p>')
 if(!d.open)d.showModal();d.scrollTop=0
 }
@@ -819,7 +904,7 @@ welcome12(true)
 }else{
 if(!raw)throw Error('No account with that name on this browser. Restore a file or load from cloud.')
 let [opened,crypt,salt]=await unlock11(raw,pw);opened.name=name;await activate11(name,opened,crypt,salt,raw)
-if(!bag11.link)welcome12(false);if(bag11.link){message11('Local copy open. Verify your email to reconnect before playing on a second device.');accounts11()}
+if(!bag11.link)welcome12(false);if(bag11.link){message11('Local save open. Log out and use Google for cloud access.');accounts11()}
 }
 }catch(e){edit12();error11(e)}finally{busy11=false}
 }
@@ -837,7 +922,8 @@ async function lock11(){
 if(busy11)return
 await pending11;if(dirty11!==persisted11)return message11('Export your backup before leaving. Local save failed.')
 if(connected11)await sync11()
-if(connected11&&sent11!==persisted11&&!confirm('Cloud is behind. Lock with this device’s copy only?'))return
+if(googleMode&&sent11!==persisted11&&!confirm('Unsynced changes. Cancel to export your careers, or log out and discard unsynced changes?'))return
+if(googleMode)sessionStorage.removeItem('fc-pending-'+bag11.link);googleMode=false
 clearTimeout(retryTimer);clearTimeout(cloudTimer11);cloudTimer11=null;challenge=verified='';connected11=false;profile11=bag11=secret11=salt11=session11=packed11=null;rev11=sent11=0;notice11='';$('account11').innerHTML='';read11()
 }
 let sent11=0
@@ -846,86 +932,13 @@ let r=await fetch(CLOUD11.url+route,{method:body?'POST':'GET',headers:{apikey:CL
 if(!r.ok)throw Error(r.status===429?'Too many attempts. Wait before requesting a new code.':route.includes('/verify')?'Invalid or expired code. Request a new one.':route.includes('/otp')?'Could not send a code. Check your email address, account and email delivery settings.':'Cloud unavailable ('+r.status+'). Verify the project and database setup.')
 return r.json()
 }
-function cloudInputs(){
-let email=$('email11').value.trim().toLowerCase()
-if(!email||!$('email11').checkValidity())throw Error('Enter a valid email.')
-let create=!profile11&&entry12==='create',pass=$('pass11')?.value||'',name=create?name11($('user11').value):''
-if(!profile11&&pass.length<12)throw Error('Enter your 12+ character save passphrase.')
-if(create&&pass!==$('again11').value)throw Error('The passphrases do not match.')
-if(create&&guest.getItem(vaultPrefix+name))throw Error('This profile already exists here. Use Local to unlock it, then link it.')
-return {email,create,pass,name,copy:!!$('copy11')?.checked}
-}
-async function otp11(){
-if(busy11)return
-busy11=true
-try{
-let {email,create}=cloudInputs();challenge=verified='';session11=null
-message11('Sending…')
-await api11('/auth/v1/otp',{email,create_user:create||!!profile11})
-challenge=email;$('codebox').hidden=false;message11('Enter the code from your email.');$('pin11').focus()
-}catch(e){error11(e)}finally{busy11=false}
-}
+
 function newBag(name,copy){
 let b={name,id:crypto.randomUUID(),'fc-active':copy?guest.getItem('fc-active')||'0':'0',wallet12:copy?String(balance12()):'120',prefs12:copy?guest.getItem('prefs12')||'{}':'{}'}
 for(let i=0;i<5;i++){b['fc4-'+i]=copy?guest.getItem('fc4-'+i)||'null':'null';b['draft12-fc4-'+i]=copy?guest.getItem('draft12-fc4-'+i)||'{}':'{}'}
 return b
 }
-function stampCloud(name,rev,payload){
-guest.setItem('fc11-sync-'+name,String(rev))
-guest.setItem('fc11-stamp-'+name,JSON.parse(payload).i)
-}
-async function verify11(){
-if(busy11)return
-busy11=true
-try{
-let {email,pass,create,name,copy}=cloudInputs()
-if(challenge!==email)throw Error('Send a new code for this address.')
-if(!verified){
-let token=$('pin11').value.trim()
-if(!token)throw Error('Enter your email code.')
-session11=await api11('/auth/v1/verify',{email,token,type:'email'})
-verified=email
-}
-let uid=session11.user.id
-let [row]=await api11('/rest/v1/fc_vaults?select=revision,vault&owner=eq.'+encodeURIComponent(uid),null,true)
-if(create&&row)throw Error('This email already has a save. Choose Cloud login.')
-if(!row&&!profile11&&!create)throw Error('No cloud save found. Choose Create, or unlock your previous account under Local.')
-if(profile11){
-await pending11
-if(bag11.link&&bag11.link!==uid)throw Error('Use the email already linked to this profile.')
-if(row){
-if(JSON.parse(row.vault).id!==bag11.id)throw Error('This email belongs to another save. Log out and use Cloud login.')
-if(String(row.revision)!==guest.getItem('fc11-sync-'+profile11))throw Error('Cloud changed elsewhere. Export this copy, then log out and use Cloud login.')
-}
-}else if(create){
-let b=newBag(name,copy),salt=crypto.getRandomValues(new Uint8Array(16));b.link=uid
-await activate11(name,b,await key11(pass,salt),salt,null)
-}else{
-let [b,k,salt]=await unlock11(row.vault,pass)
-if(b.link&&b.link!==uid)throw Error('The account link does not match this email.')
-name=name11(b.name)
-let local=guest.getItem(vaultPrefix+name),cloud=JSON.parse(row.vault);if(JSON.parse(row.vault).id!==b.id)throw Error('Cloud save ID mismatch.')
-if(local&&JSON.parse(local).c!==cloud.c){
-let clean=guest.getItem('fc11-stamp-'+name)===JSON.parse(local).i
-let same=false;try{same=(await unlock11(local,pass))[0].id===b.id}catch{}
-if(!clean||!same||Number(guest.getItem('fc11-sync-'+name))>row.revision){
-if(!confirm('This browser has different progress. Keep it in a separate local profile and load the cloud save?'))return
-let i=1,alias;do{alias=name.slice(0,16)+'_copy'+i++}while(guest.getItem(vaultPrefix+alias))
-guest.setItem(vaultPrefix+alias,local)
-}
-}
-if(guest.getItem(vaultPrefix+name)!==local)throw Error('Another tab changed the profile. Retry.')
-guest.setItem(vaultPrefix+name,row.vault);stampCloud(name,row.revision,row.vault)
-await activate11(name,b,k,salt,row.vault)
-}
-rev11=row?.revision||0;connected11=true;sent11=-1
-if(bag11.link!==uid){bag11.link=uid;vaultChange11()}
-await pending11
-if(row&&JSON.parse(row.vault).c===JSON.parse(packed11).c&&dirty11===persisted11){sent11=persisted11;statusCloud('saved','Saved to cloud · revision '+rev11)}
-else await sync11()
-accounts11()
-}catch(e){if(profile11&&!$('account11').open)accounts11();error11(e)}finally{busy11=false}
-}
+
 async function sync11(){
 if(!connected11)return
 if(cloudTask11)return cloudTask11
@@ -935,19 +948,19 @@ try{
 await pending11
 if(persisted11!==dirty11)throw Error('Device write incomplete')
 while(connected11&&sent11!==persisted11){
-let version=persisted11,payload=JSON.stringify({...JSON.parse(packed11),id:bag11.id})
+let version=persisted11,payload=packed11
 if((session11.expires_at||0)*1000<Date.now()+90000)session11=await api11('/auth/v1/token?grant_type=refresh_token',{refresh_token:session11.refresh_token})
 let v=await api11('/rest/v1/rpc/fc_commit',{expected:rev11,payload},true)
 if(!v){
 let [actual]=await api11('/rest/v1/fc_vaults?select=revision,vault&owner=eq.'+encodeURIComponent(session11.user.id),null,true)
 if(actual?.vault===payload)v=actual.revision
-else{connected11=false;statusCloud('conflict','Cloud changed on another device. Local progress kept. Export it, log out and use Cloud login.');$('warning').textContent=notice11;return}
+else{connected11=false;statusCloud('conflict','Cloud changed on another device. Export careers in this tab before logging out.');$('warning').textContent=notice11;return}
 }
-rev11=v;sent11=version;stampCloud(profile11,v,payload)
+rev11=v;sent11=version;if(version===persisted11)sessionStorage.removeItem('fc-pending-'+bag11.link);else stageGoogle()
 await pending11
 }
-if(dirty11===persisted11)statusCloud('saved','Saved to cloud · revision '+rev11)
-}catch(e){statusCloud('error',dirty11!==persisted11?'Storage error. Export a backup before leaving.':'Device only. Check your connection and tap Sync now.');retryTimer=setTimeout(()=>sync11(),30000)}
+if(dirty11===persisted11&&sent11===persisted11)statusCloud('saved','Saved to cloud · revision '+rev11)
+}catch(e){statusCloud('error',dirty11!==persisted11?'Storage error. Export a backup before leaving.':'Sync failed. Keep this tab open and retry Sync now.');retryTimer=setTimeout(()=>sync11(),30000)}
 })().finally(()=>cloudTask11=null)
 return cloudTask11
 }
@@ -2284,29 +2297,7 @@ function retire14(){if(confirm('End this career permanently? Your profile and fi
 try{if(key==='fc4-0'&&db11.getItem(key)===null){if(db11.getItem('full-contact-v3')!==null)game=JSON.parse(db11.getItem('full-contact-v3'));else if(db11.getItem('full-contact-v2')!==null)game=JSON.parse(db11.getItem('full-contact-v2'))
 else{game=JSON.parse(db11.getItem('full-contact-v1'));if(game)init()}}}catch{}
 apply12();title12()
-if(location.protocol==='https:')updates()
-const schemaPatch="-- Full Combat / Cloud saves. Run in a dedicated Supabase project.\nbegin;\ncreate table if not exists public.fc_vaults (\n owner uuid primary key references auth.users(id) on delete cascade default auth.uid(),\n revision integer not null default 1 check(revision>0),\n vault text not null check(octet_length(vault) between 40 and 8000000),\n updated_at timestamptz not null default now()\n);\nalter table public.fc_vaults enable row level security;\nrevoke all on public.fc_vaults from public, anon, authenticated;\ngrant select,insert,update on public.fc_vaults to authenticated;\ndrop policy if exists fc_personal on public.fc_vaults;\ncreate policy fc_personal on public.fc_vaults to authenticated using ((select auth.uid())=owner) with check ((select auth.uid())=owner);\ncreate or replace function public.fc_commit(expected integer, payload text)\nreturns integer language plpgsql security invoker set search_path='' as $$\ndeclare v integer;\nbegin\n if auth.uid() is null then raise exception 'Sign in required'; end if;\n if expected=0 then\n  insert into public.fc_vaults (owner,vault) values (auth.uid(),payload)\n   on conflict do nothing returning revision into v;\n else\n  update public.fc_vaults set vault=payload,revision=revision+1,updated_at=now()\n   where owner=auth.uid() and revision=expected returning revision into v;\n end if;\n return coalesce(v,0);\nend; $$;\nrevoke all on function public.fc_commit(integer,text) from public,anon;\ngrant execute on function public.fc_commit(integer,text) to authenticated;\ncommit;\n"
-async function copyPatch(id){
-let a=$(id);a.focus();a.select()
-try{await navigator.clipboard.writeText(a.value);$('copiedPatch').textContent='Copied.'}catch{$('copiedPatch').textContent='Select all and copy the highlighted text.'}
-}
-function owner11(){
-let d=$('account11')
-d.innerHTML='<small>Full Combat · Owner setup</small><h2>Connect cloud saves</h2><p>Run the included SQL in your Supabase project and configure email codes first. Only enter the public project URL and publishable key. This page downloads a configured game to your phone. It does not change the current site.</p><label>Project URL<input id=project11 placeholder="https://yourref.supabase.co" autocapitalize=none></label><label>Publishable key<input id=public11 placeholder="sb_publishable_…" autocapitalize=none></label>'+btn('Download configured index.html','build11()',true)+btn('Cancel',"$('account11').close()")
-d.querySelector('p').outerHTML='<p>1. Create a dedicated <a href="https://supabase.com/dashboard" target="_blank">Supabase project</a>. Open SQL Editor, create a query, paste the script and tap Run.</p><textarea id=sqlPatch rows=3 readonly></textarea>'+btn('Copy database script',"copyPatch('sqlPatch')")+'<p>2. Enable email signup. In Authentication, put this code in both Confirm signup and Magic Link email templates. For anyone outside the project team, configure custom SMTP first.</p><textarea id=templatePatch rows=2 readonly></textarea>'+btn('Copy email template',"copyPatch('templatePatch')")+'<p id=copiedPatch role=status></p><p>3. Enter only the public project URL and publishable key. Download the configured game, then replace index.html in GitHub. This page cannot publish changes.</p>'
-$('sqlPatch').value=schemaPatch;$('templatePatch').value='<p>Your Full Combat code is {{ .Token }}</p>'
-d.showModal()
-}
-async function build11(){
-try{
-let url=$('project11').value.trim().replace(/\/$/,''),key=$('public11').value.trim()
-if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url)||!/^sb_publishable_[a-zA-Z0-9_-]{16,}$/.test(key))throw Error('Use the project URL and sb_publishable_ key only.')
-let res=await fetch(new URL('index.html?owner='+Date.now(),location.href),{cache:'no-store'}),src=await res.text()
-let re=/^const CLOUD11=\{.*\}$/m
-if(!res.ok||!re.test(src)||!src.includes('function cloudInputs('))throw Error('Open setup from the deployed v1.5 game.')
-let file=src.replace(re,'const CLOUD11='+JSON.stringify({url,key}))
-let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([file],{type:'text/html'}));a.download='index.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
-}catch(e){alert(e.message)}
-}
-if(location.hash==='#setup')owner11()
+if(location.protocol==='https:'&&!location.search.includes('code='))updates()
+
+googleReturn()
 </script></html>
