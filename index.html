@@ -4,16 +4,170 @@
 *{box-sizing:border-box}body{margin:0;background:var(--base,#101214);color:#f7f5ec;font:16px system-ui}main{max-width:530px;margin:auto;padding:22px 18px 60px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}small,label,summary{font:bold 12px monospace;letter-spacing:1px;text-transform:uppercase;color:#bac1c5}strong,b{color:var(--accent,#dbff56)}header{border-bottom:1px solid #363b40;padding-bottom:17px}i{font:italic 1000 22px Arial;letter-spacing:-1px}h1{font:italic 1000 clamp(36px,11vw,56px)/.98 Arial;letter-spacing:-2px;text-transform:uppercase;margin:12px 0;overflow-wrap:anywhere}section{background:linear-gradient(110deg,var(--panel,#262c30),transparent),repeating-linear-gradient(120deg,#22282b 0 12px,#292f32 12px 14px);padding:20px;margin:20px 0;border-left:4px solid var(--accent,#dbff56);border-radius:5px}p{color:#cbd1d3;line-height:1.5}input,select,button,textarea{width:100%;background:#212629;border:1px solid #383f43;border-radius:9px;color:white;font:500 16px system-ui;padding:13px;margin:7px 0 13px;min-width:0}textarea{height:180px;font:14px monospace}button,summary{cursor:pointer}button{font-weight:700;margin:5px 0}button:first-of-type.primary,.primary{background:var(--accent,#dbff56);color:#121509;border:none}button:active{transform:scale(.98)}details{margin-top:22px}summary{padding:13px 0}label{display:block;margin-top:6px}meter{width:100%;height:18px;accent-color:var(--accent,#dbff56)}#warning{color:salmon}hr{border:0;border-top:1px solid #353a3c;margin:18px 0}
 nav{display:flex;gap:4px;position:sticky;top:0;background:var(--base,#101214);padding:7px 0;z-index:2}nav button{font-size:14px;padding:12px 0}article{background:#1a1e21;border:1px solid #333b40;border-radius:13px;padding:15px;margin:12px 0;overflow-wrap:anywhere}h2{margin:8px 0}h1{font-size:36px}button:disabled{opacity:.48}button small{display:block;margin-top:5px}progress{width:100%;accent-color:var(--accent,#dbff56);height:9px}em{color:#ffac79}body{overflow-wrap:anywhere}section{margin-bottom:8px}header{position:sticky;top:0;background:var(--base,#101214);z-index:4;padding:7px 0;gap:8px}main{padding-top:0}header button{width:44px;margin:0;padding:8px;font-size:21px}header small{font-size:10px}header i{font-size:20px}section{padding:15px;margin:14px 0}h1{font-size:30px;margin:8px 0}dialog{background:#14181b;border:1px solid #333c41;color:#f6f6ef;width:min(92vw,410px);border-radius:16px;padding:20px}dialog::backdrop{background:#050708ba}#drawer{margin:0 auto 0 0;border-radius:0;width:min(86vw,355px);max-height:none;height:100dvh;overflow:auto;padding-bottom:50px}#drawer[open]{animation:slide .18s ease-out}@keyframes slide{from{transform:translateX(-100%)}}#links button,.quote{text-align:left}#links button{margin:3px 0}button small{margin:0 0 5px;color:#c5d0d6}button.quote small{color:var(--accent,#dbff56)}.row button{min-width:0}#guide small{color:var(--accent,#dbff56)}h2{font-size:22px}details{margin-top:10px}input[type=range]{accent-color:var(--accent,#dbff56);padding:0}footer{margin-top:20px}#updates{color:var(--accent,#dbff56)}button{touch-action:manipulation}.grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}#drawer select{margin:4px 0}#drawer button{padding:10px}summary{line-height:1.5}main{padding-bottom:105px}header i{font-size:19px}section{margin:12px 0}article{padding:14px}footer{display:none}#drawer .grid button{font-size:14px}.dock{position:fixed;inset:auto 0 0;margin:auto;max-width:530px;z-index:5;background:var(--base);padding:8px 10px calc(9px + env(safe-area-inset-bottom));border-top:1px solid #ffffff25}.dock button,.strip button{padding:13px 2px;margin:0;font-size:13px}.dock button:not(.primary){background:transparent;border:0;color:#bdc4cc}.strip{display:flex;gap:5px;margin:8px 0}.node span{display:block;color:#bbc3cb;font:12px system-ui;margin-top:6px}.tree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;text-align:center;padding:14px 0;border-block:2px solid #52626b;margin:14px 0}.tree>div{position:relative;min-width:0}.tree>div:before{content:'';position:absolute;top:22px;bottom:-15px;left:50%;width:2px;background:#52626b;z-index:-1}.tree .node{min-height:106px;font-size:13px;padding:8px 3px}.tree small{font-size:10px}.node:disabled{opacity:.76}.node.owned{border-color:var(--accent);color:var(--accent)}.node:not(:disabled){border-color:var(--accent)}.post .follow7{width:auto;padding:7px;font-size:12px}.post p{white-space:pre-wrap;line-height:1.45}#text7{height:90px}.actions{margin-top:10px}details summary{cursor:pointer}h2{font-size:21px}.meters8{display:grid;grid-template-columns:repeat(3,1fr);padding:10px 6px;gap:7px;background:#171d21}.meters8 small,.anatomy small,.mid8 small{font-size:10px;letter-spacing:.4px}.meters8 progress,.mid8 progress{display:block;height:6px;margin-top:4px}.meters8 span:last-child progress{accent-color:#ff936c}.event8{border-left:3px solid var(--accent)}.ring8,.clock8,.names8,.cmp{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;text-align:center;gap:4px}.names8{grid-template-columns:1fr auto 1fr;margin:10px 0;font-size:15px}.names8 b:first-child,.cmp b:first-child,.mid8 b:first-child{color:#ff827d}.names8 b:last-child,.cmp b:last-child,.mid8 b:last-child{color:#77bdff}.clock8{font:700 13px monospace;letter-spacing:1px}.clock8 strong{font:900 29px system-ui;color:white;font-variant-numeric:tabular-nums}.ring8{padding:8px 0;background:radial-gradient(ellipse at bottom,#303a46,#12181e);border-radius:14px}.anatomy svg{display:block;margin:auto;height:127px}.gas8,.split8{height:6px;border-radius:8px;margin:4px 8px;background:linear-gradient(90deg,var(--side) var(--fill),#424953 0)}.mid8 div{display:flex;justify-content:space-between;align-items:center;font:700 11px system-ui;margin:10px 0}.mid8 b{font-size:15px;min-width:23px}.corner8{margin:9px 0;padding:9px 12px;border-left:3px solid var(--accent);background:#1f2828;border-radius:4px;font-size:14px}.urgent{background:#47221d;border-color:coral}.urgent small{color:#ffc69a}.split8{background:linear-gradient(90deg,#ff7569 var(--split),#68b8ff 0);width:100%;margin:4px 0}.cmp{grid-template-columns:1fr 1.6fr 1fr;padding:8px 0}.cmp b{font-size:19px}.roundline{display:grid;grid-template-columns:28px 1fr 40px;gap:12px;margin:12px 0;font:12px monospace}.log8{max-height:245px;overflow:auto}.recap8{background:linear-gradient(120deg,#303841,#181b1d);border-radius:14px;margin:12px 0;padding:17px}.rally{background:linear-gradient(125deg,#802221,#4d2542 58%,#101731);border:1px solid #ff9657}.rally h1{color:#ffe098;font-size:clamp(28px,9vw,43px);letter-spacing:-1px}.rally small{color:white}@media(prefers-reduced-motion:no-preference){.rally{animation:hit8 .45s ease-out}}@keyframes hit8{0%{transform:scale(.93);filter:brightness(2.1)}100%{transform:scale(1);filter:brightness(1)}}.fast8{display:flex;gap:8px}.fast8 button{font-size:14px;padding:13px 2px}.last8{font-size:14px;padding:8px 0;color:#ced6df}#app select[aria-label=Mode]{margin:2px 0;padding:10px}button:disabled{cursor:default}
 body{background:radial-gradient(ellipse at 70% 0%,#25303862,transparent 52%),var(--base,#0c1013);min-height:100vh}main{max-width:560px;padding-inline:15px}header{padding:10px 0;border-color:#ffffff20}header i{font-size:22px}button{border-radius:12px;background:#23292e;border-color:#ffffff10;font-size:15px}button.primary{font-weight:850}article{border:1px solid #ffffff12;background:linear-gradient(125deg,#20262b,#161b20);border-radius:16px}summary{color:#d5d9dc}.ticket,.demo9{isolation:isolate;position:relative;overflow:hidden;border-radius:18px;background:repeating-linear-gradient(122deg,#ffffff06 0 2px,transparent 2px 9px),linear-gradient(120deg,#121821 30%,var(--shade,#395240));border:1px solid #ffffff22;padding:20px 15px;margin:12px 0}.ticket:after,.demo9:after{content:"";position:absolute;z-index:-1;right:-50px;top:-46px;width:180px;height:180px;transform:rotate(22.5deg);border:18px double var(--ink,var(--accent,#dbff56));opacity:.16;border-radius:31%}.pack2:after{border-radius:100%;background:repeating-linear-gradient(#f795d9 0 6px,transparent 6px 10px)}.pack3:after{transform:rotate(45deg);border-radius:8%}.pack4:after{border-radius:0;transform:skew(-24deg);background:repeating-linear-gradient(90deg,#fff 0 9px,#000 9px 20px)}.pack6:after{border-radius:50%;border-width:42px}.ticket h1{max-width:87%;font:italic 1000 clamp(28px,8.3vw,43px)/1 Arial;margin:10px 0 4px}.ticket strong{color:var(--ink);text-transform:uppercase;letter-spacing:1.4px;font-size:13px}.stamp{position:absolute;right:14px;bottom:7px;font:italic 1000 42px Arial;color:var(--ink);opacity:.58;z-index:-1}.rec9{margin-top:14px;font:700 12px monospace;max-width:82%}.ticket small{font-size:10px}.list9{text-align:left}.mini9,.tip9 button{width:auto;padding:8px 12px;font-size:13px}.tip9{padding:12px;background:#293533;border-left:3px solid var(--accent);font-size:14px;line-height:1.5;border-radius:8px;margin:9px 0;display:flow-root}.tip9 button{float:right;margin:0 0 0 8px}.dock{box-shadow:0 -12px 25px #0004;max-width:560px}.dock button{font-weight:750}.dock button.primary{background:#ffffff10;color:var(--accent);border-bottom:3px solid var(--accent)}.match9{border-top:3px solid var(--accent)}.match9 h2{font:italic 900 25px Arial;text-transform:uppercase}.match9 small{font-size:11px}.chip9{font:bold 11px monospace;letter-spacing:1px;text-transform:uppercase;color:var(--accent)}.broadcast9{border-top:4px solid var(--ink);padding:6px 0;background:linear-gradient(var(--shade),transparent);font:700 11px monospace;letter-spacing:2px;text-align:center}.fast8 button{font-size:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}select{max-width:100%}
-@media(prefers-reduced-motion:no-preference){.ticket:not(.pack0):before,.broadcast9:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(114deg,transparent 40%,#ffffff20 49%,transparent 55%);animation:gloss9 7s ease-in-out infinite}@keyframes gloss9{0%,60%{transform:translateX(-110%)}100%{transform:translateX(110%)}}}.broadcast9{position:relative;overflow:hidden}.stamp{line-height:1}.demo9 small{color:#d6ff97}.names8 b{overflow-wrap:anywhere}.ticket .stamp{font-size:35px;opacity:.5}.ticket .rec9{max-width:76%}.ticket h1{text-wrap:balance}.grid button{overflow-wrap:anywhere}.fast8 button{font-size:13px}body{overflow-x:hidden} .rounds10,.slots10,.box10{display:flex;gap:5px;align-items:center;margin:8px 0}.rounds10 span,.slots10 i{flex:1;text-align:center;background:#2a3038;font:700 11px monospace;color:#9ea8b3;border-radius:5px;padding:4px}.rounds10 .red{background:#732833;color:#ffc4c0}.rounds10 .blue{background:#18497b;color:#b5dcff}.rounds10 .current,.slots10 .ready{color:#101218;background:var(--accent)}.slots10 i{height:12px}.box10{justify-content:space-between}.box10 small{font-size:10px}.walk10,.hint10{font-size:13px;color:#c1cbd3;line-height:1.4;padding:5px 0}.panel10{padding:10px;background:#191e24;border:1px solid #323a41;border-radius:15px}.panel10 .row button{width:auto;font-size:12px;padding:8px;margin:0}.panel10 select{margin:6px 0 0;padding:10px;border-color:#64727e}.panel10>.primary{margin:0}.corner10{border:1px solid var(--accent)}.panel10 small{font-size:10px}.anatomy svg{height:110px}.ring8{padding:4px 0}.corner8{font-size:13px;margin:6px 0}.names8{margin:6px 0}.grid label{min-width:0}.grid input{width:100%}#app details:has(+select[aria-label=Mode]){margin:0}#app details:has(+select[aria-label=Mode]) summary{padding:7px 0}.rec9{line-height:1.5!important}.clock8 span{font-size:11px}.last8{font-size:13px}.tip9{margin:3px 0}</style>
-<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><small>Career / 1.0</small></header><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
+@media(prefers-reduced-motion:no-preference){.ticket:not(.pack0):before,.broadcast9:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(114deg,transparent 40%,#ffffff20 49%,transparent 55%);animation:gloss9 7s ease-in-out infinite}@keyframes gloss9{0%,60%{transform:translateX(-110%)}100%{transform:translateX(110%)}}}.broadcast9{position:relative;overflow:hidden}.stamp{line-height:1}.demo9 small{color:#d6ff97}.names8 b{overflow-wrap:anywhere}.ticket .stamp{font-size:35px;opacity:.5}.ticket .rec9{max-width:76%}.ticket h1{text-wrap:balance}.grid button{overflow-wrap:anywhere}.fast8 button{font-size:13px}body{overflow-x:hidden} .rounds10,.slots10,.box10{display:flex;gap:5px;align-items:center;margin:8px 0}.rounds10 span,.slots10 i{flex:1;text-align:center;background:#2a3038;font:700 11px monospace;color:#9ea8b3;border-radius:5px;padding:4px}.rounds10 .red{background:#732833;color:#ffc4c0}.rounds10 .blue{background:#18497b;color:#b5dcff}.rounds10 .current,.slots10 .ready{color:#101218;background:var(--accent)}.slots10 i{height:12px}.box10{justify-content:space-between}.box10 small{font-size:10px}.walk10,.hint10{font-size:13px;color:#c1cbd3;line-height:1.4;padding:5px 0}.panel10{padding:10px;background:#191e24;border:1px solid #323a41;border-radius:15px}.panel10 .row button{width:auto;font-size:12px;padding:8px;margin:0}.panel10 select{margin:6px 0 0;padding:10px;border-color:#64727e}.panel10>.primary{margin:0}.corner10{border:1px solid var(--accent)}.panel10 small{font-size:10px}.anatomy svg{height:110px}.ring8{padding:4px 0}.corner8{font-size:13px;margin:6px 0}.names8{margin:6px 0}.grid label{min-width:0}.grid input{width:100%}#app details:has(+select[aria-label=Mode]){margin:0}#app details:has(+select[aria-label=Mode]) summary{padding:7px 0}.rec9{line-height:1.5!important}.clock8 span{font-size:11px}.last8{font-size:13px}.tip9{margin:3px 0}header #badge11{width:auto;font:700 12px system-ui;padding:10px;max-width:105px;color:var(--accent,#dbff56);border:1px solid #4d575c}#account11{max-height:90dvh}#account11 label{line-height:1.5}#state11{color:var(--accent,#dbff56);font-size:14px}.trend11{border-radius:10px;background:#19212a;padding:7px 12px;margin-bottom:6px}.trend11 small{font-size:10px;letter-spacing:.5px}.trend11 b{font:700 12px monospace}.turn11{background:linear-gradient(145deg,#343022,#191f27);border:1px solid #e2b359}.turn11 small{color:#ffce82}.turn11 button{padding:10px}.corner10 button{padding:9px}.corner10 h2{margin:4px 0}.panel10{padding:7px}.panel10 .strip{margin:4px 0}.panel10 .strip button{padding:10px 0}.ring8 svg{height:99px}.dock{padding-top:4px}#guide{max-height:92dvh}#guide select{font-size:16px}.demo9{padding:12px}.names8{margin:4px 0}header{padding:6px 0}header i{font-size:19px}#app .node span{line-height:1.35}body:has(dialog[open]){overflow:hidden}dialog{overscroll-behavior:contain}button:focus-visible{outline:2px solid #b9eaff}:root{color-scheme:dark}body{background:radial-gradient(ellipse at 85% 0%,#26374a60,transparent 42%),var(--base,#0d1015)}header{backdrop-filter:blur(14px)}.loot11{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}.loot11 div{border:1px solid #ffffff20;border-radius:13px;padding:12px 6px;background:linear-gradient(145deg,#2a3941,#141b22);text-align:center}.loot11 small{display:block;margin-bottom:3px}.loot11 b{font:italic 900 24px Arial;letter-spacing:-1px}.loot11 div:nth-child(2) b{color:#69dfff}.loot11 div:nth-child(3) b{color:#ffc86c}.ticket{border:1px solid var(--ink);box-shadow:0 9px 24px #0003}.meters8 progress{accent-color:#55dbff}.meters8 span:nth-child(2) progress{accent-color:#ffbf44}.meters8 span:last-child progress{accent-color:#ff716b}.meters8 b{display:block;font:900 22px Arial;margin:4px}.meters8{padding:8px;background:#191e27}.trend11{border:1px solid #ffffff17;background:linear-gradient(110deg,#3d1a23,#1b2230 48%,#132e49)}.trend11 .split8{height:8px}.clock8 strong{font:italic 900 28px Arial;letter-spacing:-1px}.clock8{padding:4px 0}.ring8{border:1px solid #ffffff14;background:radial-gradient(ellipse at 0% 50%,#90283456,transparent 50%),radial-gradient(ellipse at right,#1e72c65c,transparent 50%),#141b23}.quote{padding:11px 14px;border-left:3px solid var(--accent)}.quote:nth-of-type(2){border-left-color:#ff7474}.quote:nth-of-type(3){border-left-color:#6adfff}.quote:nth-of-type(4){border-left-color:#ffc771}.quote:nth-of-type(n+5){border-left-color:#ca9bff}#own11{height:95px}.dock{border-top:1px solid #ffffff26}.panel10 .primary,.turn11{box-shadow:0 0 14px #c9f74520}.turn11{background:linear-gradient(110deg,#423218,#251925)}button{transition:transform .13s}button:active{transform:scale(.96)}.mini11{font-size:11px;letter-spacing:.3px}#app .chip11{display:inline-block;padding:6px 9px;color:#bfe8ff;background:#213344;border-radius:20px;font-size:12px}#app h3{margin:9px 0}.last8{color:#fff;background:#ffffff09;padding:8px;border-radius:9px}.names8{font-weight:850}.corner8{font-size:13px}.panel10 .strip button{font-size:12px}@media(prefers-reduced-motion:no-preference){.loot11 div{animation:prize11 .4s both}.loot11 div:nth-child(2){animation-delay:.1s}.loot11 div:nth-child(3){animation-delay:.2s}.turn11{animation:prize11 .22s ease-out}@keyframes prize11{from{opacity:.25;transform:translateY(8px) scale(.94)}to{opacity:1;transform:none}}}
+</style>
+<main><header><button aria-label="Open menu" onclick="menu()">☰</button><i>FULL <b>CONTACT</b></i><button id=badge11 onclick="accounts11()">Account</button></header><dialog id=account11></dialog><small hidden>Career / 1.1</small><dialog id=drawer><div class=row><i>FULL <b>CONTACT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
 <script>
 const styles=['Boxing','Kickboxing','Muay Thai','Jiu-Jitsu','Wrestling','Capoeira','Judo','Sambo']
 const stock={promotion:'Motor City Combat',fighters:['Eli Mercer','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Tomas Silva'].map((name,i)=>({name,style:styles[i],rating:38+i*4}))}
 const $=id=>document.getElementById(id), esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
-const pick=a=>a[Math.floor(Math.random()*a.length)],key='fc4-'+(localStorage.getItem('fc-active')||'0')
+const CLOUD11={url:"",key:""}
+const vaultPrefix='fc11-vault-', guest=window.localStorage
+let profile11=null,bag11=null,secret11=null,salt11=null,packed11=null,session11=null,rev11=0,dirty11=0,persisted11=0,pending11=null,cloudTimer11,connected11=false,notice11='',busy11=false,cloudTask11=null,lastRaw11=''
+const utf11=new TextEncoder(), txt11=new TextDecoder()
+function b6411(a){let s='';for(let j=0;j<a.length;j+=8192)s+=String.fromCharCode(...a.subarray(j,j+8192));return btoa(s)}
+function bytes11(s){return Uint8Array.from(atob(s),c=>c.charCodeAt(0))}
+async function key11(p,s){let m=await crypto.subtle.importKey('raw',utf11.encode(p),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt:s,iterations:600000,hash:'SHA-256'},m,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function unlock11(raw,pass){
+let a=JSON.parse(raw),salt=bytes11(a.s),k=await key11(pass,salt)
+let b=JSON.parse(txt11.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes11(a.i)},k,bytes11(a.c))))
+if(!b.id||!/^[0-4]$/.test(b['fc-active'])||!b.name)throw Error('Invalid backup.')
+for(let i=0;i<5;i++){let g=JSON.parse(b['fc4-'+i]||'null');if(g&&(!g.bio||g.skills?.length!==8||!g.roster))throw Error('Invalid save.')}
+return [b,k,salt]
+}
+function message11(s){notice11=s;let el=$('state11');if(el)el.textContent=s;let badge=$('badge11');if(badge)badge.textContent=profile11?connected11?'Sync':'Local':'Account'}
+function vaultChange11(){
+dirty11++
+if(!pending11)pending11=write11().finally(()=>pending11=null)
+}
+async function write11(){
+try{
+while(persisted11<dirty11){
+let n=dirty11,iv=crypto.getRandomValues(new Uint8Array(12))
+let cipher=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},secret11,utf11.encode(JSON.stringify(bag11))))
+packed11=JSON.stringify({v:1,s:b6411(salt11),i:b6411(iv),c:b6411(cipher)})
+if(guest.getItem(vaultPrefix+profile11)!==lastRaw11)throw Error('Another tab updated this account. Export a backup before reopening.')
+guest.setItem(vaultPrefix+profile11,packed11);lastRaw11=packed11;persisted11=n
+message11(connected11?'Saved here · Sync pending':'Saved on this device')
+if(connected11){clearTimeout(cloudTimer11);cloudTimer11=setTimeout(()=>sync11(),1500)}
+}
+}catch(e){$('warning').textContent=e.name==='QuotaExceededError'?'Storage full. Export your account now.':e.message;message11($('warning').textContent)}
+}
+const db11={
+getItem(k){return bag11?(bag11[k]??null):guest.getItem(k)},
+setItem(k,v){if(!bag11)return guest.setItem(k,v);if(bag11[k]!==String(v)){bag11[k]=String(v);vaultChange11()}}
+}
+function read11(){
+key='fc4-'+(db11.getItem('fc-active')||'0');game=JSON.parse(db11.getItem(key)||'null');tab=0;branch=-1;view8=0;round8=-1;focusBoard=-1;channel=0;selectedPost=-1;preview=-1;search9='';storeTab=0;pressTab=0;pane=0
+$('warning').textContent='';$('account11').close();message11(notice11);draw()
+}
+function accounts11(){
+clearTimeout(timer);if(playing){playing=false;draw()}closeMenu()
+let d=$('account11'),list=Object.keys(guest).filter(k=>k.startsWith(vaultPrefix)).map(k=>k.slice(vaultPrefix.length)).filter(k=>/^[a-z0-9_-]{3,24}$/.test(k))
+let body=profile11?'<section><small>Signed in · '+(connected11?'Cloud linked':'This browser')+'</small><h2>'+esc(profile11)+'</h2>'+Array.from({length:5},(_,i)=>JSON.parse(bag11['fc4-'+i]||'null')).filter(Boolean).length+' / 5 careers</section>'+btn('Continue playing',"$('account11').close()",true)+btn('Manage careers',"$('account11').close();slots()")+btn('Export encrypted account','download11()')+(connected11?btn('Sync now','sync11()'):'')+btn('Lock & return to guest','lock11()'):
+'<p>Guest careers stay on this browser. Create a locked account for five career slots and one portable backup.</p><label>Account name<input id=user11 list=names11 placeholder="3–24 letters, digits, _ or -" autocomplete=username maxlength=24></label><datalist id=names11>'+list.map(s=>'<option value="'+s+'">').join('')+'</datalist><label>Account passphrase<input id=pass11 type=password autocomplete=current-password placeholder="At least 12 characters"></label>'+(list.length?btn('Unlock account','local11(false)',true):'')+'<details '+(list.length?'':'open')+'><summary>Create a local account</summary><label>Confirm passphrase<input type=password autocomplete=new-password id=again11></label><label><input style="width:auto" type=checkbox id=copy11 checked> Copy all guest careers</label><p>Use a unique passphrase and save it. It encrypts your data and cannot be reset. Guest originals remain separate.</p>'+btn('Create account','local11(true)',true)+'</details><details><summary>Restore an account file</summary><p>Enter the original passphrase above, then select your own .fc11 backup. Use a new name above to keep both copies.</p><input type=file accept=".fc11,.json" onchange="import11(this)"></details>'
+d.innerHTML='<div class=row><h2>Player account</h2><button class=mini9 onclick="this.closest(\'dialog\').close()">Close</button></div><p role=status id=state11>'+esc(notice11)+'</p>'+body+(connected11?'':CLOUD11.url?'<article><small>Cross-device saves</small><p>'+(profile11?'Link this account to an unused email.':'To restore, enter your original passphrase above and verify the linked email.')+' One encrypted account per email.</p><input id=email11 type=email placeholder="Email"><button onclick="otp11()">Send email code</button><input id=pin11 inputmode=numeric placeholder="Code from email" autocomplete=one-time-code>'+btn(profile11?'Link this account':'Load cloud account','verify11()')+'</article>':'<p>Cloud sync is off for this site. Export an account file to move devices.</p>')
+if(!d.open)d.showModal();d.scrollTop=0
+}
+$('account11').addEventListener('close',()=>{if(!$('account11').open)$('account11').replaceChildren()})
+function error11(e){message11(e.name==='OperationError'?'Incorrect passphrase or damaged file.':e.message||'Could not complete that request.');$('account11').scrollTop=0}
+function name11(v){v=v.trim().toLowerCase();if(!/^[a-z0-9_-]{3,24}$/.test(v))throw Error('Choose a name with 3–24 letters, digits, _ or -.');return v}
+async function activate11(name,b,k,salt,raw){
+profile11=name;bag11=b;secret11=k;salt11=salt;lastRaw11=raw;packed11=raw;dirty11=persisted11=0
+if(!raw){vaultChange11();await pending11}
+read11()
+}
+async function local11(create){
+if(busy11||profile11)return;busy11=true
+try{
+let name=name11($('user11').value),pw=$('pass11').value,raw=guest.getItem(vaultPrefix+name)
+if(create){
+if(raw)throw Error('Name already in use. Unlock it or choose a new name.')
+if(pw.length<12||pw!==$('again11').value)throw Error('Enter the same 12+ character passphrase twice.')
+let b={id:crypto.randomUUID(),name,'fc-active':'0'}
+if($('copy11').checked){for(let i=0;i<5;i++)b['fc4-'+i]=guest.getItem('fc4-'+i)||'null';b['fc-active']=guest.getItem('fc-active')||'0'}
+let salt=crypto.getRandomValues(new Uint8Array(16))
+await activate11(name,b,await key11(pw,salt),salt,null)
+}else{
+if(!raw)throw Error('No account with that name on this browser. Restore a file or load from cloud.')
+await activate11(name,...await unlock11(raw,pw),raw)
+if(bag11.link){message11('Local copy open. Verify your email to reconnect before playing on a second device.');accounts11()}
+}
+}catch(e){error11(e)}finally{busy11=false}
+}
+async function restoreVault11(raw,pw){
+let [b,k,salt]=await unlock11(raw,pw),name=name11($('user11').value||b.name)
+if(guest.getItem(vaultPrefix+name))throw Error('Enter a different local name to keep both copies.')
+b.name=name;await activate11(name,b,k,salt,null)
+}
+async function import11(input){if(!input.files[0]||busy11)return;busy11=true;try{await restoreVault11(await input.files[0].text(),$('pass11').value)}catch(e){error11(e)}finally{busy11=false}}
+async function download11(){
+await pending11;if(!packed11)return
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([packed11],{type:'application/octet-stream'}));a.download=profile11+'.fc11';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)
+}
+async function lock11(){
+if(busy11)return
+await pending11;if(dirty11!==persisted11)return message11('Export your backup before leaving. Local save failed.')
+if(connected11)await sync11()
+if(connected11&&sent11!==persisted11&&!confirm('Cloud is behind. Lock with this device’s copy only?'))return
+clearTimeout(cloudTimer11);connected11=false;profile11=bag11=secret11=salt11=session11=packed11=null;rev11=sent11=0;notice11='';$('account11').innerHTML='';read11()
+}
+let sent11=0
+async function api11(route,body,auth=false){
+let r=await fetch(CLOUD11.url+route,{method:body?'POST':'GET',headers:{apikey:CLOUD11.key,'Content-Type':'application/json',...(auth?{Authorization:'Bearer '+session11.access_token}:{})},body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(18000)})
+if(!r.ok)throw Error('Cloud request failed ('+r.status+'). Check the email code, connection and project settings.')
+return r.json()
+}
+async function otp11(){try{await api11('/auth/v1/otp',{email:$('email11').value.trim(),create_user:true});message11('Check your inbox for the sign-in code.')}catch(e){error11(e)}}
+async function verify11(){
+if(busy11)return;busy11=true
+try{
+session11=await api11('/auth/v1/verify',{email:$('email11').value.trim(),token:$('pin11').value.trim(),type:'email'})
+let [row]=await api11('/rest/v1/fc_vaults?select=revision,vault',null,true)
+if(!row&&!profile11)throw Error('No cloud save yet. Unlock or create a local account first, then link it.')
+let uid=session11.user.id
+if(profile11&&bag11.link&&bag11.link!==uid)throw Error('Verify the original account email.')
+if(row&&profile11){
+let meta=JSON.parse(row.vault)
+if(meta.id!==bag11.id)throw Error('That email has a different save. Lock this profile and load cloud into an unused local name.')
+let last=String(guest.getItem('fc11-sync-'+profile11)??'')
+if(!last||last!==String(row.revision))throw Error('Newer cloud copy detected. Lock, then load cloud under a new local name. Both copies are preserved.')
+}
+if(row&&!profile11){
+let [b,k,salt]=await unlock11(row.vault,$('pass11').value)
+let name=name11($('user11').value||b.name),local=guest.getItem(vaultPrefix+name)
+if(local){
+let [copy]=await unlock11(local,$('pass11').value)
+if(copy.id!==b.id)throw Error('Choose an unused local name for this cloud account.')
+if(JSON.parse(local).c!==JSON.parse(row.vault).c&&!confirm('Replace this browser copy with the cloud save? Unsynced edits on this device will be lost. Cancel and enter a new name to keep both.'))return
+}
+let raw=JSON.stringify({v:1,...JSON.parse(row.vault)})
+guest.setItem(vaultPrefix+name,raw);guest.setItem('fc11-sync-'+name,String(row.revision))
+b.name=name;await activate11(name,b,k,salt,raw)
+}
+rev11=row?.revision||0;connected11=true
+if(bag11.link!==uid){bag11.link=uid;vaultChange11()}
+await pending11
+if(row&&JSON.parse(row.vault).c===JSON.parse(packed11).c){sent11=persisted11;message11('Synced · revision '+rev11)}
+else await sync11()
+accounts11()
+}catch(e){error11(e)}finally{busy11=false}
+}
+async function sync11(){
+if(!connected11)return
+if(cloudTask11)return cloudTask11
+cloudTask11=(async()=>{
+try{
+await pending11
+while(sent11!==persisted11){
+let version=persisted11,payload=JSON.stringify({...JSON.parse(packed11),id:bag11.id})
+if(session11.expires_at*1000<Date.now()+90000)session11=await api11('/auth/v1/token?grant_type=refresh_token',{refresh_token:session11.refresh_token})
+let v=await api11('/rest/v1/rpc/fc_commit',{expected:rev11,payload},true)
+if(!v){connected11=false;message11('Conflict. Local copy kept. Load cloud under a new name to compare.');return}
+rev11=v;sent11=version;guest.setItem('fc11-sync-'+profile11,String(v))
+}
+message11('Synced · revision '+rev11)
+}catch(e){message11('Local only · sync pending. Check your connection, then retry.')}}
+)().finally(()=>cloudTask11=null)
+return cloudTask11
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&connected11)sync11()})
+window.addEventListener('beforeunload',e=>{if(profile11&&(dirty11!==persisted11||connected11&&sent11!==persisted11)){e.preventDefault();e.returnValue=''}})
+
+const pick=a=>a[Math.floor(Math.random()*a.length)];let key='fc4-'+(db11.getItem('fc-active')||'0')
 let game=null
-try{game=JSON.parse(localStorage.getItem(key))}catch{}
-function save(){try{localStorage.setItem(key,JSON.stringify(game))}catch{$('warning').textContent='Storage unavailable. This session may be lost.'}}
+try{game=JSON.parse(db11.getItem(key))}catch{}
+function save(){try{db11.setItem(key,JSON.stringify(game))}catch{$('warning').textContent='Storage unavailable. This session may be lost.'}}
 function select(id,label,items){return '<label>'+label+'<select id="'+id+'">'+items.map(v=>'<option>'+v+'</option>').join('')+'</select></label>'}
 const moves=[
 ['Jab','Counterpunching','Head movement'],['Low kicks','Combinations','Footwork'],['Teeps','Clinch strikes','Checks'],['Guard passing','Submissions','Guard retention'],['Chain wrestling','Mat returns','Sprawls'],['Feints','Spinning kicks','Evasion'],['Trips','Hip throws','Balance'],['Sweeps','Leg locks','Scrambles']]
@@ -117,11 +271,13 @@ let x=game.live;if(!x.break10)return
 if(i===0)game.energy+=8
 if(i===1)x.cuts[0]=Math.max(0,x.cuts[0]-1)
 if(i===2)x.read10=true
+if(i===3){x.momentum=0;game.energy+=4}
 x.break10=false;view8=0;draw()
 }
 function controls10(g){
 let x=g.live,r=x.rows.at(-1),n=x.rows.length,st=x.alt?g.b:g.a
-if(x.break10)return '<article class=corner10><small>Corner · Before round '+n+'</small><h2>One adjustment</h2>'+node('Catch your breath','+8 stamina','corner10(0)')+node('Cut care','Reduce cuts by one','corner10(1)',!x.cuts[0])+node('Read opponent','+4 edge this round','corner10(2)')+'</article>'
+if(x.prompt)return moment11(x)
+if(x.break10)return '<article class=corner10><small>Corner · Before round '+n+'</small><p>'+({Rally:'They’re chasing the score. Expect a faster pace.',Protect:'They’re saving energy. Watch their gas.',Control:'They want more control time this round.',Read:'They’re reading repeated tactics. Mix it up.'}[x.enemyPlan]||'Take a breath.')+'</p><h2>One adjustment</h2>'+node('Catch your breath','+8 stamina','corner10(0)')+node('Cut care','Reduce cuts by one','corner10(1)',!x.cuts[0])+node('Read opponent','+4 edge this round','corner10(2)')+node('Reset momentum','Neutral momentum · +4 gas','corner10(3)')+'</article>'
 let h='<div class=panel10><div class="row"><small>Focus · '+esc(st)+'</small>'+(g.b==='Specialist'?'':btn('Switch to '+(x.alt?g.a:g.b),'choose10(\'alt\','+(!x.alt)+')'))+'</div><select aria-label="Tactical focus" onchange="choose10(\'focus\',+this.value)">'+tactics10.map(([s],i)=>'<option value="'+i+'" '+(x.focus===i?'selected':'')+'>'+s+'</option>').join('')+'</select><div class=hint10>'+tactics10[x.focus][1]+'</div><div class=strip>'+['Balanced','Pressure','Conserve'].map((p,i)=>btn(p,"choose10('pace',"+i+")",x.pace===i)).join('')+'</div>'
 if(n>1&&x.mode!==0)h+=btn(x.push?'High risk ON · Tap to cancel':'Gamble · More finishes for both / gas ↓','choose10(\'push\','+(!x.push)+')',x.push)
 if(x.mode===2)h+='<div class=strip>'+[1,2,5,10].map(k=>btn(k+'×','speed='+k+';draw()',k===speed)).join('')+'</div>'
@@ -417,8 +573,8 @@ if(!res.ok)throw Error()
 let version=(await res.text()).match(/Career \/ (\d+\.\d+)/)
 if(!version)throw Error()
 let [major,minor]=version[1].split('.').map(Number)
-if(major>1||(major===1&&minor>0)){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
-if(manual)box.textContent=major===1&&minor===0?'Up to date · 1.0':'Site still serves '+version[1]
+if(major>1||(major===1&&minor>1)){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
+if(manual)box.textContent=major===1&&minor===1?'Up to date · 1.1':'Site still serves '+version[1]
 }catch{if(manual)box.textContent='Update check unavailable. Your game still works.'}
 }
 
@@ -626,7 +782,7 @@ const pages=['Career','Training camp','Rankings','Fighter profile','Press room',
 function menu(){
 if(playing){playing=false;clearTimeout(timer);draw()}
 let g=game
-$('links').innerHTML=(g?.phase==='home'?'<div class=grid>'+pages.map((s,i)=>btn(s,'go('+i+')',tab===i)).join('')+'</div>':btn(g?'Resume event':'Fighter creation','closeMenu();if(game)draw()'))+btn('Save slots & backups','closeMenu();slots();scrollTo(0,0)')+btn('How to play','closeMenu();guide(0)')+btn('Check for updates','updates(true)')
+$('links').innerHTML=btn(profile11?'Account · '+esc(profile11):'Account & sync','accounts11()')+'<small>Full Contact / 1.1</small>'+(g?.phase==='home'?'<div class=grid>'+pages.map((s,i)=>btn(s,'go('+i+')',tab===i)).join('')+'</div>':btn(g?'Resume event':'Fighter creation','closeMenu();if(game)draw()'))+btn('Save slots & backups','closeMenu();slots();scrollTo(0,0)')+btn('How to play','closeMenu();guide(0)')+btn('Check for updates','updates(true)')
 $('drawer').showModal()
 }
 function closeMenu(){$('drawer').close()}
@@ -747,19 +903,165 @@ g.brand??={skin:0,items:[0],alias:''}
 g.brand.gear??=0;g.brand.kits??=[0]
 g.ind??={pool:[],awards:[],run:0,deal:null,spoken:-1,mentions:[]}
 }
-const lessons9=[
-['Choose your hometown','Win your amateur bouts to earn a belt and a pro contract. A loss lets you try again. Your career saves automatically on this device.','Home · your next opponent',0],
-['Train at home','Technical sessions earn XP. Cardio and film give temporary bonuses. Start with two sessions each week. Join a gym for three to six. Booking locks your camp.','Camp · weekly sessions',1],
-['Build your style','Spend XP under Skills without using camp sessions. Upgrade your primary discipline first. A rating of 30 opens three paths.','Skills · permanent upgrades',8],
-['Make rent','Calendar shows income from your chosen job after expenses. Rest to reduce fatigue. Accepting a fight fast-forwards unused weeks.','Calendar · work and rest',10],
-['Read your opponent','Use Scout fighter on Home. For your first bout, try Round by round. Red is you. Compare damage and gas on Live. Your corner estimates the score.','Fight night · you are red',0],
-['Build an audience','Callouts build rivalries. Press promises affect reputation. Fight World tracks other athletes. Your own offers stay on Home.','Feed · local simulation',9],
-['Ready for camp','Follow the checklist on Home. Get a backup under ☰ → Save slots before switching devices. Reopen this guide anytime from ☰.','Start your first camp',1]]
-function guide(i){
-let d=$('guide'),[title,body,action,dest]=lessons9[i],can=game?.phase==='home'
-d.innerHTML='<div class=row><small>First career · '+(i+1)+' / 7</small><button class=mini9 onclick="skip9()">Skip tutorial</button></div><progress max=7 value='+(i+1)+'></progress><section class=demo9><small>'+action+'</small><h2>'+title+'</h2></section><p>'+body+'</p>'+(i<6?btn('Next →','guide('+(i+1)+')',true):btn(can?'Begin guided camp':'Finish',"document.getElementById('guide').close();if(game?.phase==='home'){game.ind.help=true;go(1)}",true))+(i?btn('Back','guide('+(i-1)+')'):'')
-if(!d.open)d.showModal()
+const manual11=[
+['Quick start','Pick a background and two styles, or one specialist. Home shows your next opponent. Use Camp, spend XP, scout and accept. A loss leaves the career playable.',0],
+['Create your fighter','Personal details include nationality, starting age, height and reach in cm. Choose your town, nickname, gym, stance, walkout and job. Styles get cheaper upgrades. Difficulty affects potential and rerolls. Custom universe accepts an amateur roster in JSON.',3],
+['Camp & gym','Home has two sessions each Monday. Tier 1–4 gyms give 3–6. Compare joining fees and dues under Change gym. Switching keeps sessions used. Training adds fatigue. Cardio and film expire after the fight. Technical and private sessions award permanent XP.',1],
+['Skill trees','XP costs no sessions. Select a discipline, train the foundation to 30, then buy ranks. At 45 with three ranks, unlock advanced moves and specialist perks. At 60 with two advanced nodes, learn mastery. Physical and mental stats have individual ceilings.',8],
+['Calendar & money','Advance a day, week or to a fight window. The world moves too. Your starting job pays weekly, minus housing, food and gym dues. Rest trades wages for recovery. Overtime trades energy for cash. Accepting a fight fast-forwards unused time.',10],
+['Sponsors & events','Resolve inbox opportunities or pass to rest. Reputation and hype qualify you for sponsors. Post or take a media week once per four-week cycle to receive payment. Check the ledger to see each bill.',10],
+['Contracts & titles','Take the amateur belt to sign professionally. Choose guaranteed pay, a bigger win bonus or a short deal. Counter for more pay and an extra fight. Win higher-ranked matchups to climb. Title fights last five rounds. Other fights last three.',0],
+['Pick a fight mode','Instant runs straight to the result. Round by round stops between rounds. Live plays at adjustable speeds. Interactive stops at turning points or after four exchanges. Turn-based advances one exchange. Change modes during a fight.',0],
+['Read the fight','You’re red. Damage numbers rise as you get hit. Yellow, orange and red mark increasing damage. Gas falls with effort. Round colors are estimates. Stats compares rounds, Log shows each exchange. Judges reveal their cards after the result.',5],
+['Make adjustments','Focus changes the actions your fighter attempts. Switch styles separately from pace. Pressure spends gas. Conserve saves it. Gamble increases finish risk on both sides. When a turning point appears, choose a response. Your opponent adapts between rounds. Read the corner hint, then choose stamina, cut care, scouting or a momentum reset.',0],
+['Press & rivalries','Visit Press for one weekly question. Track feuds and quotes. Pre-fight answers influence reactions. A finish prediction affects respect. Win to get the post-fight mic. Skip interviews whenever you like.',4],
+['Ringside','This feed is simulated within your career. Publish a post, call out a fighter, reply, like or share. Tags shows mentions, Watch shows followed fighters and Hot sorts by activity. Callouts build rivalry heat.',9],
+['Public image','Reputation measures conduct. Hype spikes after finishes and cools between events. Both affect sponsors and contracts. Fatigue lowers starting stamina. Tap the meters to review recent changes.',11],
+['Fight World','Follow upcoming cards, search pro fighters, view division rankings, title lineage, prospects, retirements, pound-for-pound leaders and annual awards. Tap a fighter to follow them. Simulating an event advances time and expenses.',6],
+['Shop & exports','Earn 25 credits per bout. Preview packs, themes and kits. Buy cosmetics with credits only. My card exports a vertical image. Looks do not change ratings or scoring.',7],
+['Your record','Profile contains personal details, traits, achievements and belts. Fight history has career averages, stats, round reports, highlights and scorecards. Medical holds must clear before booking.',5],
+['Accounts & backups','Guest saves stay on this browser. Open Account to copy them into a locked profile. Keep your passphrase and export the encrypted file for all five slots. Lock before handing over your phone. If cloud is enabled, verify your email and wait for Synced before switching devices.',-1],
+['Milestones & fight rewards','Win or lose, the result shows your XP, new fans and credits. Look in Profile for eight milestones. Fight history keeps the key exchanges from new bouts.',3],
+['Custom interviews','Pick one of six responses or write your own and select a tone. Your actual words appear in the feed and press history. Only a labeled finish prediction makes a wager.',4],
+['Saves, music & updates','☰ opens five career slots. Download a JSON backup or restore one into an empty slot. Only import your own files. The drawer also has music, track order, volume and update checks. Crowd audio has a separate fight control.',-2]
+]
+function guide(i=0){
+let d=$('guide'),[title,body,dest]=manual11[i],end=i===manual11.length-1
+let read=game?(game.read11??=[]):[]
+if(game&&!read.includes(i)){read.push(i);save()}
+d.innerHTML='<div class=row><small>Playbook · '+(i+1)+' / '+manual11.length+'</small><button class=mini9 onclick="skip9()">Skip tutorial</button></div><progress max='+manual11.length+' value='+(i+1)+'></progress><select aria-label="Guide chapter" onchange="guide(+this.value)">'+manual11.map(([t],j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+(read.includes(j)?'✓ ':'')+(j+1)+' · '+t+'</option>').join('')+'</select><section class=demo9><small>Full Contact / 1.1</small><h2>'+title+'</h2></section><p>'+body+'</p>'+(game?.phase==='home'?btn('Open '+(pages[dest]|| (dest===-1?'Account':'Save slots')),'openLesson11('+dest+')'):'')+'<div class=grid>'+(i?btn('Back','guide('+(i-1)+')'):btn('Coach me','coach11()'))+btn(end?'Finish': 'Next →',end?'coach11()':'guide('+(i+1)+')',true)+'</div>'
+if(!d.open)d.showModal();d.scrollTop=0
 }
+function openLesson11(dest){$('guide').close();if(dest===-1)accounts11();else if(dest===-2)slots();else go(dest)}
+function coach11(){$('guide').close();if(game?.phase==='home'){game.ind.help=true;go(1)}}
+const pools11=[
+[
+['Your hometown is watching. Who got you here?','The people who showed up when nobody cared.','They know I’m built for this stage.','I owe a lot to my first training partners.','My ride to practice deserves a medal.'],
+['Why agree to this matchup?','Good competition makes me better.','I’m here to take their spot.','We liked what we saw on film.','My manager has a convincing voice.'],
+['Would you call this your hardest camp?','My team really pushed me.','I’m the hard part of their camp.','We changed how I recover.','Ask me when I can feel my legs.'],
+['What do people miss about your style?','It took years of being humbled.','They think they have time. They don’t.','I change pace more than people think.','My best work is off camera.'],
+['How do you handle the walkout nerves?','I look for my corner.','That noise belongs to me.','I follow the same routine every time.','I pretend everyone owes me money.'],
+['What did your opponent get right about you?','They noticed how much my team matters.','They know I’m dangerous.','They mentioned my last round. Fair point.','They pronounced my name correctly.'],
+['Any surprises for the crowd?','I want to give them a great contest.','They’ll be on their feet.','There are things I’ve kept off the tape.','I might smile for once.']
+],
+[
+['How do you see this ending?','A hard night for both of us.','I’ll finish this before the cards.','I like my chances over the distance.','With me finally sitting down.'],
+['Should the judges expect a busy night?','I trust them to do their jobs.','They won’t need a pen. I’ll finish it.','I expect close rounds.','Someone should get them coffee.'],
+['A fan asks for a prediction. What do you tell them?','Stay for the whole show.','I’m promising a finish.','Watch the pace in the last round.','I predict I’ll need a shower.'],
+['What headline do you expect tomorrow?','Two competitors leave it all out there.','Another finish for the highlight reel.','Patience wins on points.','Local fighter orders two breakfasts.'],
+['Would you stake your reputation on a stoppage?','I respect their toughness too much.','Yes. I’ll put them away.','I’m ready to win every round.','I barely bet on my alarm clock.']
+],
+[
+['The cameras are about to switch off. Last word?','Safe trip home to everyone here.','Remember who called it first.','We’ve done the work.','Where did they put my jacket?'],
+['Who will you find after the fight?','My family.','The promoter. We need to talk money.','My coach. I want the honest version.','Whoever has the pizza.'],
+['Your opponent wants a handshake.','Of course. Good luck.','They can wait until it’s over.','We’ll meet in the center.','Only if they promise to let go.'],
+['One word for the locker room?','Grateful.','Next.','Ready.','Hungry.'],
+['What will you remember about this week?','People traveled a long way to be here.','How quiet the other side got.','The final session felt right.','The hotel elevator broke again.']
+],
+[
+['What did the cameras miss tonight?','My corner kept me calm.','My opponent was out of answers.','I had to adjust earlier than planned.','I forgot which way the exit was.'],
+['When did you feel the crowd turn?','They carried me through that last push.','They knew what was coming.','I was listening to my coach.','I only heard one very loud uncle.'],
+['What will you take back to the gym?','Respect for everyone who helped me.','Proof I belong at the top.','There’s a lot to clean up.','My mouthguard, hopefully.'],
+['One person you want to thank?','My first coach.','Whoever signed that contract.','My toughest training partner.','The person who turned on the air conditioning.'],
+['What do you want next?','A healthy camp and a fair challenge.','Give me the biggest name available.','I need to watch the tape first.','A day without an alarm.']
+]]
+function topicsPlus(g,slot,name){
+let home=g.bio.town==='Independent'?'your hometown':g.bio.town,style=g.a,coach=label10(g),foe=g.roster[g.target],recent=g.archive[0],stats=recent?totals(recent.rows):null
+let pool=[
+[
+['You’re representing '+home+' tonight. Who gets your first call?','The family that drove me to practice.','I’ll let the headlines tell them.','My first coach deserves that call.','My landlord, if the check clears.'],
+['What has '+coach+' changed about your preparation?','Better partners keep me honest.','Nobody in that room lets me coast.','We spend more time reviewing mistakes.','They finally got me showing up on time.'],
+['What does a '+style+' background teach you about a night like this?','Stay humble. Everyone gets caught.','I can set the terms of this fight.','Timing matters as much as talent.','Never tell your coach you feel fresh.'],
+['You two barely looked at each other at weigh-ins. Why?','I don’t need bad blood.','I’ve already seen enough.','I was trying to stay present.','I forgot my contacts.'],
+['How much of your purse is already spoken for?','The people who helped me come first.','Talk to me after the bonus.','Gym dues and the next camp.','About three months of groceries.'],
+['You’ve got '+g.fans.toLocaleString()+' fans following this career. Does that change things?','I recognize the people who came early.','Wait until tomorrow.','I keep the phone off in camp.','My family runs at least half those accounts.']
+],
+[
+['Your corner keeps saying patience. Are we going the distance?','We respect how durable they are.','I’ll get a stoppage before the horn.','I’m happy to win minute by minute.','I didn’t bring a stopwatch.'],
+['A kid in the front row wants a prediction.','You’ll see two people give everything.','Go home and tell everyone I called the finish.','I think the last round decides it.','No refunds if I’m wrong.'],
+['Would it bother you to win on a split card?','Both of us deserve a fair shake.','No split tonight. I’ll finish it.','A close win still counts.','I’d take two judges out for dinner.'],
+['Your opponent says this goes the distance. Agree?','They know their limits better than I do.','Disagree. I’m getting the finish.','We’re prepared for that.','Ask me when I’ve caught my breath.']
+],
+[
+['Is there a line you won’t cross to sell a fight?','Family stays out of it.','I sell fights with results.','Nothing I wouldn’t say face to face.','I draw the line at matching outfits.'],
+['Any message for the people watching back in '+home+'?','I know what it cost some of you to be here.','Watch me put us on the map.','I’ll see you back at practice.','Somebody save me a plate.'],
+['If you could change one thing about this camp?','I’d have given my team a day off.','I’d have booked this sooner.','Another week of recovery.','Different roommate. Terrible snoring.'],
+['What will you hear on the walk out?','The people closest to me.','A whole arena calling my name.','Just my breathing.','Hopefully the right song.']
+],
+[
+['What did '+name+' do that surprised you?','They stayed composed under pressure.','I expected more resistance.','They changed rhythm halfway through.','They made me work on a weekend.'],
+['Who gets the gloves from tonight?','My first coach.','I’m keeping them for the trophy room.','We’ll auction them for the gym.','Someone with a very strong sense of smell.'],
+['What’s the first thing you’ll watch back?','The moment my team celebrated.','The part that shut the critics up.','The exchanges where I lost control.','Whether I waved at the right camera.'],
+['How will you celebrate back in '+home+'?','Dinner with everyone who helped.','Give me the biggest room in town.','A quiet day and some rest.','I’m ordering two desserts.']
+]][slot]
+if(slot===3&&stats){
+if(stats[1][0])pool.unshift(['You survived '+stats[1][0]+' knockdown'+(stats[1][0]===1?'':'s')+' and still won. What brought you back?','I picked out my coach’s voice.','They needed more than that to stop me.','I quit thinking about the score.','I checked whether the floor was comfortable.'])
+if(stats[0][8])pool.push(['You landed '+stats[0][8]+' takedowns tonight. Was that the plan?','I had great partners for this camp.','I wanted to make a statement.','I adjusted as the fight developed.','My wrestling coach is finally smiling.'])
+if(g.ind.run>1)pool.push(['That’s '+g.ind.run+' wins in a row. Who ends the streak?','Everyone at this level is dangerous.','Nobody in this division.','I only think about the next booking.','Probably whoever schedules a morning fight.'])
+}
+if(slot===0&&foe)pool.push(['We’ve heard plenty about '+foe.style+' this week. Is '+name+' getting in your head?','They’re good at what they do.','They should be worrying about me.','The footage tells me more than the interviews.','I charge rent for that.'])
+return pool
+}
+const extra11=[
+[['I’m here for the work. We can talk after.','I want a fight people remember long after we leave.'],['I’m keeping that in the room.','I know what a night like this means to the people watching.'],['I’d rather let the footage answer that.','I’ve waited too long for this chance to play it safe.']],
+[['A win. That’s the only prediction.','Whatever happens, nobody’s leaving early.'],['I’m not giving away the ending.','If we need every minute, I’ll give you every minute.'],['I won’t guess at a round.','Keep the cameras rolling right to the horn.']],
+[['I’ve said what I came to say.','I want to hear this place shake.'],['That can wait until after the fight.','This one’s for everybody who worked a shift to be here.'],['I’ll leave it there.','When that door closes, I belong to this crowd.']],
+[['I need a minute before I can put it into words.','I could hear you all the way through that last exchange.'],['I’m still taking it in.','Give my opponent some noise too. We both earned it.'],['Tomorrow I’ll have a better answer.','I’m keeping this wristband for the rest of my life.']]
+]
+function custom11(){
+let s=$('own11').value.trim().replace(/[<>]/g,'').slice(0,155)
+if(!s)return
+let tone=$('tone11').selectedIndex
+answer(tone,s)
+}
+function rewards11(a){
+if(!a?.earned)return ''
+return '<div class=loot11>'+Object.entries(a.earned).map(([s,v])=>'<div><small>'+s+'</small><b>+'+Number(v).toLocaleString()+'</b></div>').join('')+'</div>'
+}
+function badges11(g){
+let a=g.archive||[],rows=[['Debut',g.history.length,1],['First finish',a.filter(v=>v.w===1&&v.stop).length,1],['Submission artist',a.filter(v=>v.w===1&&v.stop?.includes('Submission')).length,5],['Lights out',a.filter(v=>v.w===1&&v.stop?.includes('KO')).length,5],['Late heroics',a.filter(v=>v.moment?.big).length,1],['Belt collector',g.belts.length,4],['Crowd favorite',g.fans,1000],['Title defense',g.def,1]]
+return '<details><summary>Milestones · '+rows.filter(([n,v,m])=>v>=m).length+' / '+rows.length+'</summary><div class=grid>'+rows.map(([n,v,m])=>'<article><small>'+(v>=m?'★ Earned':v+' / '+m)+'</small><h3>'+n+'</h3><progress value="'+v+'" max="'+m+'"></progress></article>').join('')+'</div></details>'
+}
+
+function freshQ11(g,base,name,post){
+let slot=post?3:g.mic,cache=g.media11??={used:[[],[],[],[]]},id=g.history.length+'-'+slot+'-'+name
+if(cache.id===id)return cache.line
+let pool=pools11[slot].concat(topicsPlus(g,slot,name)),used=cache.used[slot],special=post&&(g.promise04||g.archive[0]?.moment?.big||!g.rank)||!post&&(slot===0&&(g.rival||!g.target||!g.rank)||slot===2&&g.promise04)
+let available=[...pool,base].filter(a=>!used.includes(a[0]))
+let line=special&&!used.includes(base[0])?base:pick(available.length?available:pool)
+let original=line[0];line=line.slice()
+if(!post&&slot===0&&g.history.length===0)line[0]=(g.bio.town==='Independent'?'It’s your debut. ':'Debut night for '+g.bio.town+'. ')+line[0]
+if(!post&&slot===1&&g.tone===1)line[0]=name+' is shaking their head. '+line[0]
+if(post&&g.archive[0]?.moment?.big&&line[0]!==base[0])line[0]='That comeback got the building on its feet. '+line[0]
+used.unshift(original);used.length=Math.min(used.length,pool.length-1)
+let options=extra11[slot],pair=pick(options.filter(p=>p[0]!==cache.last11));cache.last11=pair[0];line.push(...pair);cache.id=id;cache.line=line;return line
+}
+function fightTools11(g){
+let x=g.live,r=x.rows.at(-1),a=x.momentum||0,tot=totals(x.rows)
+return '<div class=trend11><div class=row><small>Momentum</small><b>'+(Math.abs(a)<2?'Even':a>0?'Red +'+a:'Blue +'+Math.abs(a))+'</b></div>'+split8(10+a,10-a)+'<small>Knockdowns '+tot[0][0]+'–'+tot[1][0]+' · Sig. strikes '+tot[0][1]+'–'+tot[1][1]+'</small></div>'
+}
+function moment11(x){
+let r=x.rows.at(-1),p=x.prompt
+return '<article class=turn11><small>Turning point · R'+x.rows.length+' · '+clock(300-r.time)+'</small><h2>'+esc(p)+'</h2>'+node('Press the advantage','+7 edge for 2 exchanges · Costs 9 gas','respond11(1)',game.energy<9)+node('Settle down','Recover 6 gas · Reduced output next exchange','respond11(2)')+node('Stay on plan','Keep your current pace and focus','respond11(3)')+'</article>'
+}
+function respond11(i){
+let x=game.live;if(!x?.prompt)return
+if(i===1){if(game.energy<9)return;game.energy-=9;x.burst=2}
+if(i===2){game.energy+=6;x.burst=-1}
+x.rows.at(-1).log.push('Corner · '+['','Surge','Recover','Stick to plan'][i]);x.prompt='';draw()
+}
+function track11(x,r,i,msg,stop){
+let impact=msg.includes('KNOCKDOWN')?4:msg.includes('Reversal')||msg.includes('Takedown into')?2:1
+x.momentum=Math.max(-9,Math.min(9,Math.round((x.momentum||0)*.76)+(i?-impact:impact)))
+if(x.burst)x.burst-=Math.sign(x.burst)
+if(stop||impact>1||msg.includes('attempt defended')){
+r.high??=[];r.high.push(r.log.at(-1)+(stop?' · '+stop:''))
+}
+if(x.mode===3&&!stop&&!r.offered&&r.time<300&&(impact>1||r.time>=150)){
+r.offered=true;x.prompt=impact>1?(i?'Your opponent just took the initiative.':'You just opened a window.'):x.momentum<0?'The round is slipping away.':'Halfway through. Change the pace?';view8=0
+}
+}
+
 function skip9(){$('guide').close();if(game){game.ind.help=false;save()}}
 function hints9(g){
 if(!g.ind.help)return ''
@@ -773,7 +1075,7 @@ const topics=[
 ['Fans keep asking about the belt. Does it get to you?','I’m grateful they believe in me.','It already has my name on it.','One camp at a time.','I have a shelf picked out.']]
 function presser9(i){
 let g=game,a=g.ind;if(a.spoken===g.week)return
-let q=topics[g.week%4],rep=[5,-2,3,1][i],buzz=[1,7,2,5][i]
+let q=[...topics,...pools11[0],...pools11[2]][g.week%(topics.length+pools11[0].length+pools11[2].length)],rep=[5,-2,3,1][i],buzz=[1,7,2,5][i]
 a.spoken=g.week;trend8(g,'Press conference',rep,buzz);g.fans+=buzz*4;g.respect+=rep
 let clip={week:g.week,name:'Open media',q:q[0],a:q[i+1],detail:'Rep '+signed8(rep)+' · Hype +'+buzz}
 g.clips.unshift(clip);g.clips.length=Math.min(100,g.clips.length)
@@ -782,7 +1084,7 @@ p.replies.push(['Row Three',['That’s how you carry yourself.','Get that booked
 draw()
 }
 function newsroom(g){
-let q=topics[g.week%4],h='<section class=demo9><small>Media center / Week '+g.week+'</small><h2>Press room</h2>'+g.fans+' fans · '+g.life.rep+' rep · '+g.life.buzz+' hype</section><div class=strip>'+['On air','Rivals','Quotes'].map((n,i)=>btn(n,'pressTab='+i+';draw()',pressTab===i)).join('')+'</div>'
+let q=[...topics,...pools11[0],...pools11[2]][g.week%(topics.length+pools11[0].length+pools11[2].length)],h='<section class=demo9><small>Media center / Week '+g.week+'</small><h2>Press room</h2>'+g.fans+' fans · '+g.life.rep+' rep · '+g.life.buzz+' hype</section><div class=strip>'+['On air','Rivals','Quotes'].map((n,i)=>btn(n,'pressTab='+i+';draw()',pressTab===i)).join('')+'</div>'
 if(!pressTab)return h+(g.ind.spoken===g.week?'<article><b>Interview published</b><p>See the reaction in your feed. The next briefing opens next week.</p>'+btn('Read reactions','channel=1;go(9)')+'</article>':'<article><small>Round Six / Weekly briefing</small><h2>'+q[0]+'</h2>'+q.slice(1).map((v,i)=>node(v,['Respect +5','Hype +7 · Rep −2','Rep +3','Hype +5'][i],'presser9('+i+')')).join('')+'</article>')
 if(pressTab===1)return h+([...g.feuds].sort((a,b)=>b.heat-a.heat).map(x=>'<article><b>'+esc(x.name)+'</b> · '+x.heat+' heat<progress value="'+Math.min(100,x.heat)+'" max=100></progress><p>'+esc(g.clips.find(c=>c.name===x.name)?.a||'Ringside callout')+'</p></article>').join('')||'<p>Call someone out in the Feed to start a rivalry.</p>')+btn('Open Feed','channel=0;go(9)')
 return h+(g.clips.map(c=>'<article><small>W'+c.week+' · '+esc(c.name)+'</small><p>'+esc(c.q)+'</p><b>“'+esc(c.a)+'”</b><p>'+esc(c.detail)+'</p></article>').join('')||'<p>Your interviews will appear here.</p>')
@@ -819,35 +1121,38 @@ q=pool[n%pool.length]
 }
 if(!post&&g.mic===1&&g.tone!==1&&n%2)q=['If the judges are watching closely, what will they see?','Two athletes who belong here.','I’m calling a finish.','Who controls the pace.','Hopefully they brought glasses.']
 if(post&&!g.promise04&&g.rival)q=['Is the rivalry settled now?','We’re even as far as I’m concerned.','I’d do it again tomorrow.','I learned something both times.','We should probably split the gate.']
-return {q,name,post}
+return {q:freshQ11(g,q,name,post),name,post}
 }
 function interview(g){
 let {q,name,post}=question(g)
-return (g.mic&&!post?'<small>'+esc(g.clips[0]?.detail||'')+'</small><hr>':'')+'<small>'+ (post?'In the cage':g.mic?'Press conference · '+g.mic+' / 2':'Pre-fight interview')+'</small><h2>'+esc(name)+'</h2>'+(g.mic&&!post?'<article><small>Opponent reaction</small><p>'+esc(g.reaction)+'</p></article>':'')+'<article><small>'+['Mara Bell / Fight Desk','Jon Park / Ringside','Luis Cruz / Late Card'][(g.history.length+g.mic)%3]+'</small><h2>'+esc(q[0])+'</h2></article>'+q.slice(1).map((s,i)=>'<button class=quote onclick="answer('+i+')"><small>'+['Respectful','Bold','Measured','Humorous'][i]+'</small>'+esc(s)+'</button>').join('')+btn(post?'Decline interview':'Skip to fight','skipPress()')
+return (g.mic&&!post?'<small>'+esc(g.clips[0]?.detail||'')+'</small><hr>':'')+'<small>'+ (post?'In the cage':g.mic?'Press conference · '+g.mic+' / 2':'Pre-fight interview')+'</small><h2>'+esc(name)+'</h2>'+(g.mic&&!post?'<article><small>Opponent reaction</small><p>'+esc(g.reaction)+'</p></article>':'')+'<article><small>'+['Mara Bell / Fight Desk','Jon Park / Ringside','Luis Cruz / Late Card'][(g.history.length+g.mic)%3]+'</small><h2>'+esc(q[0])+'</h2></article>'+q.slice(1).map((s,i)=>'<button class=quote onclick="answer('+i+')"><small>'+['Respectful',g.mic===1&&!post?'Bold · Promise a finish':'Bold','Measured','Humorous','Reserved','Play to the crowd'][i]+'</small>'+esc(s)+'</button>').join('')+'<details><summary>Write your own response</summary><textarea id=own11 maxlength=155 placeholder="Your words, up to 155 characters"></textarea>'+select('tone11','Choose how it lands',['Respectful','Provocative','Measured','Funny','Reserved','Crowd favorite'])+'<p>Tone sets the reaction. Custom answers never make a finish wager.</p>'+btn('Go on record','custom11()',true)+'</details>'+btn(post?'Decline interview':'Skip to fight','skipPress()')
 }
 function skipPress(){
 let g=game;g.mic=0;tab=0
 if(g.phase==='interview'){g.phase='home';tab=0;draw()}else{g.phase='bout';g.energy=100-Math.floor(g.life.stress*.35)+g.gas+(g.bg===0?12:0);g.enemy=100;g.rounds=[];launch();draw()}
 }
-function answer(i){
+function answer(i,own){
 let g=game,{q,name,post}=question(g),x=g.feuds.find(v=>v.name===name)
 if(!x){x={name,heat:0};g.feuds.push(x)}
-let fans=[10,45,15,35][i]*(g.stage+1),rep=[6,-2,3,1][i]
-trend8(g,post?'Post-fight interview':'Media day',rep,[1,6,2,4][i]);x.heat=Math.max(0,x.heat+[-8,20,0,2][i]);g.heat=x.heat;g.respect+=rep;g.fans+=fans
-g.reaction=pick([['Respect goes both ways.','I’ll shake hands after.'],['Keep that same energy tonight.','You’ve been rehearsing that one.'],['We watched the tape too.','I’ve changed since that footage.'],['Save one for the ride home.','Okay, that was pretty good.']][i])
-postFeed(g,'Fight Desk',g.n+' on '+name+' — “'+q[i+1]+'”',0,true)
-g.clips.unshift({name,q:q[0],a:q[i+1],week:g.week,detail:'Fans +'+fans+' · Respect '+(rep>=0?'+':'')+rep+' · Heat '+x.heat})
+let replyText=own||q[i+1],fans=[10,45,15,35,4,38][i]*(g.stage+1),rep=[6,-2,3,1,2,2][i]
+trend8(g,post?'Post-fight interview':'Media day',rep,[1,6,2,4,0,5][i]);x.heat=Math.max(0,x.heat+[-8,20,0,2,-2,1][i]);g.heat=x.heat;g.respect+=rep;g.fans+=fans
+if(i<4)g.reaction=pick([['Respect goes both ways.','I’ll shake hands after.'],['Keep that same energy tonight.','You’ve been rehearsing that one.'],['We watched the tape too.','I’ve changed since that footage.'],['Save one for the ride home.','Okay, that was pretty good.']][i])
+postFeed(g,'Fight Desk',g.n+' on '+name+' — “'+replyText+'”',0,true)
+g.clips.unshift({name,q:q[0],a:replyText,week:g.week,detail:'Fans +'+fans+' · Respect '+(rep>=0?'+':'')+rep+' · Heat '+x.heat})
 g.clips.length=Math.min(100,g.clips.length)
 if(!post){
 let type=personality(g.roster[g.target])
 g.reaction=({Quiet:['I’ll answer on fight night.','I heard you.'],Joker:['They should put us on a podcast.','Save that one for the highlight reel.'],Technician:['We both know the tape.','Predictions don’t win rounds.'],Respectful:['It’s an honor to share this card.','I respect the confidence.'],Showman:['Listen to that crowd.','They came for a show.'], 'Trash talker':['Keep smiling.','I hope they play that back.']})[type][i===1?1:0]
 }
-if(g.mic===1&&i===1&&!post)g.promise04=true
+if(!post&&i<4){g.reaction=pick([g.reaction,...[['Fair enough. I feel the same.','I appreciate that.'],['Keep a clip of that answer.','That is a lot to promise.'],['I watched the same footage.','Let’s see who adapts.'],['You’re funnier online.','I almost laughed.']][i]])}
+if(i===4)g.reaction=pick(['I can respect that.','No more questions then?','Quiet until the bell.'])
+if(i===5)g.reaction=pick(['They came to see both of us.','Listen to that crowd.','Let’s give them their money’s worth.'])
+if(!own&&g.mic===1&&i===1&&!post)g.promise04=true
 g.tone=i
 if(post||++g.mic===3)skipPress();else draw()
 }
 function setup(){
-$('app').innerHTML=`<section><small>01 / Fighter creation</small><h1>Amateur<br><b>debut</b></h1>Choose where your story starts.</section>
+$('app').innerHTML=`<section><small>Full Contact 1.1 / Fighter creation</small><h1>Amateur<br><b>debut</b></h1>Choose where your story starts.</section>
 <label>Fighter name<input maxlength=32 id="fighter" placeholder="Your name" value="Alex Ward"></label>
 ${identity10()}
 ${select('job10','Starting job · weekly pay',jobs.map(j=>j[0]+' · $'+j[1]))}
@@ -918,7 +1223,8 @@ function totals(rows){let z=pair();for(let x of rows)x.stats.forEach((s,i)=>s.fo
 function table(rows){return '<article>'+rows.map(([l,a,b])=>'<div class=row style="padding:6px 0;border-bottom:1px solid #363b40"><strong style="color:#ff938a">'+esc(a)+'</strong><small>'+l+'</small><strong style="color:#82c6ff">'+esc(b)+'</strong></div>').join('')+'</article>'}
 function numbers(z){return table(['Knockdowns','Significant','All strikes','Head','Body','Leg','Takedowns','Sub attempts','Reversals','Control'].map((l,i)=>[l,...z.map(s=>[s[0],s[1]+'/'+s[2],s[3]+'/'+s[4],s[5],s[6],s[7],s[8]+'/'+s[9],s[10],s[11],clock(s[12])][i])]))}
 function report(x){
-let h=(x.moment?'<details><summary>Fight story & damage</summary>'+recap8(x)+'<div class=grid>'+x.moment.damage.map((d,i)=>figure8(d,i,x.moment.cuts[i],x.moment.energy[i])).join('')+'</div></details>':'')+numbers(totals(x.rows))
+let highlights=x.rows.flatMap((v,i)=>(v.high||[]).map(t=>'<p><b>R'+(i+1)+'</b> · '+esc(t)+'</p>'))
+let h=(highlights.length?'<details><summary>Key moments · '+highlights.length+'</summary>'+highlights.join('')+'</details>':'')+(x.moment?'<details><summary>Fight story & damage</summary>'+recap8(x)+'<div class=grid>'+x.moment.damage.map((d,i)=>figure8(d,i,x.moment.cuts[i],x.moment.energy[i])).join('')+'</div></details>':'')+numbers(totals(x.rows))
 if(x.rows.some(r=>r.cards))h+='<h2>Official cards</h2>'+['M. Torres','D. Chen','A. Reed'].map((n,j)=>{let a=x.rows.filter(r=>r.cards).map(r=>r.cards[j]);return '<article>'+n+' · <b>'+[0,1].map(i=>a.reduce((t,v)=>t+v[i],0)).join('–')+'</b><p>'+a.map(v=>v.join('–')).join(' / ')+'</p></article>'}).join('')
 return h+x.rows.map((r,i)=>'<details><summary>Round '+(i+1)+' · '+clock(r.time)+'</summary>'+numbers(r.stats)+r.log.map(l=>'<p>'+esc(l)+'</p>').join('')+'</details>').join('')
 }
@@ -944,12 +1250,17 @@ let style=(x.alt||plan===3)&&g.b!=='Specialist'?g.b:g.a,L=a.levels[styles.indexO
 let M=g.master[styles.indexOf(style)],extra=g.master.filter(z=>z[3]).length
 let perks8=g.elite[styles.indexOf(style)],trail=read8(x.rows),risk=x.push?.1:0,closing=perks8[1]&&trail.l>trail.w?.05:0
 let focus=x.focus||0,grap=ground(style),onTop=x.pos==='Ground'&&x.owner===0
-let edge=(x.read10?4:0)+(focus===7&&onTop?6:0)+(focus===8&&x.pos==='Standing'?2:0)+(focus===4&&x.pos==='Clinch'?5:0)+(focus>=1&&focus<=3&&grap?-3:0)+(perks8[0]&&n===1?3:0)+extra*.5+M[3]*2.5+M[0]*2+(power(g,style)-f.rating)*.62+bonus(a,n)-bonus(b,n)+[0,5,-4,2][plan]+(g.energy-g.enemy)*.18+delta(0)*.07+delta(3)*.08+delta(4)*.06+L[0]+L[2]*.7+(x.pos==='Standing'?Math.max(-3,Math.min(3,(a.reach-b.reach)/5)):x.owner===0?4:-4)+(x.health[1][2]-x.health[0][2])*.1
+let edge=(x.burst>0?7:x.burst<0?-5:0)+(x.momentum||0)*.24+(x.read10?4:0)+(focus===7&&onTop?6:0)+(focus===8&&x.pos==='Standing'?2:0)+(focus===4&&x.pos==='Clinch'?5:0)+(focus>=1&&focus<=3&&grap?-3:0)+(perks8[0]&&n===1?3:0)+extra*.5+M[3]*2.5+M[0]*2+(power(g,style)-f.rating)*.62+bonus(a,n)-bonus(b,n)+[0,5,-4,2][plan]+(g.energy-g.enemy)*.18+delta(0)*.07+delta(3)*.08+delta(4)*.06+L[0]+L[2]*.7+(x.pos==='Standing'?Math.max(-3,Math.min(3,(a.reach-b.reach)/5)):x.owner===0?4:-4)+(x.health[1][2]-x.health[0][2])*.1
+if(x.enemyPlan==='Rally')edge-=g.enemy>15?4:-4
+if(x.enemyPlan==='Read'&&x.lastFocus===focus)edge-=3
+if(x.enemyPlan==='Protect')edge+=2
+x.lastFocus=focus
 let i=Math.random()<1/(1+Math.exp(-edge/26))?0:1,j=1-i,s=r.stats[i],d=x.health[j],art=i?f.style:style,att=i?b:a,opp=i?a:b
 let sec=Math.min(300-r.time,13+rand(15)),msg='',stop='',gr=ground(art)
 r.time+=sec
 if(x.pos!=='Standing')r.stats[x.owner][12]+=sec
 let roll=Math.random(),td=gr?.43:.09,sub=gr?.43:.14
+if(i&&x.enemyPlan==='Control')td=Math.min(.8,td+.22)
 if(!i){if(focus===5||focus===6||focus===7)td=gr?.72:.46
 if(focus===8||focus>=1&&focus<=3)td=.025
 if(focus===6)sub=gr?.75:.42
@@ -978,8 +1289,9 @@ if(d[zone]>=100)stop='TKO · '+(zone?'Injury':'Referee stoppage')
 if(x.pos==='Clinch'&&roll>.6)x.pos='Standing'
 }
 g.energy=Math.max(0,g.energy-([5,6].includes(focus)?.36:0)-(x.push?.85:0)-Math.max(.25,[1.65,2.75,.7,1.9][plan]-delta(2)*.011+x.health[0][1]/130))
-g.enemy=Math.max(0,g.enemy-1.7-x.health[1][1]/130)
+g.enemy=Math.max(0,g.enemy-(x.enemyPlan==='Rally'?2.6:x.enemyPlan==='Protect'?1:1.7)-x.health[1][1]/130)
 r.log.push(clock(r.time)+' · '+(i?f.name:g.n)+' — '+msg)
+track11(x,r,i,msg,stop)
 if(stop)return settle(i?-1:1,stop,stop)
 if(r.time===300){
 let diff=score(r.stats[0])-score(r.stats[1])
@@ -989,13 +1301,15 @@ let votes=[0,1,2].map(k=>Math.sign(x.rows.reduce((m,y)=>m+y.cards[k][0]-y.cards[
 return settle(w,w?'Decision · '+(votes.every(v=>v===w)?'Unanimous':votes.includes(0)?'Majority':'Split'):'Draw','')
 }
 if(Math.max(...x.health[0])>90||Math.max(...x.health[1])>90)return settle(Math.max(...x.health[0])>90?-1:1,'TKO · Corner stoppage','TKO · Corner stoppage')
-x.rows.push(fresh());x.pos='Standing';g.energy+=7+(perks8[2]?6:0);g.enemy+=7;x.push=false;x.read10=false;if(x.mode!==0){x.break10=true;playing=false;view8=0}
+let estimate=read8(x.rows)
+x.enemyPlan=estimate.w>estimate.l?'Rally':g.enemy<30?'Protect':ground(f.style)?'Control':'Read'
+x.momentum=Math.trunc((x.momentum||0)/2);x.burst=0;x.rows.push(fresh());x.pos='Standing';g.energy+=7+(perks8[2]?6:0);g.enemy+=7;x.push=false;x.read10=false;if(x.mode!==0){x.break10=true;playing=false;view8=0}
 }
 }
 function settle(w,method,stop){
 let g=game,x=g.live,win=w===1,f=g.roster[g.target],r=x.rows.at(-1),seconds=(x.rows.length-1)*300+r.time
 playing=false
-let pay=pay9(g,win)
+let startFans11=g.fans,startXP11=g.xp;let pay=pay9(g,win)
 g.cash+=pay;g.xp+=9+(g.bg===1?3:0)+(win?2:0);pass8(g,Math.max(0,42-g.life.weeks*7-g.life.day));g.life.weeks=0;g.fans+=(win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat
 if(w){g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++}else g.draws=(g.draws||0)+1
 let harm=Math.max(...x.health[0])
@@ -1014,6 +1328,7 @@ g.clips.unshift({name:g.last,q:g.result,a:'I’m calling a finish.',week:g.week,
 g.ind.run=win?g.ind.run+1:0
 if(g.stage&&w)honors(g,win?g.n:f.name,method,g.stage,!g.rank||!g.target,win&&power(g,g.a)+5<f.rating)
 finish8(g,x,w,stop)
+g.archive[0].earned={XP:g.xp-startXP11,Fans:g.fans-startFans11,Credits:25}
 g.ind.help=false
 if(pay)g.life.ledger.unshift('W'+g.week+' · Fight purse +'+pay)
 g.live=null
@@ -1033,11 +1348,11 @@ g.film=g.gas=0;g.phase='result'
 }
 function run(plan){
 let x=game.live,n=x.rows.length
-if(x.break10)return
+if(x.break10||x.prompt)return
 x.started=true
 if(x.mode===2){playing=!playing;clearTimeout(timer);if(playing)liveStep();else draw();return}
 let count=[999,999,1,4,1][x.mode]
-while(game.phase==='bout'&&count--&&(x.mode===0||x.rows.length===n))tick(plan)
+while(game.phase==='bout'&&!x.prompt&&count--&&(x.mode===0||x.rows.length===n))tick(plan)
 draw()
 }
 function liveStep(){
@@ -1053,27 +1368,27 @@ if(!x.started)h+='<div class=walk10>'+esc(g.bio.walk)+' · Fighting out of '+esc
 if(!x.started)h+='<details><summary>Tale of the tape</summary>'+table([['Record',(g.stage?g.w-g.aw:g.aw)+'–'+(g.stage?g.l-g.al:g.al),g.stage?f.w+'–'+f.l:'—'],['Height',g.bio.cm,Math.round(f.scout03.reach*.95+6)],['Division',g.division,g.division],['Age',g.bio.age+Math.floor((g.week-1)/52),f.scout03.age],['Reach',g.bio.reach,f.scout03.reach],['Style',g.a,f.style],['Rating',Math.round(power(g,g.a)),f.rating],['Estimate',p+'%',100-p+'%'],['Sim odds',odds(p),odds(100-p)]])+'<p>Desk pick · '+esc(p>=50?g.n:f.name)+' based on camp and style ratings. '+(g.bio.reach>f.scout03.reach?'You have the reach advantage.':g.bio.reach===f.scout03.reach?'Reach is even.':'Your opponent has the reach advantage.')+'</p></details>'
 h+='<select aria-label="Mode" onchange="playing=false;clearTimeout(timer);game.live.mode=+this.value;draw()">'+modes.map((m,i)=>'<option value="'+i+'" '+(x.mode===i?'selected':'')+'>'+m+'</option>').join('')+'</select>'
 h+=board8(g,f)
-if(view8===0)h+=controls10(g)
+if(view8===0)h+=fightTools11(g)+(x.rows.at(-1).log.length?'<div class=last8>'+esc(x.rows.at(-1).log.at(-1))+'</div>':'')+controls10(g)
 else h+=btn('Return to action','view8=0;draw()',true)
 let log=x.rows.flatMap(y=>y.log).reverse()
-return h+(view8===0&&log.length?'<div class=last8>'+esc(log[0])+'</div>':'')+btn(crowdOn?'Crowd sound · On':'Crowd sound · Off','toggleCrowd8()')
+return h+btn(crowdOn?'Crowd sound · On':'Crowd sound · Off','toggleCrowd8()')
 }
 function slots(){tab=0;
 playing=false;clearTimeout(timer)
 $('app').innerHTML=btn('‹ Back','draw()')+'<h2>Careers</h2>'+Array.from({length:5},(_,i)=>{
-let a=JSON.parse(localStorage.getItem('fc4-'+i))
+let a=JSON.parse(db11.getItem('fc4-'+i))
 return '<article><small>Slot '+(i+1)+'</small><h2>'+esc(a?.label||a?.n||'Empty')+'</h2>'+btn(a?'Continue':'Create fighter','choose('+i+')',key==='fc4-'+i)+(a?btn('Rename','renameSlot('+i+')')+btn('Download backup','backup('+i+')')+btn('Delete','removeSlot('+i+')'):'<label>Restore own backup<input type=file accept=".json" onchange="restore(this,'+i+')"></label>')+'</article>'}).join('')
 }
-function choose(i){localStorage.setItem('fc-active',i);location.reload()}
-function removeSlot(i){if(confirm('Delete this slot permanently?')){localStorage.setItem('fc4-'+i,'null');if(key==='fc4-'+i)game=null;slots()}}
-function renameSlot(i){let k='fc4-'+i,a=JSON.parse(localStorage.getItem(k)),s=prompt('Career label',a.label||a.n);if(s){a.label=s.slice(0,32);localStorage.setItem(k,JSON.stringify(a));slots()}}
-function backup(i){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([localStorage.getItem('fc4-'+i)],{type:'application/json'}));a.download='FullContact-'+(i+1)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function choose(i){db11.setItem('fc-active',i);read11()}
+function removeSlot(i){if(confirm('Delete this slot permanently?')){db11.setItem('fc4-'+i,'null');if(key==='fc4-'+i)game=null;slots()}}
+function renameSlot(i){let k='fc4-'+i,a=JSON.parse(db11.getItem(k)),s=prompt('Career label',a.label||a.n);if(s){a.label=s.slice(0,32);db11.setItem(k,JSON.stringify(a));if(k===key)game=a;slots()}}
+function backup(i){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([db11.getItem('fc4-'+i)],{type:'application/json'}));a.download='FullContact-'+(i+1)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 async function restore(input,i){
 try{let s=await input.files[0].text(),a=JSON.parse(s,(k,v)=>{if(typeof v==='string'&&/[<>]/.test(v))throw Error();return v})
 if(a.social&&(!Array.isArray(a.social.posts)||a.social.posts.some(p=>!Number.isSafeInteger(p.id))))throw Error()
 if(a.brand&&(!Number.isInteger(a.brand.skin)||!packs[a.brand.skin]))throw Error()
 if(!a.bio||!Array.isArray(a.archive)||a.skills?.length!==8||!a.roster||!a.history||!['home','bout','press','result','interview'].includes(a.phase))throw Error()
-localStorage.setItem('fc4-'+i,s);slots()}catch{alert('Choose a valid career backup.')}}
+db11.setItem('fc4-'+i,s);if(key==='fc4-'+i)game=a;slots()}catch{alert('Choose a valid career backup.')}}
 
 function round(plan){
 let g=game,f=g.roster[g.target],r=g.rounds.length+1,N=(!g.rank||!g.target)?5:3
@@ -1102,7 +1417,7 @@ g.rounds.push({win,line:side+' · '+action+' / '+line+' · '+tempo+' Stamina '+g
 if(finish||r===N){
 let wins=g.rounds.filter(x=>x.win).length
 if(!finish)win=wins>N/2
-let pay=pay9(g,win)
+let startFans11=g.fans,startXP11=g.xp;let pay=pay9(g,win)
 g.cash+=pay;g.xp+=9+(g.bg===1?3:0)+(win?2:0);pass8(g,Math.max(0,42-g.life.weeks*7-g.life.day));g.life.weeks=0;g.fans+=(win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat
 g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++
 g.last=f.name;g.won=win;g.pay=pay;g.result=(win?'W':'L')+' · '+(finish?method+' · R'+r:'Decision '+(N*9+wins)+'–'+(N*10-wins))+' vs '+f.name
@@ -1155,14 +1470,14 @@ g.roster.forEach((x,i)=>h+='<article><small>'+(i?'#'+i:'Champion')+'</small> '+(
 h+='<h2>League news</h2>'+g.news.slice(0,8).map(s=>'<p>'+esc(s)+'</p>').join('')
 }
 if(tab===5)h+=career(g)+'<h2>Fight history</h2>'+g.history.map((s,i)=>'<details><summary>'+esc(s)+'</summary>'+(g.archive[i]?report(g.archive[i])+'<p>'+esc(g.archive[i].med)+'</p>':g.bio.reports.find(z=>z.result===s)?.lines.map(esc).join('<br>')||'Only the result was recorded in this version.')+'</details>').join('')
-if(tab===3){h+=identity(g)+btn('Export fighter card ↓','export9()')+summary03(g)
+if(tab===3){h+=identity(g)+badges11(g)+btn('Export fighter card ↓','export9()')+summary03(g)
 h+='<details><summary>Edit personal details</summary>'+identity10(g.bio,g.brand.alias)+'<label>Nationality<input id="homeCountry" maxlength="32" value="'+esc(g.bio.nation)+'"></label><label>Starting age<input id="newAge" type=number value="'+g.bio.age+'"></label><label>Height in cm<input id="newHeight" type=number value="'+g.bio.cm+'"></label><label>Reach in cm<input id="newReach" type=number value="'+g.bio.reach+'"></label>'+btn('Save details','editBio()')+'</details>'
 h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular · +3 XP per fight','Local celebrity · +90 fans per fight'][g.bg]+'<br>Respect '+g.respect+' · Heat '+g.heat+'<br>Amateur '+g.aw+'–'+g.al+' · Pro '+(g.w-g.aw)+'–'+(g.l-g.al)+'</p><h2>Trophy room</h2>'+g.belts.map(s=>'<article>★ '+esc(s)+'</article>').join('')+'World title defenses · '+g.def+btn('Retire and start over','resetCareer()')
 }
  }else if(['press','interview'].includes(g.phase)){h=interview(g)
 }else if(g.live){h='<div class=broadcast9 style="--ink:'+packs[g.brand.skin][4]+';--shade:'+packs[g.brand.skin][5]+'">'+esc(g.brand.alias||packs[g.brand.skin][0])+' / '+(g.live.max===5?'CHAMPIONSHIP':'FIGHT NIGHT')+'</div>'+arena(g,f)
 }else if(g.phase==='result'&&g.archive[0]?.result===g.result){
-h=recap8(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +25 shop credits · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
+h=recap8(g.archive[0])+rewards11(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +25 shop credits · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
 }else{
 let done=g.phase==='result'
 h+='<h2>'+(done?esc(g.result):'Round '+(g.rounds.length+1)+' vs '+esc(f.name))+'</h2>'
@@ -1174,6 +1489,7 @@ h+=btn('Simulate remaining rounds','while(game.phase===\'bout\')round(0)')
 g.rounds.forEach((x,i)=>h+='<article><small>Round '+(i+1)+'</small><br>'+esc(x.line)+'</article>')
 }
 
+if(g.phase==='home'&&tab===0)h+='<div class=grid>'+btn('Guide · '+(g.read11?.length||0)+'/'+manual11.length,'guide(0)')+btn('Save slots','slots()')+'</div>'
 if(g.ind.help&&((g.phase==='home'&&[0,1,8].includes(tab))||g.phase==='press'||g.phase==='bout'))h=hints9(g)+h
 if(g.phase==='home')h+='<nav class=dock>'+[0,8,9,6,7].map((k,i)=>btn(['Home','Skills','Feed'+(g.social.num>g.social.seen?' •':''),'World','Shop'][i],'go('+k+')',k===tab)).join('')+'</nav>'
 $('app').innerHTML=h;scrollTo(0,0)
@@ -1183,9 +1499,26 @@ let age=+$('newAge').value,cm=+$('newHeight').value,reach=+$('newReach').value,n
 if(![age,cm,reach].every(Number.isInteger)||age<18||age>50||cm<140||cm>230||reach<130||reach>250||!nation)return alert('Enter nationality, age 18–50, height 140–230 cm and reach 130–250 cm.')
 Object.assign(game.bio,{age,cm,reach,nation});set10(game);draw()
 }
-function resetCareer(){if(confirm('Delete this v1.0 career?')){game=null;save();tab=0;setup()}}
-try{if(key==='fc4-0'&&localStorage.getItem(key)===null){if(localStorage.getItem('full-contact-v3')!==null)game=JSON.parse(localStorage.getItem('full-contact-v3'));else if(localStorage.getItem('full-contact-v2')!==null)game=JSON.parse(localStorage.getItem('full-contact-v2'))
-else{game=JSON.parse(localStorage.getItem('full-contact-v1'));if(game)init()}}}catch{}
+function resetCareer(){if(confirm('Delete this v1.1 career?')){game=null;save();tab=0;setup()}}
+try{if(key==='fc4-0'&&db11.getItem(key)===null){if(db11.getItem('full-contact-v3')!==null)game=JSON.parse(db11.getItem('full-contact-v3'));else if(db11.getItem('full-contact-v2')!==null)game=JSON.parse(db11.getItem('full-contact-v2'))
+else{game=JSON.parse(db11.getItem('full-contact-v1'));if(game)init()}}}catch{}
 draw()
 if(location.protocol==='https:')updates()
+function owner11(){
+let d=$('account11')
+d.innerHTML='<small>Full Contact · Owner setup</small><h2>Connect cloud saves</h2><p>Run the included SQL in your Supabase project and configure email codes first. Only enter the public project URL and publishable key. This page downloads a configured game to your phone. It does not change the current site.</p><label>Project URL<input id=project11 placeholder="https://yourref.supabase.co" autocapitalize=none></label><label>Publishable key<input id=public11 placeholder="sb_publishable_…" autocapitalize=none></label>'+btn('Download configured index.html','build11()',true)+btn('Cancel',"$('account11').close()")
+d.showModal()
+}
+async function build11(){
+try{
+let url=$('project11').value.trim().replace(/\/$/,''),key=$('public11').value.trim()
+if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url)||!/^sb_publishable_[a-zA-Z0-9_-]{16,}$/.test(key))throw Error('Use the project URL and sb_publishable_ key only.')
+let res=await fetch(new URL('index.html?owner='+Date.now(),location.href),{cache:'no-store'}),src=await res.text()
+let re=/^const CLOUD11=\{.*\}$/m
+if(!res.ok||!re.test(src))throw Error('Open setup from the deployed v1.1 game.')
+let file=src.replace(re,'const CLOUD11='+JSON.stringify({url,key}))
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([file],{type:'text/html'}));a.download='index.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}catch(e){alert(e.message)}
+}
+if(location.hash==='#setup')owner11()
 </script></html>
