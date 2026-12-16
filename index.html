@@ -77,11 +77,110 @@ header #badge11{max-width:82px;overflow:hidden;text-overflow:ellipsis;padding:8p
 .reply16{width:100%;margin:0 0 10px;padding:9px 11px;background:#ffffff06;border:0;border-left:2px solid #69747e;border-radius:0 9px 9px 0;text-align:left;color:#d3dcdf;font-weight:450;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
 .reply16 strong{color:var(--accent);font-weight:740;margin-right:4px}
 
+/* Career 1.7 */
+body{font-variant-numeric:tabular-nums}
+main{padding-bottom:calc(98px + env(safe-area-inset-bottom))}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button{touch-action:manipulation}
+#app .ticket{margin:12px 0;border-left:4px solid var(--ink)}
+#app .ticket .rec9{margin-top:8px}
+#app .ticket small{display:block;max-width:85%}
+.nav17.dock{background:linear-gradient(#1d232a,#101318);border-color:#424a52;gap:2px;padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+.nav17.dock button{display:grid;justify-items:center;align-content:center;height:53px;gap:5px;border-radius:10px;border:none;padding:0;font-size:11.5px;line-height:1}
+.nav17.dock button.primary{background:#ffffff09;color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
+.nav17 button:nth-child(3) svg{color:var(--accent)}
+.stats17,.two17{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0}
+.two17{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.two17 button,.stats17 button{min-width:0;min-height:44px;margin:0;padding:10px 4px;line-height:1.22;font-size:14px;border-radius:12px}
+.stats17 button{background:#181f25;border-color:#303a42;font:700 11px/1.1 monospace;color:#b8c1c9;text-transform:uppercase}
+.stats17 b{display:block;font:italic 900 22px/1 Arial;margin-bottom:4px;letter-spacing:-.7px}
+.stats17 button:nth-child(n+2) b{color:#fff}
+.high17{color:#ff867b!important}.mid17{color:#ffc659!important}
+button.primary.book17,.rep17,.track17{display:flex;align-items:center;justify-content:space-between;gap:12px;line-height:1.2;text-align:left}
+button.primary.book17{margin:4px 0 0;padding:15px 17px;border-radius:14px;font-size:19px}
+.book17 small{color:#172015;letter-spacing:.5px;font:700 11px/1.1 monospace;margin:0 0 4px}
+.book17 span+span{font:900 28px Arial}
+.rep17{margin:6px 0;padding:10px 14px;gap:5px;font:700 12px monospace}
+.track17{margin:14px 0 0;background:linear-gradient(108deg,#2e2b21,#1b1d23);color:#f2c973;border-color:#4e4836}
+.track17>div{flex:1}.track17 b{color:#ffd57b}.track17 small{font-size:10px;letter-spacing:.5px;margin-top:3px}
+.track17 progress{display:block;accent-color:#e9be68;height:6px;margin-top:6px}
+.passed17,.fine17,.notice17,.hint17{font-size:14px;color:#bcc8d3;line-height:1.45}
+.notice17,.passed17,.hint17{padding:11px 13px;background:#22332c;color:#d5ffd9;border-radius:10px;margin:10px 0}
+.notice17 small{color:var(--accent)}
+.passed17{color:#a2a8b2;background:#1b2127}
+.legend17,.moveup17{border:1px solid #ae8246;background:linear-gradient(115deg,#422d1e,#1a191a)}
+.ask17{border-radius:17px;background:linear-gradient(120deg,#232e38,#171e23);padding:15px}
+.ask17 h2,.chase17 h2,.inspect17 h2{font:italic 1000 24px/1.07 Arial;letter-spacing:-.8px;margin:4px 0 6px;color:white}
+.ask17>small{color:var(--accent)}
+.faceRow17{display:flex;align-items:center;gap:14px;margin:11px 0;font-size:14px}
+.faceRow17 .ava13{width:62px;height:62px;overflow:hidden;border-radius:18px}
+.ask17 .two17{margin:8px 0 0;grid-template-columns:1.5fr 1fr}
+.chase17{display:flex;align-items:center;gap:18px;background:radial-gradient(circle at 0 20%,#61492e66,#191b22),repeating-linear-gradient(120deg,#ffffff09 0 2px,transparent 2px 16px);border:1px solid #695334;border-radius:16px;color:#d5d5ce;font-size:14px}
+.chase17 h2,.chase17 small,.prize17 small{color:#ffda8d}
+.dial17{width:92px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#ffcd76 var(--arc),#ffffff21 0);padding:6px;flex:none}
+.dial17 b{background:#171a1e;display:grid;place-items:center;border-radius:50%;height:100%;color:#ffda8d;font:italic 900 25px Arial}
+.task17{padding:12px 6px;border-bottom:1px solid #ffffff19;font-size:13px;color:#b6c3cd}
+.task17 b{color:#e3e9f0;font-size:15px}.task17 .row{margin-bottom:4px}
+.task17.done17 b,.done17 span{color:var(--accent)}.task17 span{flex:none;font:700 12px monospace}
+.task17 progress{height:6px}
+.prize17 .row{margin-top:7px;font-size:14px}.prize17 .row:last-child{border-top:1px solid #ffffff24;padding-top:10px;font-weight:800}
+.skill17{padding:8px;background:radial-gradient(circle at center 33%,#1d343b 0,#131b25 44%,#10161d 72%);border:1px solid #35434d;border-radius:18px;margin:8px 0;overflow:hidden}
+.skill17>.row button{width:42px;border-radius:11px;font-size:24px;line-height:1;padding:6px 0;min-height:40px;margin:0}
+.skill17>.row small{font-size:11px;letter-spacing:.4px;text-align:center}
+.wheel17{position:relative;margin:6px auto 8px;max-width:365px;aspect-ratio:1;background:radial-gradient(circle,#b1ffc114 0,transparent 67%)}
+.wheel17>svg{width:100%;height:100%;position:absolute;inset:0}
+.wheel17 button{position:absolute;transform:translate(-50%,-50%);margin:0;padding:0;display:grid;place-items:center;border:none;background:none;min-height:0;border-radius:0;box-shadow:none}
+.wheel17 .core17{left:50%;top:50%;border-radius:50%;width:18%;height:18%;border:1px solid #c0e5c870;align-content:center;background:#172b2b;color:#ecf9f9;box-shadow:0 0 20px #aefff12b;font:800 9px monospace;letter-spacing:1px}
+.core17 b{font:italic 900 21px/1 Arial;margin-bottom:3px}
+.wheel17 .spoke17{width:9.42%;height:9.42%;border-radius:50%}
+.wheel17 .spoke17 i{display:grid;place-items:center;width:79%;height:79%;font:800 12px Arial;letter-spacing:0;font-style:normal;border-radius:50%;border:1.5px solid #586371;background:#23313f;color:#96a6b3}
+.wheel17 .ready17 i{border:2px solid var(--accent);color:var(--accent);background:#263932}
+.wheel17 .owned17 i{color:#101619;background:var(--accent);border-color:transparent}
+.wheel17 .chosen17 i{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 17px #b6ec9299}
+.wheel17 .axis17{font:800 clamp(10px,2.9vw,12px)/1.03 system-ui;max-width:22%;width:auto;color:#c9d6df;min-height:32px;overflow-wrap:normal;letter-spacing:-.15px;top:auto;white-space:normal}
+.wheel17 .axis17.focus17{color:var(--accent)}
+.wheel17 button.axis17:nth-of-type(6),.wheel17 button.axis17:nth-of-type(10){transform:translate(-50%,-120%)}
+.wheel17 button.axis17:nth-of-type(18),.wheel17 button.axis17:nth-of-type(22){transform:translate(-50%,-120%)}
+.wheel17 button.axis17:nth-of-type(10),.wheel17 button.axis17:nth-of-type(18){transform:translate(-50%,20%)}
+.inspect17{padding:12px;background:#222e38;border:1px solid #46525e;border-radius:12px}
+.inspect17 h2{margin:10px 0 3px}.inspect17 p{font-size:13px;margin:6px 0 9px;line-height:1.3}.inspect17 small{font-size:10px;letter-spacing:.55px}
+.inspect17 .row b{white-space:nowrap}.inspect17 .grid button{margin:0;font-size:14px;padding:11px 5px;min-height:43px}
+.hint17{padding:7px 10px;color:#ffe1a1;background:#42392b}
+.picks17{margin:10px 0;background:#222d39;border:1px solid #3a4858;padding:12px;border-radius:12px}
+.picks17 summary{color:var(--accent);letter-spacing:.35px}
+.reads17{border:1px solid #364652;background:#19242c;padding:10px;border-radius:13px;margin:6px 0 0}
+.reads17 small{font-size:10px}.zones17{display:flex;gap:5px;font:700 11px monospace;color:#e6e9ee}
+.zones17 span{padding:3px;background:#0002;border-radius:3px}
+.cue17{font-size:13px;margin-top:8px}.cue17 small{margin-right:4px;letter-spacing:.2px}.boost17{font-size:12px;color:#ffc675;margin-top:6px}
+#stream15 .live15{margin:7px 0;border-radius:12px;border:1px solid #363c49;background:#161d24;padding:11px}
+#stream15 .live15 p{min-height:2.5em}
+#stream15 .live15 small{font-size:11px;letter-spacing:.4px}
+section.actions15{margin:7px 0;border:none;padding:0;background:none}.actions15 .strip{margin:9px 0}
+.actions15 .strip button{font-size:12px;padding:10px 3px;min-height:40px}
+.buttons15 button.read17{background:#29392b;color:var(--accent);border:1px solid var(--accent)}
+.buttons15 span{line-height:1.35}
+@media(max-width:360px){main{padding-left:12px;padding-right:12px}.wheel17 .axis17{font-size:9px}.skill17{padding:5px}.stats17 b{font-size:19px}.zones17{font-size:10px;gap:1px}.track17{padding:12px}.rep17{font-size:11px}.two17 button{font-size:13px}}
+.fitting17{display:grid;place-items:center;border-radius:17px;margin:10px 0;background:repeating-linear-gradient(122deg,transparent 0 11px,#0000000a 11px 13px),radial-gradient(ellipse at 50% 48%,#465764,#1c262f 72%);border:1px solid #35434d}
+.model17{height:min(45svh,410px);max-width:100%;margin:10px 0}
+.cycle17 button{width:46px;font-size:23px;padding:6px}.cycle17 h2{text-align:center;font-size:21px}
+#app .rack16 .try17{border:0;margin:0;background:transparent;color:#b9cfda;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:3px 0;min-height:32px}
+.wheelbar17{display:flex;gap:7px;align-items:center}
+.wheelbar17 button{flex:0 0 48px;min-height:46px;padding:7px 0;font-size:18px}
+.wheelbar17 select{margin:0;min-width:0;font-size:15px;min-height:46px;padding:10px 7px}
+.wheelbar17+.base16{padding:7px 10px;margin:4px 0 0}
+.wheelbar17+.base16 progress{display:block;margin:6px 0 0}
+.skill17>.row button{min-height:36px}
+.skill17 .wheel17{max-width:min(350px,38svh)}
+.skill17 .wheel17{max-width:clamp(292px,38svh,350px)}
+@media(max-width:370px){.cycle17 h2{font-size:17px}}
+.skill17>.row button.laneIndex17{width:auto;flex:1;min-width:0;font:700 11px monospace;text-transform:uppercase;letter-spacing:.15px;color:#ced7de;background:transparent;border-color:#ffffff15}
+@media(min-height:800px){.skill17 .wheel17{max-width:clamp(286px,34svh,360px)}}
+
 </style>
-<main><header><button id=menu12 aria-label="Open menu" onclick="mode12==='title'?settings12():menu()">☰</button><i>FULL <b>COMBAT</b></i><button id=badge11 onclick="accounts11()">Account</button><button id=cash12 onclick="if(game&&game.phase==='home')go(10)"></button></header><dialog id=sheet13></dialog><dialog id=rest12></dialog><dialog id=account11></dialog><small hidden>Career / 1.6</small><dialog id=drawer><div class=row><i>FULL <b>COMBAT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
+<main><header><button id=menu12 aria-label="Open menu" onclick="mode12==='title'?settings12():menu()">☰</button><i>FULL <b>COMBAT</b></i><button id=badge11 onclick="accounts11()">Account</button><button id=cash12 onclick="if(game&&game.phase==='home')go(10)"></button></header><dialog id=sheet13></dialog><dialog id=rest12></dialog><dialog id=account11></dialog><small hidden>Career / 1.7</small><dialog id=drawer><div class=row><i>FULL <b>COMBAT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
 <script>
 const styles=['Boxing','Kickboxing','Muay Thai','Jiu-Jitsu','Wrestling','Capoeira','Judo','Sambo']
-const stock={promotion:'Motor City Combat',fighters:['Eli Mercer','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Tomas Silva'].map((name,i)=>({name,style:styles[i],rating:38+i*4}))}
+const stock={promotion:'Motor City Combat',fighters:['Ivo Park','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Mauro Rosa','Zeke Hayes','Emil Novak','Jun Hattori','Tomas Silva'].map((name,i)=>({name,style:styles[i%styles.length],rating:38+i*3}))}
 const $=id=>document.getElementById(id), esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const CLOUD11={url:"https://msvhzxuzcqubftrgqoel.supabase.co",key:"sb_publishable_wI94R-9fZr_tQivjfeZ-XQ_yYpDmb18"}
 const vaultPrefix='fc11-vault-', guest=window.localStorage
@@ -188,7 +287,7 @@ postFeed(g,'Commission',g.n+' · '+txt.split(' · ')[0]+' test result.',0,true)
 }
 function week15(g){
 if(g.retired14||g.phase!=='home'||g.rest)return
-if(Math.random()<.14)tests15(g,'Camp')
+if(Math.random()<.04)tests15(g,'Camp')
 if(!g.rest&&!g.msg14&&Math.random()<.30)invite15(g)
 }
 function invite15(g){
@@ -333,7 +432,7 @@ for(let t of g.skills){t.base14??=t.cost;t.cost=t.base14+Math.max(0,Math.floor((
 }
 function profile14(g){
 let a=g.bio,l=g.life,subs=g.archive.filter(x=>x.w===1&&x.stop?.includes('Submission')).length,ko=g.archive.filter(x=>x.w===1&&x.stop?.includes('KO')).length
-return '<section class=feat14><small>'+esc(g.division)+' · '+(g.bio.weight14||[125,135,145,155,170,185,205,265][divisions.indexOf(g.division)])+' lb</small><div class=trio14><div>Height<b>'+a.cm+' cm</b></div><div>Reach<b>'+a.reach+' cm</b></div><div>Age<b>'+(a.age+Math.floor((g.week-1)/52))+'</b></div></div><p>'+esc(g.n)+' fights out of '+esc(a.town)+' with '+esc(label10(g))+'. '+(l.rep>70?'A respected veteran':l.buzz>=55?'A headline magnet':g.heat>25?'A divisive rival':'A quiet competitor')+' with '+g.fans+' fans, '+(subs+ko?subs+' submission wins and '+ko+' knockouts.':'still hunting a first finish.')+'</p>Reputation '+l.rep+' · Hype '+l.buzz+'<br>Amateur '+g.aw+'–'+g.al+'–'+g.ad14+' · Pro '+(g.stage?rec14(g):'0–0')+'</section>'+life14(g)+btn('Detailed fight history →','go(5)')+g.history.map((s,i)=>'<details class=record14><summary><small>'+esc(g.archive[i]?.stage14===0?'Amateur':g.archive[i]?.stage14?leagues[g.archive[i].stage14]:'Archive')+'</small><br>'+esc(s)+'</summary><div></div></details>').join('')
+return '<section class=feat14><small>'+esc(g.division)+' · '+(g.bio.weight14||[125,135,145,155,170,185,205,265][divisions.indexOf(g.division)])+' lb</small><div class=trio14><div>Height<b>'+a.cm+' cm</b></div><div>Reach<b>'+a.reach+' cm</b></div><div>Age<b>'+(a.age+Math.floor((g.week-1)/52))+'</b></div></div><p>'+esc(g.n)+' fights out of '+esc(a.town)+' with '+esc(label10(g))+'. '+(l.rep>70?'A respected veteran':l.buzz>=55?'A headline magnet':g.heat>25?'A divisive rival':'A quiet competitor')+' with '+g.fans+' fans, '+(subs+ko?subs+' submission wins and '+ko+' knockouts.':'still hunting a first finish.')+'</p>Reputation '+l.rep+' · Hype '+l.buzz+'<br>Amateur '+g.aw+'–'+g.al+'–'+g.ad14+' · Pro '+(g.stage?rec14(g):'0–0')+'</section>'+life14(g)+btn('Detailed fight history →','go(5)')+g.history.map((s,i)=>'<details class=record14><summary><small>'+esc(g.archive[i]?.stage14===0?'Amateur':g.archive[i]?.stage14?leagueName17(g.archive[i].promo17??g.archive[i].stage14-1):'Archive')+'</small><br>'+esc(s)+'</summary><div></div></details>').join('')
 }
 function legacy14(g){
 let wins=g.archive.filter(f=>f.w===1),streak=0,best=0
@@ -343,17 +442,9 @@ return '<section class=feat14><small>Career complete · '+g.history.length+' fig
 }
 function life14(g){let v=Math.max(0,Math.ceil(100*(1-g.miles14/60)));return '<article class=life14><small>'+(g.retired14?'Retired':'Longevity · '+v+'%')+' / '+g.history.length+' bouts</small><progress max=60 value="'+Math.max(0,60-g.miles14)+'"></progress><p>'+esc(g.wear14||'Damage and stoppages shorten your career.')+'</p></article>'}
 function interest14(g){
-let n=count14(g),score=86*g.aw/n+g.public15.draw*.14+Math.min(40,g.fans/40)+g.life.buzz*.6+g.ind.run*4+g.archive.filter(x=>x.w===1&&x.stop).length*3+(g.agent14===2?16:0)
+let n=Math.max(1,count14(g)),score=86*g.aw/n+g.public15.draw*.14+Math.min(40,g.fans/40)+g.life.buzz*.6+g.ind.run*4+g.archive.filter(x=>x.w===1&&x.stop).length*3+(g.agent14===2?16:0)
 return score}
-function offers14(g){
- let score=interest14(g)
- return '<div class=offers16><small>Scout interest · '+Math.floor(score)+'</small>'+btn('Local · Great Lakes Pro · $700 base','pro14(1)',true)+(score>=85?btn('Regional · Continental MMA · $4,500 base','pro14(2)'):'<p>Regional · Reach 85 scout interest for Continental MMA.</p>')+'<small>Global Fight League</small><p>Win the Continental MMA title to move up. A local champion can sign with Continental first.</p></div>'
-}
-function pro14(i){
- let g=game
- if(![1,2].includes(i)||g.stage||g.phase!=='home'||count14(g)<5||(i===2&&!(interest14(g)>=85))||g.retired14||!confirm('Turn pro with '+leagues[i]+'? Your amateur record stays on your profile.'))return
- g.entry14=i;g.ad14=g.draws||0;g.msg14=null;signUp(g)
-}
+
 function swap14(){let g=game,k=Math.max(0,g.rank-1);[g.roster[k],g.rematch14]=[g.rematch14,g.roster[k]];draw()}
 function road14(g){
 let n=count14(g)
@@ -365,7 +456,7 @@ let drain=1+kd*.32+Number(ko)*.7+Number(con)*.6+Number(major)*.65+(g.ped14?.5:0)
 g.miles14=Math.min(60,g.miles14+Math.min(2,drain));g.retired14=g.miles14>=60&&g.history.length>=30
 g.wear14=[kd?kd+' knockdowns taken':'',ko?'KO/TKO loss':'',con?'Concussion':'',major?'Major injury':'',g.ped14?'PED penalty':''].filter(Boolean).join(' · ')||'Routine wear'
 if(con){g.rest=Math.max(g.rest,6);g.inj13.unshift({name:'Concussion',weeks:6,week:g.week,end:g.week+6,fatigue:inj?.fatigue??g.life.stress,chance:ko?65:28})}
-if(Math.random()<.35)tests15(g,'After fight')
+if(Math.random()<.12)tests15(g,'After fight')
 g.prep15=[0,0,0,0,0];g.notes15='';g.ped14=false;g.coach14=0;g.life.stress=clamp8(g.life.stress+kd*5)
 let banter=postFeed(g,g.last,w?line16(g,w<0?'winner':'rival'):pick(['Even on the cards. I want another one.','Anyone else hate draws?','One more round next time.']),g.roster.find(f=>f?.name===g.last)?.uid,true)
 comment16(g,banter,'fan')
@@ -439,7 +530,7 @@ x.repeat14=x.key14===key?(x.repeat14||0)+1:0;x.key14=key
 let tax=[0,x.pos==='Standing'?.1:.75,.9,.25,.1,1.7][k],bonus=[0,x.pos==='Standing'?3:-5,x.pos!=='Standing'?3:style==='Wrestling'?5:0,x.pos==='Ground'?6:-4,rush?7:-3,g.energy>38?8:-10][k]
 g.energy=Math.max(0,g.energy-tax-g.life.stress*.009)
 let skill=g.skills.find(t=>t.s===style).value,over=Math.max(0,skill-opp.rating)
-return e*.79+bonus+(g.ped14?5:0)+(g.coach14===1?3+gyms[g.life.gym].tier:0)-[0,-7,6][g.d]-Math.min(4,x.repeat14*.24)-g.life.stress*.105-over*.15+(g.energy<20?-7:0)+(g.enemy<20?6:0)
+return e*.79+bonus+(g.ped14?5:0)+(g.coach14===1?3+gyms[g.life.gym].tier:0)-[0,-7,6,10][g.d]-Math.min(4,x.repeat14*.24)-g.life.stress*.105-over*.15+(g.energy<20?-7:0)+(g.enemy<20?6:0)
 }
 const mat15=['Full guard','Half guard','Side control','Mount','Back control','Turtle','Leg entanglement']
 const holds15=[
@@ -475,7 +566,7 @@ tick(x.pace||0);draw()
 
 function broadcast15(g){
 let x=g.live,r=x.rows.at(-1),last=r.radio14?.at(-1)||r.log.at(-1),n=x.rows.length,read=read8(x.rows)
-return '<section class=live15><div class=row><small>'+(playing?'● LIVE':x.mode===2?'CAGESIDE':'YOUR CALL')+' · R'+n+'/'+x.max+'</small><strong>'+clock(duration14()-r.time)+'</strong><small>Est. '+read.w+'–'+read.l+'</small></div><div class=redblue15>'+[g.n,g.roster[g.target].name].map((s,i)=>'<div><b>'+esc(s)+'</b><progress max=120 value="'+Math.round(i?g.enemy:g.energy)+'"></progress><span>'+Math.floor(i?g.enemy:g.energy)+' gas · '+x.cuts[i]+' cuts</span></div>').join('')+'</div><p aria-live=polite>'+esc(last||'Opening bell. Pick a move below or let your fighter decide.')+'</p><small>'+esc(pos15(x))+' · '+(x.momentum>2?'Red pushing':x.momentum< -2?'Blue pushing':'Even momentum')+'</small></section>'
+return hud17(g,x)+'<section class=live15><div class=row><small>'+(playing?'● LIVE':x.mode===2?'CAGESIDE':'YOUR CALL')+' · R'+n+'/'+x.max+'</small><strong>'+clock(duration14()-r.time)+'</strong><small>Est. '+read.w+'–'+read.l+'</small></div><div class=redblue15>'+[g.n,g.roster[g.target].name].map((s,i)=>'<div><b>'+esc(s)+'</b><progress max=120 value="'+Math.round(i?g.enemy:g.energy)+'"></progress><span>'+Math.floor(i?g.enemy:g.energy)+' gas · '+x.cuts[i]+' cuts</span></div>').join('')+'</div><p aria-live=polite>'+esc(last||'Opening bell. Pick a move below or let your fighter decide.')+'</p><small>'+esc(pos15(x))+' · '+(x.momentum>2?'Red pushing':x.momentum< -2?'Blue pushing':'Even momentum')+'</small></section>'
 }
 function toggle15(){
 if(playing){pauseBroadcast14();return}
@@ -531,10 +622,10 @@ return Math.min(100,Math.round(.42*s+.2*t+.28*a+.1*g.skills.reduce((x,y)=>x+y.va
 }
 function title12(){
 mode12='title';apply12();clearTimeout(timer);playing=false;closeMenu();paint(game?.look||0);head12()
-$('app').innerHTML='<div class="cover12 cover15"><small>CAREER SIMULATOR &nbsp; / &nbsp; 1.6</small><div class=cage12></div><div class=badge15>FC<br>16</div><h1>FULL<br><b>COMBAT</b></h1><div class=player12>'+esc(profile11?'Signed in · '+profile11:'Guest · This browser')+'</div></div><div class=eyebrow12>Choose a mode</div><button class="tile12 start12" onclick="enter12()"><small>01 &nbsp; / &nbsp; '+(game?'CONTINUE':'PLAY')+'</small><h2>MMA Career Mode <span>↗</span></h2>'+(game?esc(game.n)+' · '+rec14(game):'Start your amateur career')+'</button><button class=tile12 disabled><small>02 &nbsp; / &nbsp; 🔒 LOCKED</small><h2>Promoter Mode</h2>In development</button><div class=grid>'+btn('Careers · 5 slots','slots()')+btn('Settings','settings12()')+'</div>'+(profile11?btn('Account · '+esc(profile11),'accounts11()'):'<div class=grid>'+btn('Google login',"accounts11()",true)+btn('Local profiles',"accounts11('local')")+'</div>')+btn('Open playbook','guide(0)')
+$('app').innerHTML='<div class="cover12 cover15"><small>CAREER SIMULATOR &nbsp; / &nbsp; 1.7</small><div class=cage12></div><div class=badge15>FC<br>17</div><h1>FULL<br><b>COMBAT</b></h1><div class=player12>'+esc(profile11?'Signed in · '+profile11:'Guest · This browser')+'</div></div><div class=eyebrow12>Choose a mode</div><button class="tile12 start12" onclick="enter12()"><small>01 &nbsp; / &nbsp; '+(game?'CONTINUE':'PLAY')+'</small><h2>MMA Career Mode <span>↗</span></h2>'+(game?esc(game.n)+' · '+rec14(game):'Start your amateur career')+'</button><button class=tile12 disabled><small>02 &nbsp; / &nbsp; 🔒 LOCKED</small><h2>Promoter Mode</h2>In development</button><div class=grid>'+btn('Careers · 5 slots','slots()')+btn('Settings','settings12()')+'</div>'+(profile11?btn('Account · '+esc(profile11),'accounts11()'):'<div class=grid>'+btn('Google login',"accounts11()",true)+btn('Local profiles',"accounts11('local')")+'</div>')+btn('Open playbook','guide(0)')
 scrollTo(0,0)
 }
-function enter12(){mode12='career';tab=0;draw()}
+function enter12(){unpack17(game);mode12='career';tab=0;draw()}
 function options12(){return JSON.parse(db11.getItem('prefs12')||'{}')}
 function apply12(){let a=options12();document.body.classList.toggle('still12',!!a.still);document.body.classList.toggle('big12',!!a.large);document.body.classList.toggle('dense12',!!a.dense)}
 function setting12(k,v){let a=options12();a[k]=v;db11.setItem('prefs12',JSON.stringify(a));apply12()}
@@ -577,7 +668,7 @@ const looks12=['Buzz cut','Fade','Long hair','High top','Shaved','Braids','Top k
 
 function previewFace12(){
 if(!$('preview12'))return
-$('preview12').innerHTML=portrait12(lookValue12())+'<div><small>'+esc($('town10').value||'Free agent')+'</small><h2>'+esc($('fighter').value||'New fighter')+'</h2><b>'+esc($('nick10').value||$('division').value)+'</b></div>'
+$('preview12').innerHTML=portrait12(lookValue12())+'<div><small>'+esc($('town10').value||'Free agent')+' · Age '+esc($('years').value)+'</small><h2>'+esc($('fighter').value||'New fighter')+'</h2><b>'+esc($('nick10').value||$('division').value)+'</b></div>'
 }
 function stepTo12(i){
 step12=i;document.querySelectorAll('.page12').forEach((e,n)=>e.hidden=n!==i)
@@ -590,7 +681,7 @@ const minus12=['Sluggish start','Late slowdown','Debut nerves','Less technical X
 function random12(d){
 let order=perks.map((_,i)=>i)
 function take(n){return Array.from({length:n},()=>order.splice(rand(order.length),1)[0])}
-let p=take(d===1?3:1+rand(3));if(p.includes(2))order=order.filter(i=>i!==1);let m=take(d===1?0:rand(d===2?4:3))
+let p=take(d===3?1:d===1?3:1+rand(3));if(p.includes(2))order=order.filter(i=>i!==1);let m=take(d===3?3:d===1?0:rand(d===2?4:3))
 return {plus:p.map(i=>perks[i]),minus:m.map(i=>flaws[i])}
 }
 function draftKey12(){return 'draft12-'+key}
@@ -610,7 +701,7 @@ keep12();genes12()
 }
 function genes12(){
 let easy=$('level').selectedIndex===1
-$('genes').innerHTML='<article><div class=row><b>Genetic potential</b><small>◉ '+balance12()+'</small></div>'+stats.map((s,i)=>'<div class=line12>'+s+(easy?'<input type=number min=1 max=100 value="'+draft.attr[i]+'" onchange="draft.attr['+i+']=Math.min(100,Math.max(1,Math.round(+this.value)));keep12();genes12()">':'<b>'+draft.attr[i]+' / '+draft.ceil[i]+'</b>')+'</div>').join('')+node('Reroll genetics · 40 coins','Replaces stats and potential only','reroll12(1)',balance12()<40||easy)+'</article><article><h2>Traits</h2>'+[perks,flaws].map((pool,k)=>pool.map((s,i)=>{
+$('genes').innerHTML=($('level').selectedIndex===3?'<article class=legend17><small>Legend difficulty</small><h2>No easy rounds</h2>One perk and three flaws. Lower potential, quicker counters, more fatigue. Opponents read repeated calls.</article>':'')+'<article><div class=row><b>Genetic potential</b><small>◉ '+balance12()+'</small></div>'+stats.map((s,i)=>'<div class=line12>'+s+(easy?'<input type=number min=1 max=100 value="'+draft.attr[i]+'" onchange="draft.attr['+i+']=Math.min(100,Math.max(1,Math.round(+this.value)));keep12();genes12()">':'<b>'+draft.attr[i]+' / '+draft.ceil[i]+'</b>')+'</div>').join('')+node('Reroll genetics · 40 coins','Replaces stats and potential only','reroll12(1)',balance12()<40||easy)+'</article><article><h2>Traits</h2>'+[perks,flaws].map((pool,k)=>pool.map((s,i)=>{
 let checked=draft[k?'minus':'plus'].includes(s)
 return !checked&&!easy?'':'<div class="trait12 t'+k+'">'+(easy?'<input type=checkbox '+(checked?'checked':'')+' onchange="flip12('+k+','+i+',this.checked)">':'')+(k?'− ':'+ ')+s+'<small>'+(k?minus12:plus12)[i]+'</small></div>'
 }).join('')).join('')+node('Reroll traits · 25 coins','Replaces perks and drawbacks only','reroll12(0)',balance12()<25||easy)+(easy?'<p>Casual mode lets you edit stats and traits directly.</p>':'')+'</article>'
@@ -641,7 +732,7 @@ const special13=[
 const effects13=['+4 exchange edge at pressure pace','+4 exchange edge while conserving','+5% conversion in round one','+6% conversion in rounds three and later','12% less incoming damage at low gas','Save 0.3 gas per exchange']
 function init13(g){
 g.spec13??=styles.map(()=>[0,0,0]);g.inj13??=[]
-if(!g.social.ready13){g.social.ready13=true;let c=schedule(g,g.week+1),x=c.bouts[0];if(x){
+if(!g.social.ready13){g.social.ready13=true;if(g.social.posts.some(p=>p.poll&&p.ids?.length===2))return;let c=schedule(g,g.week+1),x=c.bouts[0];if(x){
 postFeed(g,x.right.name,'Everyone keeps asking about the favorite. Give me one round to change your mind.',x.right.uid)
 let p=postFeed(g,c.league,'Next stop, '+c.city+'. Who are you picking?',0,false,[x.left.uid,x.right.uid]);p.poll=[x.left.name,x.right.name];p.tally=[32+rand(50),30+rand(40)];p.city=c.city;comment16(g,p,'poll')}}
 }
@@ -709,10 +800,10 @@ sheet13('<div class=prof13>'+face13(p.author)+'<h2>'+esc(p.author)+'</h2></div>'
 }
 function poll13(p){
 let count=p.tally[0]+p.tally[1]
-return '<div class=poll13>'+p.poll.map((n,i)=>'<button onclick="vote13('+p.id+','+i+')" style="--score:'+(p.vote===undefined?0:Math.round(100*p.tally[i]/count))+'%">'+esc(n)+(p.vote===i?' ✓':'')+'<b>'+(p.vote===undefined?'Vote':pct(p.tally[i],count))+'</b></button>').join('')+'<small>'+count+' picks · '+esc(p.city)+'</small></div>'
+if(p.resolved17)return '<div class=notice17>'+esc(p.resolved17)+'</div>';return '<div class=poll13>'+p.poll.map((n,i)=>'<button onclick="vote13('+p.id+','+i+')" style="--score:'+(p.vote===undefined?0:Math.round(100*p.tally[i]/count))+'%">'+esc(n)+(p.vote===i?' ✓':'')+'<b>'+(p.vote===undefined?'Vote':pct(p.tally[i],count))+'</b></button>').join('')+'<small>'+count+' picks · '+esc(p.city)+'</small></div>'
 }
 function vote13(id,i){
-let p=game.social.posts.find(a=>a.id===id);if(p.vote!==undefined)return;p.vote=i;p.tally[i]++;redraw()
+let p=game.social.posts.find(a=>a.id===id);if(!p||p.vote!==undefined||p.resolved17)return;p.vote=i;p.tally[i]++;redraw()
 }
 function compose13(){
 let g=game
@@ -722,13 +813,13 @@ function publish13(){if(!$('text7').value.trim()&&$('target7').selectedIndex===0
 function filter13(i){channel=i;limit13=15;selectedPost=-1;draw()}
 function item13(p){
 let g=game,isF=p.uid>0&&g.world.watch.includes(p.uid),s=p.author.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,18)
-return '<div class=story13 id=story'+p.id+'><div class=by13><button class=author13 onclick="person13('+p.id+')">'+face13(p.author,p.mine)+'<div><strong>'+esc(p.author)+(p.uid||p.author==='Fight Desk'?' <b>✓</b>':'')+'</strong><span>@'+(s||'ringside')+' · '+(p.week===g.week?'Now':'W'+p.week)+'</span></div></button>'+(p.uid?'<button class=follow13 onclick="star13('+p.uid+')">'+(isF?'Following':'+ Follow')+'</button>':p.mine?'':'<button class=follow13 onclick="followPost14('+p.id+')">'+(g.follow14.includes(p.author)?'Following':'+ Follow')+'</button>')+'</div><p>'+esc(p.body)+'</p>'+(p.quote?'<blockquote><b>'+esc(p.quote.name)+'</b><p>'+esc(p.quote.body)+'</p></blockquote>':'')+(p.poll?poll13(p):'')+(p.result13?'<div class=result13><small>OFFICIAL RESULT</small><h3>'+esc(p.result13)+'</h3></div>':'')+'<div class=acts13>'+[['♡','♥',p.liked,p.likes+Number(!!p.liked),0],['◯','●',selectedPost===p.id,p.replies.length,1],['↻','↻',p.shared,p.shared?'Shared':'Share',3],['☆','★',p.star,p.star?'Saved':'Save',4]].map(([s,y,on,v,n])=>'<button class="'+(on?'lit':'')+'" onclick="react('+p.id+','+n+')">'+(on?y:s)+' '+v+'</button>').join('')+'</div>'+replyPreview16(p)+(selectedPost===p.id?'<div class=thread13>'+p.replies.map(([name,msg])=>'<p><b>'+esc(name)+'</b><br>'+esc(msg)+'</p>').join('')+'<div class=row><input id=response7 placeholder="Add a reply" maxlength=180><button onclick="react('+p.id+',2)">Send</button></div></div>':'')+'</div>'
+return '<div class=story13 id=story'+p.id+'><div class=by13><button class=author13 onclick="person13('+p.id+')">'+face13(p.author,p.mine)+'<div><strong>'+esc(p.author)+(p.uid||p.author==='Fight Desk'?' <b>✓</b>':'')+'</strong><span>@'+(s||'ringside')+' · '+(p.week===g.week?'Now':'W'+p.week)+'</span></div></button>'+(p.uid?'<button class=follow13 onclick="star13('+p.uid+')">'+(isF?'Following':'+ Follow')+'</button>':p.mine?'':'<button class=follow13 onclick="followPost14('+p.id+')">'+(g.follow14.includes(p.author)?'Following':'+ Follow')+'</button>')+'</div><p>'+esc(p.body)+'</p>'+(p.quote?'<blockquote><b>'+esc(p.quote.name)+'</b><p>'+esc(p.quote.body)+'</p></blockquote>':'')+(p.poll?poll13(p):'')+(p.result13?'<div class=result13><small>OFFICIAL RESULT</small><h3>'+esc(p.result13)+'</h3></div>':'')+'<div class=acts13>'+[['♡','♥',p.liked,p.likes+Number(!!p.liked),0],['◯','●',selectedPost===p.id,p.replies.length,1],['↻','↻',p.shared,p.shared?'Shared':'Share',3],['☆','★',p.star,p.star?'Saved':'Save',4]].map(([s,y,on,v,n])=>'<button class="'+(on?'lit':'')+'" onclick="react('+p.id+','+n+')">'+(on?y:s)+' '+v+'</button>').join('')+'</div>'+(selectedPost===p.id?quick17(g,p):'')+replyPreview16(p)+(selectedPost===p.id?'<div class=thread13>'+p.replies.map(([name,msg])=>'<p><b>'+esc(name)+'</b><br>'+esc(msg)+'</p>').join('')+'<div class=row><input id=response7 placeholder="Add a reply" maxlength=180><button onclick="react('+p.id+',2)">Send</button></div></div>':'')+'</div>'
 }
 function network(g){
 let a=g.social;a.seen=a.num;save()
 let posts=a.posts.filter(p=>[true,p.mention||p.replies.some(r=>r[0]===g.n),g.follow14.includes(p.author)||g.world.watch.includes(p.uid)||p.ids.some(x=>g.world.watch.includes(x)),p.mine,true,p.star][channel])
 if(channel===4)posts.sort((a,b)=>b.likes+5*b.replies.length-a.likes-5*a.replies.length)
-return '<div class=net13><div class=row><h2>Ringside<span>●</span></h2><small>'+g.fans+' fans</small><button class=mini9 onclick="compose13()">＋ Post</button></div>'+messages15(g)+trends15(g)+discover14(g)+tabs13(['For you','Mentions','Following','Mine','Hot','Saved'],channel,'filter13')+'<button class=compose13 onclick="compose13()">'+face13(g.n,true)+'Share news or call someone out…</button>'+(posts.slice(0,limit13).map(item13).join('')||'<p>Nothing here yet. Explore Rankings to follow a fighter or save a post with ☆.</p>')+(posts.length>limit13?btn('Load more','limit13+=15;redraw()'):'')+'</div>'
+return '<div class=net13><div class=row><h2>Ringside<span>●</span></h2><small>'+g.fans+' fans</small><button class=mini9 onclick="compose13()">＋ Post</button></div>'+messages15(g)+community17(g)+trends15(g)+discover14(g)+tabs13(['For you','Mentions','Following','Mine','Hot','Saved'],channel,'filter13')+'<button class=compose13 onclick="compose13()">'+face13(g.n,true)+'Share news or call someone out…</button>'+(posts.slice(0,limit13).map(item13).join('')||'<p>Nothing here yet. Explore Rankings to follow a fighter or save a post with ☆.</p>')+(posts.length>limit13?btn('Load more','limit13+=15;redraw()'):'')+'</div>'
 }
 function worldTab13(n){view13=n;draw()}
 function rankRow13(g,f,i,k){
@@ -745,7 +836,7 @@ function board9(g){
 let k=focusBoard<0?(active(g)<0?divisions.indexOf(g.division)*3:active(g)):focusBoard,w=g.world
 let h='<div class=row><h2>Fight World</h2><small>WK '+g.week+'</small><button class=mini9 onclick="worldTab13(6)">Search</button></div>'+tabs13(['Rankings','Events','P4P','Following','Prospects','Awards'],view13,'worldTab13')
 if(view13===0){
-h+='<div class=pick13><select aria-label="League" onchange="focusBoard='+3*Math.floor(k/3)+'+Number(this.value);draw()">'+leagues.slice(1).map((s,i)=>'<option value="'+i+'" '+(k%3===i?'selected':'')+'>'+s+'</option>').join('')+'</select><select aria-label="Weight class" onchange="focusBoard='+k%3+'+3*Number(this.value);draw()">'+divisions.map((s,i)=>'<option value="'+i+'" '+(Math.floor(k/3)===i?'selected':'')+'>'+s+'</option>').join('')+'</select></div>'
+h+=filters17(k)
 let f=roster(g,k)[0]
 return h+'<div class=champ13>'+face13(champ(g,k),!f)+'<div><small>★ Champion</small><h2>'+esc(champ(g,k))+'</h2><small>Since week '+w.boards[k].line[0].at+'</small></div></div><div class=grid>'+btn('My division',g.stage?'focusBoard=active(game);draw()':'go(2)')+btn('Title history','history13('+k+')')+'</div>'+ranks13(g,k)
 }
@@ -753,7 +844,7 @@ if(view13===1){pane=0;return h+feed(g)}
 if(view13===5)return h+'<h2>Season honors</h2><p>Next ceremony in '+(52-g.week%52)+' weeks.</p>'+winners13(g)
 let all=all9(g),list=all
 if(view13===2){
-let points=({f,i,k})=>f.rating+Math.min(16,f.streak*3)+(12-i)*1.5+(k%3)*4+Math.min(6,f.w*.25)-f.l*.5
+let points=({f,i,k})=>f.rating+Math.min(16,f.streak*3)+(18-i)*1.25+(tier17(k)-1)*5+Math.min(6,f.w*.25)-f.l*.5
 list.sort((a,b)=>points(b)-points(a));list=list.slice(0,15);h+='<h2>Pound for pound</h2><small>Top 15 across all leagues</small>'
 }
 if(view13===3)list=all.filter(x=>w.watch.includes(x.f.uid))
@@ -773,8 +864,8 @@ function winners13(g){return g.ind.awards.map(a=>'<article><small>Season '+a.yea
 function history13(k){sheet13('<h2>'+org(k)+'</h2>'+game.world.boards[k].line.map(x=>'<article>W'+x.at+' · '+esc(x.name)+'</article>').join(''))}
 function drawer13(g){
 let h=btn('Main menu','title12()')
-if(g?.retired14&&g.phase==='home'){h+=btn('Career recap','go(0)')+btn('My fighter','go(3)')+btn('Fight history','go(5)')}else if(g?.phase==='home'){
-for(let [name,ids] of [['Fighter',[0,1,8,12,10,3]],['Competition',[2,6,5,11]],['Community',[9,4,7]]])h+='<small>'+name+'</small><div class=grid>'+ids.map(i=>btn(pages[i],'go('+i+')',tab===i)).join('')+'</div>'
+if(g?.retired14&&g.phase==='home'){h+=btn('Career recap','go(0)')+btn('Accomplishments','go(13)')+btn('My fighter','go(3)')+btn('Fight history','go(5)')}else if(g?.phase==='home'){
+for(let [name,ids] of [['Fighter',[0,1,8,12,10,3]],['Competition',[14,2,6,5,13,11]],['Community',[9,4,7]]])h+='<small>'+name+'</small><div class=grid>'+ids.map(i=>btn(pages[i],'go('+i+')',tab===i)).join('')+'</div>'
 h+=btn('Health & recovery','rest12()')
 }else h+=btn(g?'Resume event':'Back','closeMenu()')
 return h+'<small>Game</small><div class=grid>'+btn('Settings','settings12()')+btn('Guide','closeMenu();guide(0)')+btn('Account','accounts11()')+btn('Save slots','closeMenu();slots();scrollTo(0,0)')+'</div>'+btn('Check for updates','updates(true)')
@@ -1001,7 +1092,7 @@ window.addEventListener('beforeunload',e=>{if(profile11&&(dirty11!==persisted11|
 const pick=a=>a[Math.floor(Math.random()*a.length)];let key='fc4-'+(db11.getItem('fc-active')||'0')
 let game=null
 try{game=JSON.parse(db11.getItem(key))}catch{}
-function save(){try{db11.setItem(key,JSON.stringify(game))}catch{$('warning').textContent='Storage unavailable. This session may be lost.'}}
+function save(){try{db11.setItem(key,saveData17(game))}catch{$('warning').textContent='Storage unavailable. This session may be lost.'}}
 function select(id,label,items){return '<label>'+label+'<select id="'+id+'">'+items.map(v=>'<option>'+v+'</option>').join('')+'</select></label>'}
 const moves=[
 ['Jab','Counterpunching','Head movement'],['Low kicks','Combinations','Footwork'],['Teeps','Clinch strikes','Checks'],['Guard passing','Submissions','Guard retention'],['Chain wrestling','Mat returns','Sprawls'],['Feints','Spinning kicks','Evasion'],['Trips','Hip throws','Balance'],['Sweeps','Leg locks','Scrambles']]
@@ -1009,7 +1100,7 @@ const stats=['Speed','Power','Cardio','Fight IQ','Composure','Durability']
 const perks=['Fast starter','Finisher','Second wind','Quick learner','Deep tank','Crowd favorite','Workhorse','Analyst','Cool head','Steady hands'], flaws=['Slow starter','Fades late','Nerves','Late bloomer','Small tank','Camera shy','Burnout','Poor preparation','Restless','Stage fright']
 const rand=n=>Math.floor(Math.random()*n)
 function genetics(d){
-return {...random12(d),attr:stats.map(()=>d===1?80:48+rand(33)),ceil:stats.map(()=>d===1?100:80+rand(21))}
+return {...random12(d),attr:stats.map(()=>d===3?44+rand(23):d===1?80:48+rand(33)),ceil:stats.map(()=>d===3?70+rand(18):d===1?100:80+rand(21))}
 }
 let draft
 function traits(x){return '<details open><summary>Traits</summary>'+[x.plus,x.minus].map((a,k)=>a.map(t=>'<div class="trait12 t'+k+'">'+esc(t)+'<small>'+esc((k?minus12:plus12)[(k?flaws:perks).indexOf(t)]||'')+'</small></div>').join('')).join('')+'</details>'}
@@ -1146,11 +1237,11 @@ function note8(g,msg,n){g.cash+=n;g.life.ledger.unshift('W'+g.week+' · '+msg+' 
 function pass8(g,days,act='normal'){
 let l=g.life;l.day+=days
 while(l.day>=7){
-l.day-=7;g.week++;l.used10=0;g.rest=Math.max(0,(g.rest||0)-1);l.weeks++;week15(g)
+l.day-=7;g.week++;l.used10=0;g.rest=Math.max(0,(g.rest||0)-1);l.weeks++;week15(g);onWeek17(g)
 let job=jobs[l.job],gym=gyms[l.gym],paid=act==='rest'?Math.round(job[1]*.5):job[1],fee=275+gym.fee
 let bonus=act==='work'&&l.job?140:0
 note8(g,job[0]+' $'+(paid+bonus)+' / costs $'+fee,paid+bonus-fee)
-l.stress=clamp8(l.stress+job[2]+(act==='rest'?-28-4*mod12(g,17):act==='work'&&l.job?10:act==='media'?6:-2))
+l.stress=clamp8(l.stress+(g.d===3&&act!=='rest'?3:0)+job[2]+(act==='rest'?-28-4*mod12(g,17):act==='work'&&l.job?10:act==='media'?6:-2))
 if(act==='media'){g.fans+=20;trend8(g,'Media appearance',1,5)}
 if(l.deal){
 let d=l.deal
@@ -1275,7 +1366,7 @@ if(f)comment16(g,postFeed(g,f.name,'Camp is wrapping up. I hear '+g.n+' wants a 
 }
 for(let e of [...g.world.events].reverse())if(e.at>a.week){
 let t=e.results.find(y=>y.ids.some(z=>g.world.watch.includes(z)))||e.results[0]
-let bulletin=postFeed(g,'Fight Desk',e.city+' / '+e.league+' — '+t.text,0,false,t.ids);bulletin.week=e.at
+let bulletin=postFeed(g,'Fight Desk',e.city+' / '+e.league+' — '+t.text,0,false,t.ids);bulletin.week=e.at;comment16(g,bulletin,t.text.includes("belt")?"title":"arena")
 let fighter=roster(g,t.idx).find(f=>f?.uid===t.ids[0])
 if(fighter){let update=postFeed(g,fighter.name,line16(g,'winner')+' '+fighter.w+'–'+fighter.l+'.',fighter.uid);update.week=e.at;let other=roster(g,t.idx).find(f=>f?.uid===t.ids[1]);if(other)comment16(g,update,'rival',other.name);if(g.world.watch.includes(fighter.uid))comment16(g,update)}
 }
@@ -1321,8 +1412,8 @@ redraw()
 function skillsPage(g){
 if(branch<0)branch=styles.indexOf(g.a)
 let i=branch,t=g.skills[i],v=g.bio.levels[i],m=g.master[i]
-let h='<div class=row><h2>Skills · '+ovr12(g)+' OVR</h2><b>'+g.xp+' XP</b></div><small>Permanent upgrades · No camp sessions</small><select aria-label="Skill tree" onchange="branch=+this.value;active13=0;draw()">'+[...styles,'Physical & mental'].map((s,k)=>'<option value="'+k+'" '+(k===i?'selected':'')+'>'+s+(k===8?'':' · '+g.skills[k].value+(s===g.a?' / Primary':s===g.b?' / Secondary':''))+'</option>').join('')+'</select>'
-if(i===8)return h+stats.map((s,j)=>node(s+' · '+g.bio.attr[j]+'/'+g.bio.ceil[j],g.bio.attr[j]>=g.bio.ceil[j]?'At cap':'+2 · '+cost14(g.bio.attr[j])+' XP','buySkill(8,'+j+')',g.bio.attr[j]>=g.bio.ceil[j]||g.xp<cost14(g.bio.attr[j]))).join('')
+let h='<div class=wheelbar17><button aria-label="Back home" onclick="go(0)">‹</button><select aria-label="Skill tree" onchange="branch=+this.value;active13=0;page17=0;draw()">'+[...styles,'Physical & mental'].map((s,k)=>'<option value="'+k+'" '+(k===i?'selected':'')+'>'+s+(k===8?'':' · '+g.skills[k].value+(s===g.a?' / Primary':s===g.b?' / Secondary':''))+'</option>').join('')+'</select></div>'
+if(i===8)return h+'<b>'+g.xp+' XP</b>'+stats.map((s,j)=>node(s+' · '+g.bio.attr[j]+'/'+g.bio.ceil[j],g.bio.attr[j]>=g.bio.ceil[j]?'At cap':'+2 · '+cost14(g.bio.attr[j])+' XP','buySkill(8,'+j+')',g.bio.attr[j]>=g.bio.ceil[j]||g.xp<cost14(g.bio.attr[j]))).join('')
 return h+tree12(g,i)
 }
 function postFeed(g,author,body,uid=0,mention=false,ids=[],mine=false){
@@ -1340,7 +1431,7 @@ if(!val&&!target)return
 if(target){val='@'+target.name+' '+(val||'Let’s make this fight happen.');friction(g,target.name,10)}
 let p=postFeed(g,g.n,val,0,false,[],true)
 if(a.boost!==g.week){reaction15(g,target?1:2,target?'Callout':'Ringside');trend8(g,target?'Public callout':'Ringside post',target?-1:1,target?5:2);g.fans+=target?15:6;a.boost=g.week}
-if(target)comment16(g,p,'call',target.name);comment16(g,p,target?'loud':'fan')
+if(target)direct17(g,p,target);comment16(g,p,target?'loud':'fan');if(!target)respond17(g,p,val,true)
 channel=0;selectedPost=p.id;draw()
 }
 function trackFromFeed(id){
@@ -1358,7 +1449,7 @@ if(type===2){
 let msg=$('response7').value.trim().slice(0,180)
 if(!msg)return
 p.replies.push([g.n,msg.replaceAll('<','‹').replaceAll('>','›')])
-if(!p.mine&&p.replies.filter(a=>a[0]===g.n).length===1)comment16(g,p,'reply',p.author)
+respond17(g,p,msg)
 p.replies=p.replies.slice(-12)
 }
 if(type===3)return share15(id)
@@ -1393,8 +1484,8 @@ if(!res.ok)throw Error()
 let version=(await res.text()).match(/Career \/ (\d+\.\d+)/)
 if(!version)throw Error()
 let [major,minor]=version[1].split('.').map(Number)
-if(major>1||(major===1&&minor>6)){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
-if(manual)box.textContent=major===1&&minor===6?'Up to date · 1.6':'Site still serves '+version[1]
+if(major>1||(major===1&&minor>7)){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
+if(manual)box.textContent=major===1&&minor===7?'Up to date · 1.7':'Site still serves '+version[1]
 }catch{if(manual)box.textContent='Update check unavailable. Your game still works.'}
 }
 
@@ -1466,59 +1557,27 @@ function recruit(g,k,i,young=false){
 let w=g.world,id=++w.serial,seed=(id*233+w.seed)%1296
 let first='Rui Kenji Marcus Theo Dante Yusuf Leo Luca Arman Omar Milo Felix Andre Sergei Marco Rafael Luis Kai Ian Noel Dario Jonas Ilya Hugo Aiden Enzo Nico Pablo Isaac Ben Kaito Silas Vaughn Devin Emil Cesar'.split(' ')
 let last='Reyes Hart Yamada Kwon Banks Morel Hayes Park Cruz Silva Ortega Almeida Petrov Silvaev Ward Parkin Chen Vidal Cruzado Rossi Grant Rocha Mendes King Mills Costa Vega Khan Lewis Ortiz Foster Schmidt Hall Ito Reed Santos'.split(' ')
-let f={uid:id,name:first[seed%36]+' '+last[Math.floor(seed/36)]+(id>1296?' '+id:''),style:styles[rand(8)],rating:Math.min(97,70+10*(k%3)-i+rand(5)),w:young?rand(4)+1:14-i+5*(k%3)+rand(5),l:young?0:rand(7),streak:0}
-populate({roster:[f],bio:{}})
+let f={uid:id,name:first[seed%36]+' '+last[Math.floor(seed/36)]+(id>1296?' '+id:''),style:styles[rand(8)],rating:Math.min(97,70+10*(tier17(k)-1)-i+rand(5)),w:young?rand(4)+1:Math.max(1,17-i+5*(tier17(k)-1)+rand(5)),l:young?0:rand(7),streak:0}
+if(id>1296)f.name=nextName17(id,w.seed);populate({roster:[f],bio:{}})
 f.scout03.age=young?19+rand(4):22+rand(15)
 return f
 }
-function active(g){return g.stage?divisions.indexOf(g.division)*3+g.stage-1:-1}
+function active(g){return g.stage?idx17(divisions.indexOf(g.division),g.promo17??g.stage-1):-1}
 function roster(g,k){return k===active(g)?g.roster:g.world.boards[k].list}
-function org(k){return leagues[1+k%3]+' · '+divisions[Math.floor(k/3)]}
+function org(k){return leagues[code17(k)+1]+' · '+divisions[div17(k)]}
 function champ(g,k){return roster(g,k)[0]?.name||g.n}
 function reign(g,k,at){
 let b=g.world.boards[k],name=champ(g,k)
 if(b.line[0]?.name!==name)b.line.unshift({name,at})
 }
-function worldInit(g){
-if(g.world)return
-let w=g.world={serial:0,seed:rand(1296),time:g.week,start:g.week,boards:[],events:[],watch:[],retired:[]}
-for(let k=0;k<24;k++){
-let b={list:[],line:[]};w.boards.push(b)
-if(k===active(g)){for(let f of g.roster)if(f){f.uid=++w.serial;f.streak=0}}
-else b.list=Array.from({length:13},(_,i)=>recruit(g,k,i))
-reign(g,k,w.time)
-}
-}
-function signUp(g){
- if(!g.stage&&(![1,2].includes(g.entry14)||count14(g)<5||g.entry14===2&&!(interest14(g)>=85)))return
- if(g.stage){if(g.rank||g.stage>=3)return;delete g.entry14}
-let w=g.world,old=active(g)
-if(old>=0){
-let b=w.boards[old];b.list=g.roster.filter(Boolean);b.list.push(recruit(g,old,12,true));reignAfterVacancy(b,w.time)
-}
-g.ind.deal=null;g.ind.run=0;g.stage=g.entry14||g.stage+1;delete g.entry14;g.rank=12;focusBoard=-1
-let k=active(g),b=w.boards[k];g.roster=b.list.slice(0,12);g.roster.push(null);b.list=[]
-tab=0;draw()
-}
-function reignAfterVacancy(b,at){b.line.unshift({name:b.list[0].name,at})}
-function schedule(g,at){
-let n=at-g.world.start-1,k=n%3,group=Math.floor(n/3)%2,cycle=Math.floor(n/6)
-let bouts=[]
-for(let j=0;j<4;j++){
-let idx=(group*4+(j+cycle)%4)*3+k,list=roster(g,idx)
-let p=j===0?0:1+((cycle*3+j*4+idx)%11)
-if(!list[p]||!list[p+1])p=list.findIndex((x,i)=>i>0&&x&&list[i+1])
-if(p>=0)bouts.push({idx,p,left:list[p],right:list[p+1]})
-}
-return {at,city:cities[k][(Math.floor(n/3)+k)%6],league:leagues[k+1],bouts}
-}
+
 function simulateCard(g,at){
 let w=g.world,c=schedule(g,at),results=[]
 for(let {idx,p,left,right} of c.bouts){
 let list=roster(g,idx),up=Math.random()<1/(1+Math.exp((left.rating-right.rating+2)/9)),winner=up?right:left,loser=up?left:right
 winner.w++;loser.l++;winner.streak=(winner.streak||0)+1;loser.streak=0
 let how=pick(['Decision','Decision','TKO','KO','Submission']),title=!p
-honors(g,winner.name,how,idx%3+1,title,winner.rating+5<=loser.rating)
+honors(g,winner.name,how,tier17(idx),title,winner.rating+5<=loser.rating)
 if(up)[list[p],list[p+1]]=[right,left]
 if(title)reign(g,idx,at)
 for(let f of [winner,loser]){
@@ -1528,7 +1587,7 @@ f.scout03.attr=f.scout03.attr.map(v=>Math.min(99,Math.max(1,v+change)))
 }
 results.push({idx,ids:[winner.uid,loser.uid],text:winner.name+(title?(up?' takes the belt from ':' defends against '):' beats ')+loser.name+' · '+how+(winner.streak>=3?' · '+winner.streak+' straight':'')})
 }
-w.events.unshift({at,city:c.city,league:c.league,results});w.events.length=Math.min(w.events.length,40)
+if(g.social)eventPosts17(g,c,results);w.events.unshift({at,city:c.city,league:c.league,results});w.events.length=Math.min(w.events.length,40)
 if(at%52===0)awards9(g,at)
 if((at-w.start)%52===0){
 w.boards.forEach((b,k)=>{
@@ -1537,7 +1596,7 @@ for(let i=a.length-1;i>=0;i--){
 let f=a[i];if(!f)continue
 let age=++f.scout03.age
 if(age>=41||age>=36&&rand(4)===0){
-a.splice(i,1);let rookie=recruit(g,k,12,true);a.push(rookie)
+a.splice(i,1);let rookie=recruit(g,k,18,true);a.push(rookie)
 w.retired.unshift({at,text:f.name+' ('+f.w+'–'+f.l+') retires at '+age+'. '+rookie.name+' joins '+org(k)+'.'})
 if(k===active(g))g.rank=a.indexOf(null)
 if(i===0){
@@ -1577,7 +1636,7 @@ if(pane===0){
 h+='<article><small>On deck · Week '+(g.week+1)+'</small><h2>'+schedule(g,g.week+1).city+'</h2><p>Simulating advances pay, bills and recovery.</p>'+btn('Simulate event · 1 week','waitWeek()',true)+'</article>'
 for(let j=1;j<=3;j++){
 let c=schedule(g,g.week+j)
-h+='<details '+(j===1?'open':'')+'><summary>W'+c.at+' · '+c.city+' / '+c.league+'</summary>'+c.bouts.map(x=>'<article><small>'+divisions[Math.floor(x.idx/3)]+(x.p?'':' · Title')+'</small><p>'+esc(x.left.name)+' vs '+esc(x.right.name)+'</p>'+btn('Division →','focusBoard='+x.idx+';view13=0;draw()')+'</article>').join('')+'</details>'
+h+='<details '+(j===1?'open':'')+'><summary>W'+c.at+' · '+c.city+' / '+c.league+'</summary>'+c.bouts.map(x=>'<article><small>'+divisions[div17(x.idx)]+(x.p?'':' · Title')+'</small><p>'+esc(x.left.name)+' vs '+esc(x.right.name)+'</p>'+btn('Division →','focusBoard='+x.idx+';view13=0;draw()')+'</article>').join('')+'</details>'
 }
 h+='<h2>Results</h2>'+w.events.map(e=>'<details><summary>W'+e.at+' · '+e.city+' / '+e.league+'</summary>'+e.results.map(x=>'<p>'+esc(x.text)+'</p>').join('')+'</details>').join('')
 }
@@ -1689,7 +1748,7 @@ a.pool=[]
 }
 const dealTypes=['Guaranteed','Win bonus','Short contract']
 function terms9(g,i){
-let base=[0,700,4500,22000][g.stage]*(1+Math.min(.65,(g.life.buzz+g.life.rep)/330))
+let base=orgs17[g.promo17??g.stage-1].pay*(1+Math.min(.65,(g.life.buzz+g.life.rep)/330))
 return {i,left:[4,3,2][i]+Number(!!g.ind.counter),show:Math.round(base*[1.5,.8,1][i]*(g.ind.counter?1.15:1)),bonus:Math.round(base*[.35,1.9,.85][i])}
 }
 function deal9(g){
@@ -1702,35 +1761,33 @@ if(!g.stage)return 0
 let d=g.ind.deal||terms9(g,2);g.ind.deal=d;d.left=Math.max(0,d.left-1)
 return (d.show+(win?d.bonus:0))*(!g.rank||!g.target?2:1)+Math.floor(g.fans/10)
 }
-function matches(g){
-if(!g.stage)return [Math.max(0,g.rank-1)]
-if(!g.rank)return [1,2]
-if(g.rank===1)return [0]
-let jump=g.ind.run>=2||g.life.buzz>=50?4:2
-let rivals=g.roster.map((f,i)=>({i,h:g.feuds.find(x=>x.name===f?.name)?.heat||0})).filter(x=>x.i>0&&x.i<g.rank&&g.rank-x.i<=5&&x.h>=20).sort((a,b)=>b.h-a.h)
-return [g.rank-1,rivals[0]?.i??Math.max(1,g.rank-jump)]
-}
+
 function prepare9(g){
 g.brand??={skin:0,items:[0],alias:''}
 g.brand.gear??=0;g.brand.kits??=[0]
 g.ind??={pool:[],awards:[],run:0,deal:null,spoken:-1,mentions:[]}
 }
 const manual11=[
+['Welcome to Full Combat','Open Fight offers to see your matchups. Train, spend XP and recover before accepting. Your fighter has a birthday every 52 weeks. Legend adds three flaws, faster fatigue and tougher opposition.',0],
+['Picking opponents','Decline an offer to pass for the week. You’ll see the risk of a leak first. Repeated passes increase it. If word spreads, trust and reputation fall. Rest to refresh. Championships take five pro rounds.',14],
+['The GOAT chase','Collect milestones on Accomplishments. Win 20 pro bouts, finish 12, put eight wins together, win the Global Fight League belt and defend pro gold three times. Your high marks are permanent.',13],
+['Corner reads','Watch your opponent’s intent. Use the suggested answer for an edge, vary your calls and cash in setups on the following exchange. Extra tactics depend on position. Damage to the body costs stamina. Leg damage makes movement harder.',0],
+['Fight night bonuses','Pro finishes earn bonuses, as do title wins and beating a fighter rated six points above you. A high-action bout can pay both fighters. Check your receipt in Fight history.',5],
 ['The social game','Use Ringside to message fighters, find posts and quote them. Open New post to publish a weekly fan poll. Your public identity changes how people react. Tap your identity for recent changes.',9],
 ['Your reputation','Trust raises sponsor offers. Draw attracts promotions. Peer respect helps you bond with your team. Your answers, public posts, promises and fight results all count.',11],
 ['Corner calls','Pick Interactive to choose each exchange. The situation changes your options. Green labels mark submissions. Repeating moves costs advantage. Gas limits choices. In Live, pause and make a call, then resume.',0],
 ['Training blocks','Each targeted drill uses a session and adds fatigue. Stack up to three ranks per drill. Matching actions benefit for one fight. Testing is random in camp and after bouts. Check the commission panel for previous results.',1],
-['Road to the pros','Fight five times as an amateur. Pick Great Lakes Pro locally or earn 85 scout interest to go regional with Continental MMA. At 70 OVR or 20 bouts, you must turn pro. Win the Continental belt to reach Global Fight League. Your amateur record stays on your profile.',0],
+['Road to the pros','Fight five times as an amateur. Three local and two regional leagues scout you based on performance, reputation and hype. At 70 OVR or 20 bouts, you must turn pro. Win either regional belt to reach Global Fight League. Your amateur record stays on your profile.',0],
 ['Round strategy','Amateur rounds last three minutes. In round mode, adjust halfway through. Live mode has a running broadcast and a pause button. Changing pace and focus keeps opponents guessing.',0],
 ['Career health','Check My fighter for longevity. Expect 30 to 60 fights. Knockdowns, serious injuries and failed tests have consequences. Recovery services remove fatigue, never a medical hold.',3],
 ['Representation','Use Team & work to hire a publicist for offers or a purse agent to increase pro pay. Jobs vary in weekly fatigue. The home screen shows new invitations.',10],
 ['Menu & settings','MMA Career resumes your selected slot. Careers opens the other four. Settings changes text, motion, coaching and the default fight mode. Promoter Mode is in development.',0],
-['Coins & creation','Normal and Hard rolls cost 25 coins for traits or 40 for genetics. Casual is freely editable. Drafts hold their rolls until you sign. Coins are shared by your careers. Cash belongs to one fighter.',7],
+['Coins & creation','Normal, Hard and Legend rolls cost 25 coins for traits or 40 for genetics. Casual is freely editable. Drafts hold their rolls until you sign. Coins are shared by your careers. Cash belongs to one fighter.',7],
 ['Recovery','Tap Rest & recovery on Home to reduce fatigue or clear a medical hold. Rest weeks include bills and half pay. Your OVR is an estimate based on skills, styles and physical and mental ratings.',0],
-['Skill map','Choose a style. On Moves, tap a technique for its position and XP cost. Follow a route from left to right. Learned calls appear in Interactive and paused Live, and can trigger in simulations. Development holds your ranks, advanced skills and perks. No camp sessions needed.',8],
+['Skill wheel','Pick a style. Tap the dots from the center out. Arrows change branches. Tap Find to search by technique or position. Learned calls appear in Interactive and paused Live, and can trigger in simulations. Development holds your ranks, advanced skills and perks. No camp sessions needed.',8],
 ['Injuries','The recovery bar on Home shows your fatigue-based chance at booking. Damage adds up to 20 points after the fight. A new injury can extend the medical hold. Review history in Profile or Recovery. Rest weeks cost bills and pay half wages.',3],
 ['Ringside activity','Tap an author to see a profile. Follow active pros to fill Following. Vote in event polls, reply, repost and save favorites. Saved posts stay in this career’s rolling feed. No messages leave the game.',9],
-['Quick start','Pick a background and two styles, or one specialist. Home shows your next opponent. Use Camp, spend XP, scout and accept. A loss leaves the career playable.',0],
+['Quick start','Pick a background and two styles, or one specialist. Tap Fight offers on Home to choose an opponent. Use Camp, spend XP, scout and accept. A loss leaves the career playable.',0],
 ['Create your fighter','Personal details include nationality, starting age, height and reach in cm. Choose your town, nickname, gym, stance, walkout and job. Styles get cheaper upgrades. Difficulty affects potential and rerolls. Custom universe accepts an amateur roster in JSON.',3],
 ['Camp & gym','Home has two sessions each Monday. Tier 1–4 gyms give 3–6. Compare joining fees and dues under Change gym. Switching keeps sessions used. Training adds fatigue. Cardio and film expire after the fight. Technical and private sessions award permanent XP.',1],
 ['Skill trees','XP costs no sessions. Select a discipline, train the foundation to 30, then buy ranks. At 45 with three ranks, unlock advanced moves and specialist perks. At 60 with two advanced nodes, learn mastery. Physical and mental stats have individual ceilings.',8],
@@ -1875,7 +1932,7 @@ r.high??=[];r.high.push(r.log.at(-1)+(stop?' · '+stop:''))
 function skip9(){$('guide').close();if(game){game.ind.help=false;save()}}
 function hints9(g){
 if(!g.ind.help)return ''
-let t=g.phase==='bout'?'Watch the gas bars. Pressure costs more. Conserve gives up some output.':g.phase==='press'?'Choose a tone or skip to the fight. A finish prediction puts reputation on the line.':tab===1?'Spend a weekly session, then tap Skills.':tab===8?'Tap your foundation to upgrade. Head Home when ready to book.':g.slots?'Open Camp and use your remaining sessions.':'Scout your opponent below, then accept the fight.'
+let t=g.phase==='bout'?'Watch the gas bars. Pressure costs more. Conserve gives up some output.':g.phase==='press'?'Choose a tone or skip to the fight. A finish prediction puts reputation on the line.':tab===1?'Spend a weekly session, then tap Skills.':tab===8?'Tap your foundation to upgrade. Head Home when ready to book.':g.slots?'Open Camp and use your remaining sessions.':'Open Fight offers to scout and book.'
 return '<aside class=tip9><button onclick="game.ind.help=false;setting12(&quot;tips&quot;,false);draw()">Skip</button><b>Coach</b> · '+t+'</aside>'
 }
 const topics=[
@@ -1968,14 +2025,14 @@ if($('mirror12'))$('rest12').replaceChildren()
 mode12='create';creator12=JSON.parse(db11.getItem(draftKey12())||'{}');head12()
 $('app').innerHTML=`<div class=form12><div class=row><button class=mini9 onclick="title12()">‹ Menu</button><small>Create fighter</small></div>
 <div id=preview12 class=preview12></div><div class=strip id=steps12></div>
-<div class=page12><label>Fighter name<input maxlength=32 id="fighter" placeholder="Your name" value="Alex Ward"></label>
+<div class=page12><label>Fighter name<input maxlength=32 id="fighter" placeholder="Your name" value="Alex Ward"></label><label>Starting age · 18–50<input type=number min=18 max=50 step=1 id=years inputmode=numeric value=21></label>
 <div class=grid><button onclick="randomName14()">Random name</button><button class=primary onclick="persona15()">Roll fighter ↻</button></div>${identity10()}
 </div><div class=page12>${lookControls16()}</div>
 <div class=page12>${select('job10','Starting job · weekly pay',jobs.map(j=>j[0]+' · $'+j[1]+' · '+signed8(j[2]-2)+' fatigue'))}
-<details><summary>Personal details · age, height, weight and reach</summary><label>Walk-around weight in lb<input type=number id=weight14 min=90 max=450 placeholder="Default to division limit"></label><label>Nationality<input id=nation value=USA maxlength=32></label><div class=row><label style="min-width:0">Age<input id=years type=number value=21></label><label style="min-width:0">Height cm<input id=cm type=number value=183></label><label style="min-width:0">Reach cm<input id=reach type=number value=185></label></div></details>
+<details><summary>Personal details · height, weight and reach</summary><label>Walk-around weight in lb<input type=number id=weight14 min=90 max=450 placeholder="Default to division limit"></label><label>Nationality<input id=nation value=USA maxlength=32></label><div class=row><label style="min-width:0">Height cm<input id=cm type=number value=183></label><label style="min-width:0">Reach cm<input id=reach type=number value=185></label></div></details>
 ${select("division","Division",["Welterweight","Lightweight","Middleweight","Heavyweight","Light heavyweight","Featherweight","Bantamweight","Flyweight"])}${select("origin","Background",["Track athlete · more stamina","Gym regular · extra XP","Local celebrity · more fans"])}
 ${select('mainStyle','Primary style',styles)}${select('second','Secondary style',['Specialist',...styles])}
-</div><div class=page12>${select('level','Difficulty',['Normal','Casual','Hard'])}
+</div><div class=page12>${select('level','Difficulty',['Normal','Casual','Hard','Legend'])}
 <div id=genes></div>${select('world' ,'Universe',['Default','Randomized','Custom database'])}
 <label><input type=checkbox checked id=teach style="width:auto"> Show guided first career</label><button class="primary" onclick="start()">Sign amateur contract →</button>
 <details id="editor"><summary>Edit or share world database</summary><p>Choose Custom database above to use your changes. Copy this JSON to share it or paste another roster here. Use 2–50 fighters, listed from first opponent to champion. Ratings run from 1 to 100.</p><textarea spellcheck=false id="db"></textarea><button onclick="$('db').select()">Select all for copying</button></details></div><div id=next12></div></div>`
@@ -1996,11 +2053,11 @@ if(!valid(db.promotion)||!Array.isArray(db.fighters)||db.fighters.length<2||db.f
 }catch{return alert('Check promotion, fighter names, styles and integer ratings in your JSON.')}
 let a=$('mainStyle').value,b=$('second').value,n=$('fighter').value.trim(),d=$('level').selectedIndex
 if(!n||a===b)return alert('Enter a name and choose different styles or Specialist.')
-let cap=()=>d===1?100:(d===2?65:78)+Math.floor(Math.random()*(d===2?31:23))
+let cap=()=>d===3?66+rand(20):d===1?100:(d===2?65:78)+Math.floor(Math.random()*(d===2?31:23))
 branch=-1;tab16=0;game={n,db,a,b,d,skills:styles.map(s=>({s,value:s===a?(b==='Specialist'?60:50):s===b?40:20,cap:cap(),cost:s===a?(b==='Specialist'?2:3):s===b?4:5})),w:0,l:0,xp:10,fans:0,respect:0,heat:0,history:[],phase:'camp'}
 init($('origin').selectedIndex,$('division').value);game.bio={...bio(),...draft,age,cm,reach,nation,weight14:$('weight14').value?Math.round(Math.max(90,Math.min(450,+$('weight14').value))):0};prepare9(game);setup8(game);game.life.job=$('job10').selectedIndex;game.life.gym=HOME10;game.life.used10=0;game.local10=$('world').selectedIndex!==2;set10(game);game.face12=lookValue12();db11.setItem(draftKey12(),'{}');let teach=$('teach').checked;tab=0;draw();if(teach)guide(0)
 }
-const leagues=['Amateur','Great Lakes Pro','Continental MMA','Global Fight League']
+const leagues=['Amateur','Great Lakes Pro','Continental MMA','Global Fight League','Pacific Forge','Gulf Coast FC','Atlantic Grand Prix']
 let tab=0
 const btn=(s,code,p=false)=>'<button '+(p?'class=primary ':'')+'onclick="'+code+'">'+s+'</button>'
 function init(bg=0,division='Welterweight'){
@@ -2008,10 +2065,10 @@ let g=game
 Object.assign(g,{bg,division,stage:0,aw:g.w,al:g.l,rank:g.db.fighters.length-g.w,bouts:0,cash:0,gas:0,film:0,slots:3,def:0,belts:[],news:[],roster:[...g.db.fighters].reverse(),phase:g.phase==='interview'?'interview':'home',last:g.db.fighters[g.w-1]?.name||'',week:1+(g.w+g.l)*6})
 if(!g.rank)g.belts.push(g.db.promotion)
 }
-function advance(){
+function advance(next){
 let g=game
 if(g.rank||!g.stage||g.stage>=3||g.retired14)return
-signUp(g)
+signUp(g,next)
 }
 function train(i){
 let g=game,t=g.skills[i]
@@ -2023,8 +2080,8 @@ else if(i===-3&&g.cash>=500){g.cash-=500;g.xp+=8}
 else return
 g.life.stress=clamp8(g.life.stress+8-mod12(g,6)*2);g.life.used10++;g.slots--;let pos=scrollY,opened=[...document.querySelectorAll('details')].map(x=>x.open);draw();document.querySelectorAll('details').forEach((x,i)=>x.open=!!opened[i]);scrollTo(0,pos)
 }
-function book(i){if(game.retired14||(!game.stage&&limit14(game))||game.phase!=='home')return;if(game.stage&&!game.ind.deal?.left)return alert('Choose a contract first.');if(game.rest)return alert("Complete recovery before booking.")
-let g=game;if(g.life.stress>=60&&!confirm('High fatigue. Base injury risk is '+risk13(g.life.stress)+'% before fight damage. Accept anyway?'))return;g.bookFatigue13=g.life.stress;g.promise04=false;g.verdict='';g.mic=0;g.heat=g.feuds.find(v=>v.name===g.roster[i].name)?.heat||0;g.target=i;g.phase='press';g.rival=g.roster[i].name===g.last;if(options12().auto)skipPress();else draw()
+function book(i){if(!game.roster[i]||!matches(game).includes(i)||game.retired14||(!game.stage&&limit14(game))||game.phase!=='home')return;if(game.stage&&!game.ind.deal?.left)return alert('Choose a contract first.');if(game.rest)return alert("Complete recovery before booking.")
+let g=game;if(g.life.stress>=60&&!confirm('High fatigue. Base injury risk is '+risk13(g.life.stress)+'% before fight damage. Accept anyway?'))return;g.offers17=null;tab=0;g.bookFatigue13=g.life.stress;g.promise04=false;g.verdict='';g.mic=0;g.heat=g.feuds.find(v=>v.name===g.roster[i].name)?.heat||0;g.target=i;g.phase='press';g.rival=g.roster[i].name===g.last;if(options12().auto)skipPress();else draw()
 }
 function media(i){
 let g=game;g.heat=i===1?g.heat+20:Math.max(0,g.heat-8);g.respect+=i===0?5:0
@@ -2051,7 +2108,7 @@ function report(x){
 let highlights=x.rows.flatMap((v,i)=>(v.high||[]).map(t=>'<p><b>R'+(i+1)+'</b> · '+esc(t)+'</p>'))
 let h=(highlights.length?'<details><summary>Key moments · '+highlights.length+'</summary>'+highlights.join('')+'</details>':'')+(x.moment?'<details><summary>Fight story & damage</summary>'+recap8(x)+'<div class=grid>'+x.moment.damage.map((d,i)=>figure8(d,i,x.moment.cuts[i],x.moment.energy[i])).join('')+'</div></details>':'')+numbers(totals(x.rows))
 if(x.rows.some(r=>r.cards))h+='<h2>Official cards</h2>'+['M. Torres','D. Chen','A. Reed'].map((n,j)=>{let a=x.rows.filter(r=>r.cards).map(r=>r.cards[j]);return '<article>'+n+' · <b>'+[0,1].map(i=>a.reduce((t,v)=>t+v[i],0)).join('–')+'</b><p>'+a.map(v=>v.join('–')).join(' / ')+'</p></article>'}).join('')
-return h+x.rows.map((r,i)=>'<details><summary>Round '+(i+1)+' · '+clock(r.time)+'</summary>'+numbers(r.stats)+(r.radio14?.length?'<details><summary>Cageside commentary</summary>'+r.radio14.map(v=>'<p>'+esc(v)+'</p>').join('')+'</details>':'')+r.log.map(l=>'<p>'+esc(l)+'</p>').join('')+'</details>').join('')
+return prizes17(x)+h+x.rows.map((r,i)=>'<details><summary>Round '+(i+1)+' · '+clock(r.time)+'</summary>'+numbers(r.stats)+(r.radio14?.length?'<details><summary>Cageside commentary</summary>'+r.radio14.map(v=>'<p>'+esc(v)+'</p>').join('')+'</details>':'')+r.log.map(l=>'<p>'+esc(l)+'</p>').join('')+'</details>').join('')
 }
 function career(g){
 let a=g.archive,z=totals(a.flatMap(x=>x.rows)),[s,b]=z,t=a.reduce((m,x)=>m+x.seconds,0),wins=a.filter(x=>x.w===1),ends=wins.filter(x=>x.stop),run=0,best=0
@@ -2066,7 +2123,7 @@ g.live={duration14:g.stage?300:180,rows:[fresh()],mode:options12().mode??1,healt
 }
 function power(g,style){
 let v=s=>g.skills.find(t=>t.s===s).value
-return (gyms[g.life.gym].s===style?2:0)+.66*v(style)+.19*v(style===g.a&&g.b!=='Specialist'?g.b:g.a)+.15*v(g.roster[g.target].style)+g.film+[0,9,-3][g.d]
+return (gyms[g.life.gym].s===style?2:0)+.66*v(style)+.19*v(style===g.a&&g.b!=='Specialist'?g.b:g.a)+.15*v(g.roster[g.target].style)+g.film+[0,9,-3,-7][g.d]
 }
 function score(s){return s[1]+s[0]*8+s[8]*2+s[10]*3+s[12]/24+s[3]*.2}
 function tick(plan){
@@ -2083,7 +2140,7 @@ if(x.enemyPlan==='Read'&&x.lastFocus===focus)edge-=3
 if(x.enemyPlan==='Protect')edge+=2
 x.lastFocus=focus
 let call=x.call15||'';delete x.call15;x.lastCall15=call
-edge+=callEffect15(x,call)+campEdge15(g,x,r,call,focus)
+edge+=readFight17(g,x,r,call,plan)+callEffect15(x,call)+campEdge15(g,x,r,call,focus)
 if(call==='breathe')g.energy=Math.min(140,g.energy+6)
 if(call==='body')focus=2
 if(call==='kick')focus=3
@@ -2094,6 +2151,14 @@ r.time+=sec
 if(x.pos!=='Standing')r.stats[x.owner][12]+=sec
 let roll=Math.random(),td=gr?.43:.09,sub=gr?.43:.14
 if(i&&x.enemyPlan==='Control')td=Math.min(.8,td+.22)
+if(i){
+ if(x.previous17==='deny17')td=Math.max(td,.73)
+ if(x.previous17==='angle17'){td=.025;roll=.85}
+ if(x.previous17==='frame17')td=Math.max(td,.7)
+ if(x.previous17==='guard17')sub=Math.max(sub,.48)
+ if(x.previous17==='float17'&&x.owner!==i)roll=.3
+ if(x.previous17==='trap17'&&x.owner===i)roll=.87
+}
 if(!i){if(focus===5||focus===6||focus===7)td=gr?.72:.46
 if(focus===8||focus>=1&&focus<=3)td=.025
 if(focus===6)sub=gr?.75:.42
@@ -2112,7 +2177,7 @@ else if(['jab','body','kick','strike'].includes(call)){td=sub=0;roll=.86;focus=c
 else if(!calls15[call]){sub=1;roll=0}}
 if(i&&call==='cover')risk-=.035
 let shift=direct&&!tech&&x.pos==='Ground'?matMove15(x,0,call,s):''
-if(tech){
+if(!i&&calls17[call]){msg=utility17(call,x,r,g,s)}else if(tech){
  let k=tech.i,subtech=tech.type==='U'
  let convert=risk+closing+(g.art12[k][1]?.03:0)+g.bio.levels[k][1]*(subtech?.013:.018)+(subtech&&g.master[k][1]?.04:0)+(att.plus.includes('Finisher')?(subtech?.06:.10):0)
  ;[msg,stop]=attempt16(tech,x,r,s,d,g,convert)
@@ -2147,7 +2212,7 @@ if(x.pos==='Clinch'&&roll>.6)x.pos='Standing'
 }
 if(call!=='breathe')g.energy=Math.max(0,g.energy-([5,6].includes(focus)?.36:0)-(x.push?.85:0)-Math.max(.25,[1.65,2.75,.7,1.9][plan]-(perks13[2]===2?.3:0)-delta(2)*.011+x.health[0][1]/130-.14*mod12(g,18)))
 g.enemy=Math.max(0,g.enemy-(x.enemyPlan==='Rally'?2.6:x.enemyPlan==='Protect'?1:1.7)-x.health[1][1]/130)
-voice15(g,x,r,i,msg,stop);r.log.push(clock(r.time)+' · '+(i?f.name:g.n)+' — '+msg)
+msg=settleExchange17(g,x,r,i,call,msg,stop);voice15(g,x,r,i,msg,stop);r.log.push(clock(r.time)+' · '+(i?f.name:g.n)+' — '+msg)
 track11(x,r,i,msg,stop)
 if(stop)return settle(i?-1:1,stop,stop)
 if(x.mode===1&&!r.mid14&&r.time>=duration14()/2&&r.time<duration14()){x.half14=r.mid14=true;return}
@@ -2161,14 +2226,14 @@ return settle(w,w?'Decision · '+(votes.every(v=>v===w)?'Unanimous':votes.includ
 if(Math.max(...x.health[0])>90||Math.max(...x.health[1])>90)return settle(Math.max(...x.health[0])>90?-1:1,'TKO · Corner stoppage','TKO · Corner stoppage')
 let estimate=read8(x.rows)
 x.enemyPlan=estimate.w>estimate.l?'Rally':g.enemy<30?'Protect':ground(f.style)?'Control':'Read'
-x.momentum=Math.trunc((x.momentum||0)/2);x.burst=0;x.rows.push(fresh());x.pos='Standing';g.energy+=7+(perks8[2]?6:0);g.enemy+=7;x.push=false;x.read10=false;if(x.mode!==0){x.break10=true;playing=false;view8=0}
+x.momentum=Math.trunc((x.momentum||0)/2);x.burst=0;x.rows.push(fresh());x.window17=null;x.intent17=null;x.group17='Core';x.pos='Standing';g.energy+=7+(perks8[2]?6:0);g.enemy+=7;x.push=false;x.read10=false;if(x.mode!==0){x.break10=true;playing=false;view8=0}
 }
 }
 function settle(w,method,stop){
 let g=game,x=g.live,win=w===1,f=g.roster[g.target],r=x.rows.at(-1),seconds=(x.rows.length-1)*duration14()+r.time
 playing=false
 let fatigue13=g.bookFatigue13??g.life.stress;delete g.bookFatigue13;let startFans11=g.fans,startXP11=g.xp;let pay=pay9(g,win)
-if(g.agent14&&pay)pay=Math.round(pay*(g.agent14===1?1.12:.95));g.cash+=pay;g.xp+=6+(g.bg===1?3:0)+(win?2:0);pass8(g,Math.max(0,42-g.life.weeks*7-g.life.day));g.life.weeks=0;g.fans+=Math.round(((win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat)*(1+.25*mod12(g,5)))
+if(g.agent14&&pay)pay=Math.round(pay*(g.agent14===1?1.12:.95));let awards=bonus17(g,x,w,stop);let basePay=pay;pay+=awards.reduce((a,b)=>a+b[1],0);g.cash+=pay;g.xp+=6+(g.bg===1?3:0)+(win?2:0);pass8(g,Math.max(0,42-g.life.weeks*7-g.life.day));g.life.weeks=0;g.fans+=Math.round(((win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat)*(1+.25*mod12(g,5)))
 if(w){g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++}else g.draws=(g.draws||0)+1
 let harm=Math.max(...x.health[0])
 g.rest=harm>=75?6:harm>=45||x.cuts[0]?2:0;let wound13=injury13(g,fatigue13,x)
@@ -2176,7 +2241,7 @@ g.wear=(g.wear||0)+x.health[0][0]
 if(g.wear>=220){g.bio.attr[5]=Math.max(1,g.bio.attr[5]-1);g.wear-=220}
 let med='Head / body / leg damage '+x.health[0].join(' / ')+' · Cuts '+x.cuts[0]+' · Recovery '+g.rest+' weeks'
 g.last=f.name;g.won=win;g.pay=pay;g.result=(w?win?'W':'L':'D')+' · '+method+' · R'+x.rows.length+' '+clock(r.time)+' vs '+f.name
-if(wound13)med+=' · '+wound13.name;g.history.unshift(g.result);g.archive.unshift({result:g.result,seconds,w,stop,med,rows:x.rows,injury:wound13})
+if(wound13)med+=' · '+wound13.name;g.history.unshift(g.result);g.archive.unshift({result:g.result,seconds,w,stop,med,rows:x.rows,injury:wound13,basePay,awards,promo17:g.promo17,title17:!!g.stage&&(!g.rank||!g.target),def17:!!g.stage&&!g.rank,age17:age17(g),opponent17:f.name})
 if(g.promise04){
 let kept=win&&stop
 g.verdict=kept?'Prediction kept · +150 fans / +8 respect':'Finish prediction missed · −5 respect'
@@ -2188,7 +2253,7 @@ if(g.stage&&w)honors(g,win?g.n:f.name,method,g.stage,!g.rank||!g.target,win&&pow
 finish8(g,x,w,stop)
 g.archive[0].earned={XP:g.xp-startXP11,Fans:g.fans-startFans11,Coins:6}
 g.ind.help=false
-if(pay)g.life.ledger.unshift('W'+g.week+' · Fight purse +'+pay)
+if(pay){g.life.ledger.unshift('W'+g.week+' · Fight purse +'+basePay);for(let [n,v] of awards)g.life.ledger.unshift('W'+g.week+' · '+n+' +'+v)}
 g.live=null
 if(w){
 if(g.stage){
@@ -2196,13 +2261,13 @@ f[win?'l':'w']++;f.streak=win?0:(f.streak||0)+1
 if(win&&!g.rank)g.def++
 if((win&&g.target<g.rank)||(!win&&g.target>g.rank)){
 g.roster[g.rank]=f;g.rank=g.target;g.roster[g.rank]=null
-}else if(!win&&g.rank<12){g.roster[g.rank]=g.roster[g.rank+1];g.roster[++g.rank]=null}
+}else if(!win&&g.rank<g.roster.length-1){g.roster[g.rank]=g.roster[g.rank+1];g.roster[++g.rank]=null}
 
 }else if(win&&g.rank)g.rank--;else if(!win&&!g.rank)g.rank=1
 if(!g.rank&&win&&!g.belts.includes(league()))g.belts.push(league())
 
 }
-after14(g,x,w,stop,wound13);g.film=g.gas=0;g.phase='result'
+after14(g,x,w,stop,wound13);postFight17(g);g.film=g.gas=0;g.phase='result'
 }
 function run(plan){
 let x=game.live,n=x.rows.length
@@ -2244,7 +2309,7 @@ return '<article><small>Slot '+(i+1)+(a?.retired14?' · Retired':a?.stage?' · P
 function choose(i){db11.setItem('fc-active',i);read11();enter12()}
 function removeSlot(i){if(confirm('Delete this slot permanently?')){db11.setItem('fc4-'+i,'null');if(key==='fc4-'+i)game=null;slots()}}
 function renameSlot(i){let k='fc4-'+i,a=JSON.parse(db11.getItem(k)),s=prompt('Career label',a.label||a.n);if(s){a.label=s.slice(0,32);db11.setItem(k,JSON.stringify(a));if(k===key)game=a;slots()}}
-function backup(i){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([db11.getItem('fc4-'+i)],{type:'application/json'}));a.download='FullContact-'+(i+1)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function backup(i){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(unpack17(JSON.parse(db11.getItem('fc4-'+i))))],{type:'application/json'}));a.download='FullContact-'+(i+1)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 async function restore(input,i){
 try{let s=await input.files[0].text(),a=JSON.parse(s,(k,v)=>{if(typeof v==='string'&&/[<>]/.test(v))throw Error();return v})
 if(a.social&&(!Array.isArray(a.social.posts)||a.social.posts.some(p=>!Number.isSafeInteger(p.id))))throw Error()
@@ -2253,47 +2318,33 @@ if(!a.bio||!Array.isArray(a.archive)||a.skills?.length!==8||!a.roster||!a.histor
 db11.setItem('fc4-'+i,s);if(key==='fc4-'+i)game=a;slots()}catch{alert('Choose a valid career backup.')}}
 
 function round(plan){launch();game.live.mode=0;return run(plan)}
-function league(){return game.stage?leagues[game.stage]:game.db.promotion}
+function league(){return game.stage?leagues[1+(game.promo17??game.stage-1)]:game.db.promotion}
 function reply(i){let g=game;g.fans+=[40,180,85][i]*(1+g.stage);g.respect+=[10,-3,4][i];g.heat=i===1?g.heat+25:0;g.phase='home';tab=0;draw()}
 function draw(){
+unpack17(game);
 mode12='career';apply12();head12();let g=game;if(!g)return setup()
-prepare9(g);pressData(g);populate(g);syncWorld(g);setup8(g);refresh10(g);upgrade(g);init13(g);init14(g);g.kit.coins=balance12();g.art12??=styles.map(()=>[false,false,false]);head12();paint(g.look);g.archive??=[];save()
+prepare9(g);pressData(g);populate(g);syncWorld(g);setup8(g);refresh10(g);upgrade(g);init13(g);init14(g);init17(g);if(g.live&&[2,3].includes(g.live.mode)&&!g.live.break10)intent17(g,g.live);g.kit.coins=balance12();g.art12??=styles.map(()=>[false,false,false]);head12();paint(g.look);g.archive??=[];save()
 let f=g.roster[g.target],title=g.rank?'#'+g.rank:'Champion'
-let h=identity(g)+'<div class=row><small>'+date8(g)+'</small><small>'+(g.stage?'Pro · '+title:g.rank?g.rank+' wins to belt':'Amateur champ')+'</small></div>'
+let h=g.phase==='home'?'':identity(g)+'<div class=row><small>'+date8(g)+'</small><small>'+(g.stage?'Pro · '+title:g.rank?g.rank+' wins to belt':'Amateur champ')+'</small></div>'
 if(g.phase==='home'){
-if(g.retired14&&tab===0){h=identity(g)+legacy14(g)}else{
-if(tab&&![6,9].includes(tab))h='<div class=row><button style="width:auto" onclick="go(0)">‹ Home</button><small>'+pages[tab]+'</small></div>'
-if(tab===6||tab===9)h='';if(tab===10)h+=office14(g)+life8(g);if(tab===11)h+=rep8(g);if(tab===6)h+=board9(g);if(tab===7)h+=store9(g);if(tab===8)h+=skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
-if(!tab){
-h+=road14(g);h+='<div class=row><span class=ovr12>'+ovr12(g)+' OVR</span><small>Fans <b>'+g.fans+'</b></small><small>Camp <b>'+g.slots+'/'+cap10(g)+'</b></small></div>'
-h+=meter8(g)
-let injury=g.inj13.filter(x=>x.end>g.week).sort((a,b)=>b.end-a.end)[0],out=g.rest>0
-h+='<button class="alert13 '+(out||g.life.stress>=60?'hot':'')+'" onclick="rest12()"><span>'+(out?(g.banUntil14>g.week?'Suspended':injury?.end>g.week?esc(injury.name):'Medical hold')+' · '+g.rest+' wk':'Injury risk · '+risk13(g.life.stress)+'% base')+'</span><b>Recovery →</b></button>'
-h+='<div class="fast8">'+btn('Jobs & team','go(10)')+btn('Camp · '+g.xp+' XP','go(1)')+btn(g.ind.spoken===g.week?'Press':'Press •','go(4)')+'</div>'
-if(g.life.event)h+=btn('Calendar · 1 opportunity →','go(10)')
-if(g.stage&&(g.rank||g.stage===3))h+=deal9(g)
-if((!g.stage&&limit14(g))||g.stage&&!g.ind.deal?.left&&(g.rank||g.stage===3)){}
-else if(!g.rank&&g.stage&&g.stage<3)h+='<h2>Championship secured</h2>'+btn('Sign with '+leagues[g.stage+1]+' →','advance()',true)
-else{
-h+='<h2>'+(!g.rank?'Title defense':g.rank===1?'Title fight':'Next fight')+'</h2>'
-let choices=matches(g);if(!g.stage&&g.rematch14)h+=btn('Swap opponent · '+esc(g.rematch14.name),'swap14()')
-for(let i of new Set(choices)){
-let x=g.roster[i]
-h+='<article class=match9><small>'+(!i||!g.rank?'Championship':g.stage?'Rank '+i:'Amateur bout')+(x.name===g.last?' · Rematch':'')+'</small><h2>'+esc(x.name)+'</h2>'+x.style+' · '+x.rating+' OVR · '+personality(x)+(g.stage?' · '+x.w+'–'+x.l:'')+'<p>'+ (ground(x.style)?'Grappling specialist':'Stand-up specialist')+' · '+(g.stage&&(!i||!g.rank)?5:3)+' × '+(g.stage?5:3)+' min</p>'+scout(x)+(g.rest?btn('Recovery required','rest12()'):btn('Accept fight →','book('+i+')',true))+'</article>'
-}
-
-}}
+if(g.retired14&&tab===0){h=identity(g)+legacy14(g)+btn("Accomplishments","go(13)",true)}else{
+if(tab&&![6,8,9].includes(tab))h='<div class=row><button style="width:auto" onclick="go(0)">‹ Home</button><small>'+pages[tab]+'</small></div>'
+if(tab===6||tab===9)h='';if(tab===10)h+=office14(g)+life8(g);if(tab===11)h+=rep8(g);if(tab===6)h+=board9(g);if(tab===7)h+=store9(g);if(tab===8)h=skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
+if(!tab)h=home17(g)
+if(tab===13)h+=honours17(g)
+if(tab===14)h+=fightList17(g)
+ 
 if(tab===1)h+=camp10(g)+camp15(g)+coach14(g);if(tab===12)h+=coach14(g)+directory10(g)
 if(tab===2)h+='<h2>'+esc(league())+'</h2>'+btn('All leagues →','go(6)')+ranks13(g,active(g))
 if(tab===5)h+=career(g)+'<h2>Fight history</h2>'+g.history.map((s,i)=>'<details><summary>'+esc(s)+'</summary>'+(g.archive[i]?report(g.archive[i])+'<p>'+esc(g.archive[i].med)+'</p>':g.bio.reports.find(z=>z.result===s)?.lines.map(esc).join('<br>')||'Only the result was recorded in this version.')+'</details>').join('')
-if(tab===3){h+=identity(g)+btn(identity15(g.public15)+' · Reputation →','go(11)')+profile14(g)+known16(g)+medical13(g)+btn('Edit appearance','changeLook12()')+'<article><b>'+ovr12(g)+' OVR</b><p>Primary 42% · Secondary 20% · Attributes 28% · All styles 10%. Learned skills add bonuses. A specialist uses the primary rating twice.</p></article>'+badges11(g)+btn('Export fighter card ↓','export9()')+summary03(g)
-h+='<details><summary>Edit personal details</summary>'+identity10(g.bio,g.brand.alias)+'<label>Nationality<input id="homeCountry" maxlength="32" value="'+esc(g.bio.nation)+'"></label><label>Starting age<input id="newAge" type=number value="'+g.bio.age+'"></label><label>Height in cm<input id="newHeight" type=number value="'+g.bio.cm+'"></label><label>Reach in cm<input id="newReach" type=number value="'+g.bio.reach+'"></label>'+btn('Save details','editBio()')+'</details>'
-h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular · +3 XP per fight','Local celebrity · +90 fans per fight'][g.bg]+'<br>Respect '+g.respect+' · Heat '+g.heat+'<br>Amateur '+g.aw+'–'+g.al+' · Pro '+(g.w-g.aw)+'–'+(g.l-g.al)+'</p><h2>Trophy room</h2>'+g.belts.map(s=>'<article>★ '+esc(s)+'</article>').join('')+'World title defenses · '+g.def+(g.retired14?btn('Back to career recap','go(0)'):btn('Retire this fighter','retire14()'))
+if(tab===3){h+=identity(g)+btn('Accomplishments · GOAT '+score17(g)+'%','go(13)',true)+btn(identity15(g.public15)+' · Reputation →','go(11)')+profile14(g)+known16(g)+medical13(g)+'<div class=two17>'+btn('Edit appearance','changeLook12()')+btn('Fitting room','tryOn17(game.brand.gear)')+'</div>'+'<article><b>'+ovr12(g)+' OVR</b><p>Primary 42% · Secondary 20% · Attributes 28% · All styles 10%. Learned skills add bonuses. A specialist uses the primary rating twice.</p></article>'+badges11(g)+btn('Export fighter card ↓','export9()')+summary03(g)
+h+='<details><summary>Edit personal details</summary>'+identity10(g.bio,g.brand.alias)+'<label>Nationality<input id="homeCountry" maxlength="32" value="'+esc(g.bio.nation)+'"></label><label>Starting age<input readonly id="newAge" type=number value="'+g.bio.age+'"></label><label>Height in cm<input id="newHeight" type=number value="'+g.bio.cm+'"></label><label>Reach in cm<input id="newReach" type=number value="'+g.bio.reach+'"></label>'+btn('Save details','editBio()')+'</details>'
+h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular · +3 XP per fight','Local celebrity · +90 fans per fight'][g.bg]+'<br>Respect '+g.respect+' · Heat '+g.heat+'<br>Amateur '+g.aw+'–'+g.al+' · Pro '+(g.w-g.aw)+'–'+(g.l-g.al)+'</p><h2>Trophy room</h2>'+g.belts.map(s=>'<article>★ '+esc(s)+'</article>').join('')+'Pro title defenses · '+g.def+(g.retired14?btn('Back to career recap','go(0)'):btn('Retire this fighter','retire14()'))
 }
  }}else if(['press','interview'].includes(g.phase)){h=interview(g)
 }else if(g.live){h='<div class=broadcast9 style="--ink:'+packs[g.brand.skin][4]+';--shade:'+packs[g.brand.skin][5]+'">'+esc(g.brand.alias||packs[g.brand.skin][0])+' / '+(g.live.max===5?'CHAMPIONSHIP':'FIGHT NIGHT')+'</div>'+arena(g,f)
 }else if(g.phase==='result'&&g.archive[0]?.result===g.result){
-h=recap8(g.archive[0])+rewards11(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +6 shop coins · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':g.retired14?'Career recap →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
+h=recap8(g.archive[0])+won17(g)+rewards11(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +6 shop coins · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':g.retired14?'Career recap →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
 }else{
 let done=g.phase==='result'
 h+='<h2>'+(done?esc(g.result):'Round '+(g.rounds.length+1)+' vs '+esc(f.name))+'</h2>'
@@ -2307,7 +2358,7 @@ g.rounds.forEach((x,i)=>h+='<article><small>Round '+(i+1)+'</small><br>'+esc(x.l
 
 if(g.phase==='home'&&tab===0&&!g.retired14)h+='<div class=grid>'+btn('Guide · '+(g.read11?.length||0)+'/'+manual11.length,'guide(0)')+btn('Save slots','slots()')+'</div>'
 if((g.ind.help||options12().tips)&&((g.phase==='home'&&[0,1,8].includes(tab))||g.phase==='press'||g.phase==='bout'))h=hints9(g)+h
-if(g.phase==='home'&&!g.retired14)h+='<nav class=dock>'+[0,8,9,6,7].map((k,i)=>btn(['Home','Skills','Feed'+(g.social.num>g.social.seen?' •':''),'World','Shop'][i],'go('+k+')',k===tab)).join('')+'</nav>'
+if(g.phase==='home'&&!g.retired14)h+=dock17(g)
 $('app').innerHTML=h;if(!playing)scrollTo(0,0);if(tab===3)document.querySelectorAll('.record14').forEach((d,i)=>d.ontoggle=()=>{let v=g.archive[i];if(d.open&&!d.lastElementChild.innerHTML)d.lastElementChild.innerHTML=v?(v.week14?'<p>Week '+v.week14+' · '+esc(v.record14)+' · $'+v.pay14+' purse</p>':'')+report(v)+'<p>'+esc(v.med)+'</p>':'Only the result is available.'})
 if(g.phase==='bout'&&!playing&&view8&&$('report15'))$('report15').open=true
 notices15(g)
@@ -2383,6 +2434,162 @@ const routes16=[
  ['Arms','Step-over arm lock|T2|U|3','Reverse kimura|T12 B1|U|4','Helicopter armbar|B0|U|5'],
  ['Counters','Leg pummel|B16|R6|2','Inverted toe hold|T6 B6|U|4','Saddle calf slicer|T6 B6|U|4']
  ]]
+// New paths follow the original routes so 1.6 purchases keep their keys.
+// One row per branch, three selectable ranks. The wheel paginates after six branches.
+function more17(i,s){
+ const zones={s:'S',c:'C',sc:'S C',t:'T0123456',b:'B0123456',g:'T0123456 B0123456',h:'T01',u:'B01',l:'T6 B6',f:'T125',m:'T23',a:'T4',r:'T5',z:'B5'}
+ for(const row of s.trim().split('\n')){
+ let [label,...list]=row.split('|')
+ if(list.length!==3)throw Error(label)
+ routes16[i].push([label,...list.map((v,j)=>{
+ let [name,pos,fx,gas]=v.split(':')
+ return [name,zones[pos]||pos,fx,+gas||[2,3,4][j]].join('|')
+ })])
+ }
+}
+more17(0,`
+Jabs|Pawing jab:s:E1:1|Double jab:s:H|Flicker jab:s:H
+Crosses|Straight right:s:H|Overhand right:s:H|Split cross:s:H
+Body shots|Solar plexus jab:s:B|Rear shovel hook:sc:B|Gazelle body hook:s:B
+Hooks|Short hook:sc:H|Leaping left hook:s:H|Cuban hook:s:H
+Inside|Lead uppercut:sc:H|Bolo punch:sc:B|Corkscrew uppercut:sc:H
+Guard|Catch and parry:s:E0|High guard:sc:E2|Shoulder roll:s:E1
+Footwork|Step off:s:E2|L-step:s:E0|Dempsey roll:s:E1
+Combos|One-two:s:H|Double jab cross:s:H|Body-head flurry:sc:H
+Evasion|Bob and weave:sc:E0|Slip and pivot:s:E2|Rope-a-dope:s:E1`)
+more17(1,`
+High kicks|Roundhouse kick:s:H|Switch high kick:s:H|Brazilian kick:s:H
+Push kicks|Front kick:s:B|Stop kick:s:L|Jumping front kick:s:B
+Spins|Spinning back kick:s:B|Spinning hook kick:s:H|Tornado kick:s:H:5
+Footwork|Pendulum step:s:E2|Switch step:s:E1|Angle exit:s:E0
+Punches|Long jab:s:H|Cross hook:s:H|Spinning backfist:s:H
+Counters|Low kick check:s:E0|Catch and return:s:L|Intercepting knee:sc:B
+Tricks|Hook kick:s:H|Axe kick:s:H|Jumping side kick:s:B
+Pressure|Double low kick:s:L|Body kick to cross:s:H|Switch knee:sc:B
+Defense|Kick parry:s:E2|Long guard:s:E0|Kick catch sweep:s:D0`)
+more17(2,`
+Teep|Lead teep:s:B|Rear teep:s:B|Jumping teep:s:B
+Low kicks|Outside low kick:s:L|Chopping kick:s:L|Switch calf kick:s:L
+Body kicks|Rear body kick:s:B|Double round kick:s:B|Skipping body kick:s:B
+Elbow cuts|Horizontal elbow:c:H|Diagonal elbow:c:H|Reverse elbow:c:H
+Clinch|Collar tie:sc:E3|Short knee:c:B|Side knee:c:B
+Off-balance|Foot sweep:c:D1|Knee bump:c:D0|Clinch dump:c:D2
+Counters|Kick catch:s:E1|Return kick:s:B|Catch and dump:s:D0
+Hands|Lead cross:s:H|Long hook:s:H|Overhand to elbow:sc:H
+Defense|Shin check:s:E0|Long frame:sc:E2|Sway back:s:E1`)
+more17(3,`
+Triangles|Triangle choke:u:U|Reverse triangle:T2 B2:U|Mounted triangle:T3:U
+Arm locks|Closed guard armbar:B0:U|Kimura:T0123 B01:U|Americana:m:U
+Rear attacks|Back take:r:R4|Rear naked choke:a:U|Short choke:a:U
+Front locks|Guillotine:B01 T5:U|D’Arce choke:f:U|Anaconda choke:T25:U
+Ankles|Straight ankle lock:l:U|Aoki lock:l:U|Inside heel hook:l:U
+Leg locks|Kneebar:l:U|Toe hold:l:U|Calf slicer:T56 B16:U
+Shoulders|Omoplata:u:U|Gogoplata:B0:U|Monoplata:m:U
+Passing|Knee cut:h:R2|Toreando pass:h:R2|Cartwheel pass:T0:R2
+Side control|Arm triangle:m:U|North–south choke:T2:U|Paper cutter:T2:U
+Sweeps|Scissor sweep:B0:R1|Hip bump sweep:B0:R3|Elevator sweep:B01:R2
+Escapes|Hip escape:B123:E4|Bridge and roll:B3:R0|Back escape:B4:E4
+Scrambles|Technical stand-up:b:E5|Wrestle-up:u:R0|Granby roll:B45:R1`)
+more17(4,`
+Singles|Snatch single:s:D0|Sweep single:s:D1|Ankle pick:sc:D0
+Doubles|Penetration step:s:E1|Double leg:s:D0|Corner double:s:D2
+Upper body|Arm drag:sc:D5|Duck under:sc:D4|Lateral drop:c:D2
+Trips|Inside trip:c:D1|Outside trip:c:D2|Foot block:c:D0
+Fence|Underhook:sc:E3|Body lock:c:D1|Mat return:c:D5
+Defense|Sprawl:s:E0|Whizzer:sc:E2|Down block:s:E1
+Escapes|Stand-up:z:E5|Switch:B15:R1|Peterson roll:z:R2
+Scrambles|Front headlock:c:D5|Go-behind:r:R4|Cement mixer:T5 B5:R2`)
+more17(5,`
+Kicks|Martelo de chão:s:H|Chapa:s:B|Ponteira:s:B
+Circular|Queixada de frente:s:H|Armada pulada:s:H|Meia lua solta:s:H
+Sweeping|Rasteira de frente:s:D0|Banda de costas:c:D1|Vingativa:c:D2
+Movement|Ginga:s:E2|Rolê:s:E0|Troca:s:E1
+Acrobatics|Au:s:E2|Au batido:s:H|Parafuso:s:H:5
+Evasion|Cocorinha:s:E0|Esquiva lateral:s:E2|Negativa:s:E1
+Power|Bênção pulada:s:B|Chapa giratória:s:B|Pisão:s:L
+Flow|Pião de mão:s:E1|Macaco:s:E2|S-dobrado:s:H
+Counters|Cruzado:s:H|Gancho:s:H|Ponteira pulada:s:B`)
+more17(6,`
+Hip throws|O-goshi:c:D1|Uki-goshi:c:D2|Harai-makikomi:c:D3
+Shoulder|Ippon seoi-nage:c:D1|Morote seoi-nage:c:D2|Seoi-otoshi:c:D5
+Reaps|O-uchi-gari:c:D0|Ko-soto-gari:c:D1|O-soto-otoshi:c:D2
+Sacrifice|Tomoe-nage:c:D3|Yoko-otoshi:c:D2|Tani-otoshi:c:D1
+Hand throws|Tai-otoshi:c:D2|Kata-guruma:sc:D1|Sukui-nage:c:D3
+Chokes|Hadaka-jime:a:U|Kata-gatame:m:U|Sankaku-jime:u:U
+Control|Kesa-gatame:T01:R2|Yoko-shiho-gatame:T12:E0|Tate-shiho-gatame:T2:R3
+Counters|Kuzushi:c:E1|Uchi-mata-sukashi:c:D5|Ura-nage:c:D2`)
+more17(7,`
+Reaps|Outside reap:c:D1|Knee block:sc:D0|Inside reap:c:D2
+Leg attacks|Ankle lace:l:E1|Outside toe hold:l:U|Straight kneebar:l:U
+Control|Scarf hold:T01:R2|Side ride:T25:E0|Mount transition:T2:R3
+Grips|Wrist tie:sc:E3|Two-on-one:c:E1|Arm spin:c:D2
+Entries|Knee pick:sc:D0|Head outside single:s:D1|Scissor takedown:s:D6
+Armlocks|Bent arm lock:m:U|Scarf hold armbar:T2:U|Flying armbar:c:U:5
+Pins|Hip switch:T01:R2|Leg weave:h:R1|Chest hold:T2:E2
+Striking|Combat jab:s:H|Overhand punch:s:H|Casting punch:sc:H`)
+more17(0,`
+Timing|Probe jab:s:E1|Counter jab:s:H|Check right hook:s:H
+Straight|Jab:s:H:1|Cross:s:H|Straight left:s:H
+Pressure|Body jab:s:B|Shift cross:s:H|Overhand left:s:H
+Parries|Rear hand parry:s:E0|Lead parry:s:E1|Cross-arm guard:sc:E2
+Hook lines|Lead hook:sc:H|Rear hook:sc:H|Leaping right hook:s:H
+Sneak shots|Lead shovel hook:sc:B|Split jab:s:H|Uppercut to hook:sc:H`)
+more17(1,`
+Checks|Low check:s:E0|High block:s:E2|Switch counter:s:H
+Knees|Long knee:s:B|Diagonal knee:c:B|Jumping knee:s:H
+Side kicks|Lead side kick:s:B|Rear side kick:s:B|Slide side kick:s:B
+Blitz|Shifting jab:s:H|Blitz cross:s:H|Hook to calf kick:s:L
+Round kicks|Inside round kick:s:L|Round kick to ribs:s:B|Double high kick:s:H
+Transitions|Punch feint:s:E1|Stance switch:s:E2|Switch kick to cross:s:H`)
+more17(2,`
+Long knees|Step knee:sc:B|Skip knee:sc:B|Scissor knee:s:H
+Clinching|Single collar tie:sc:E3|Double collar tie:c:E1|Clinch turn:c:E2
+Slicing|Rising elbow:c:H|Downward elbow:c:H|Jumping elbow:c:H
+Kick range|Lead leg kick:s:L|Long round kick:s:B|High switch kick:s:H
+Hand traps|Post and frame:s:E0|Hand trap:sc:E1|Cross elbow:c:H
+Balance|Body lock turn:c:E2|Outside sweep:c:D1|Kick catch trip:s:D2`)
+more17(3,`
+Leg control|Heel hook:l:U|Estima lock:l:U|Texas cloverleaf:l:U
+Guard locks|Armbar:u:U|Triangle:B01:U|Hip bump triangle:B0:U
+Neckties|Arm-in guillotine:B01 T5:U|Peruvian necktie:T5:U|Japanese necktie:T15:U
+Crucifix|Crucifix entry:T25:R4|Reverse crucifix armbar:T4:U|Bicep slicer:T124 B0:U
+Mount locks|No-gi Ezekiel:T3:U|S-mount armbar:T3:U|Mounted guillotine:T3:U
+Spinal locks|Body triangle squeeze:a:U|Banana split:T45:U|Twister:T4:U
+Pressure|São Paulo choke:T0:U|Can opener:T0:U|Von Flue choke:T2:U
+Traps|Electric chair:B1:U|Buggy choke:B2:U|Triangle armbar:B0 T3:U
+Guard play|Closed guard:B0:E2|Butterfly guard:B01:E1|X-guard sweep:B0:R1
+Leg entries|Single-leg X entry:B01:R6|Imanari roll:s:D6:5|Backside 50/50 entry:B01:R6
+Open guard|De La Riva sweep:B0:R1|Reverse De La Riva sweep:B01:R0|Berimbolo:B0:R4
+Leg passing|Leg drag:h:R2|Over-under pass:h:R2|Backstep pass:h:R2`)
+more17(4,`
+Outside|Single leg:s:D0|Head inside single:s:D1|Tree top single:s:D2
+Setups|Hand fight:sc:E1|Level change:s:E1|Slide-by:c:D5
+Tie-ups|Russian tie:sc:E3|Elbow pass:c:E1|Shuck by:c:D4
+Returns|Rear trip:c:D1|Lift and return:c:D2|Body lock suplex:c:D3
+Throws|Head and arm throw:c:D2|Hip toss:c:D1|Wrestling fireman’s carry:sc:D2
+Ride turns|Claw ride:T5:E0|Cross wrist ride:T5:R2|Leg ride:T5:R4`)
+more17(5,`
+Movement II|Aú sem mão:s:E2|Bananeira:s:E1|Macaco em pé:s:E0
+Evasion II|Esquiva baixa:s:E0|Queda de rins:s:E1|Esquiva de frente:s:E2
+Tricks|Chapéu de couro:s:H|Armada dupla:s:H|Folha seca:s:H:5
+Low game|Rasteira de chão:s:D0|Meia lua de chão:s:L|Tesoura de chão:s:D6
+Clinch|Cintura desprezada:c:E1|Banda de frente:c:D1|Balão de lado:c:D2
+Close kicks|Ponteira curta:s:B|Martelo cruzado:s:H|Queixada pulada:s:H`)
+more17(6,`
+Foot sweeps|Okuri-ashi-barai:c:D1|Sasae-tsurikomi-ashi:c:D2|Hiza-guruma:c:D0
+Goshi|Koshi-guruma:c:D1|Tsuri-goshi:c:D2|Ushiro-goshi:c:D3
+Pickups|Morote-gari:s:D0|Kuchiki-taoshi:sc:D1|Kibisu-gaeshi:sc:D1
+Turnovers|Yoko-guruma:c:D2|Yoko-wakare:c:D3|Yoko-gake:c:D1
+Arm pins|Ude-gatame:T2:U|Hiza-gatame:B0 T2:U|Waki-gatame:T2:U
+Osaekomi|Kami-shiho-gatame:T2:E0|Ushiro-kesa-gatame:T12:R2|Kuzure-kesa-gatame:T2:E2`)
+more17(7,`
+Leg ties|Inside leg triangle:l:E0|Knee bar roll:T16:R6|Achilles lock:l:U
+Leg control|Outside leg triangle:l:E1|Double ankle lock:l:U|Reverse heel hook:l:U
+Clinch shots|Overhook:c:E1|Cross ankle pick:c:D1|High single:sc:D2
+Throws|Belt throw:c:D2|Back arch throw:c:D3|Rolling hip throw:c:D2
+Top ride|Cross body ride:T1:R2|Arm triangle control:T2:E0|Scarf hold switch:T2:R3
+Combat|Clinch uppercut:c:H|Body cross:s:B|Overhand to double:s:D2`)
+
 const tech16=Object.create(null), byStyle16=styles.map(()=>[])
 routes16.forEach((set,i)=>set.forEach(([lane,...links],j)=>links.forEach((str,d)=>{
  const [name,where,type,n]=str.split('|'),key='tech'+i+j+d
@@ -2412,7 +2619,7 @@ function works16(t,x){
  return t.where.split(' ').some(s=>s[0]===a&&(s.length===1||s.includes(String(x.mat15||0))))
 }
 function effect16(t){
- let s=t.type;return s==='U'?'Submission attempt':s[0]==='D'?'Takedown to '+mat15[+s[1]]:s[0]==='R'?'Transition to '+mat15[+s[1]]:['Head strike','Body strike','Leg strike']['HBL'.indexOf(s)]
+ let s=t.type;return s[0]==='E'?effects17[s[1]][0]:s==='U'?'Submission attempt':s[0]==='D'?'Takedown to '+mat15[+s[1]]:s[0]==='R'?'Transition to '+mat15[+s[1]]:['Head strike','Body strike','Leg strike']['HBL'.indexOf(s)]
 }
 function learn16(key){
  let t=tech16[key],g=game
@@ -2422,19 +2629,10 @@ function learn16(key){
 }
 function inspect16(key){
  let t=tech16[key],g=game,have=owns16(g,t),cost=price16(g,t),req=lock16(g,t)
- let effect=t.type==='U'?('+'+[3,5,8][t.d]+' percentage points to finish a successful exchange.'):t.type[0]==='R'?'On success you take top position without a strike.':t.type[0]==='D'?'On a won exchange, '+[60,66,72][t.d]+'% base chance to complete the takedown.':'Targets '+['the head','the body','the legs']['HBL'.indexOf(t.type)]+' with '+[5,12,20][t.d]+'% extra impact.'
+ let effect=t.type[0]==='E'?effects17[t.type[1]][1]:t.type==='U'?('+'+[3,5,8][t.d]+' percentage points to finish a successful exchange.'):t.type[0]==='R'?'On success you take top position without a strike.':t.type[0]==='D'?'On a won exchange, '+[60,66,72][t.d]+'% base chance to complete the takedown.':'Targets '+['the head','the body','the legs']['HBL'.indexOf(t.type)]+' with '+[5,12,20][t.d]+'% extra impact.'
  sheet13('<div class=bio16><small>'+styles[t.i]+' / '+t.lane+' · '+(t.d+1)+'/3</small><h1>'+t.name+'</h1><b>'+effect16(t)+' · '+t.gas+' gas</b><p>'+effect+'</p><small>Available from</small><p>'+condition16(t)+'</p></div><p>Choose it in Interactive or paused Live. Your fighter can also use it in simulations.</p><div class=row><small>Foundation '+t.min+'</small><b>'+g.xp+' XP left</b></div>'+node(have?'✓ Learned':req|| (g.xp<cost?'Need '+(cost-g.xp)+' more XP':'Learn '+t.name),cost+' XP · Permanent',"learn16(\u0027"+key+"\u0027)",have||!!req||g.xp<cost||g.retired14,have))
 }
-function moveMap16(g,i){
- const all=byStyle16[i],n=all.filter(t=>owns16(g,t)).length
- return '<div class="row hint16"><small>Learn from left to right</small><b>'+n+' / '+all.length+'</b></div>'+routes16[i].map(([lane],j)=>{
-  let row=all.filter(t=>t.j===j)
-  return '<div class=path16><div class=row><h3>'+lane+'</h3><small>'+row.filter(t=>owns16(g,t)).length+' / 3</small></div><div class=links16>'+row.map(t=>{
-    let have=owns16(g,t),lock=lock16(g,t),fee=price16(g,t)
-    return '<button id=move'+t.key+' class="n16 '+(have?'got16':lock?'locked16':'open16')+'" onclick="inspect16(\''+t.key+'\')"><small>'+(t.type==='U'?'SUB':t.type[0]==='R'?'MOVE':t.type[0]==='D'?'TD':['HEAD','BODY','LEG']['HBL'.indexOf(t.type)])+'</small><span>'+t.name+'</span><em>'+(have?'✓ Learned':lock?lock.startsWith('Learn')?'Locked':'Base '+t.min:fee+' XP')+'</em></button>'
-  }).join('')+'</div></div>'
- }).join('')+'<details><summary>How to use moves</summary><p>Unlock any route with XP. Each step needs foundation 30, 40 or 50. Your primary and secondary styles cost less. Tap a move to see where it works. When you reach that position it appears above the other calls in Interactive and paused Live.</p></details>'
-}
+
 function detail16(i,j,d){
  let g=game,[name,desc,have,c,req,code]=skill13(g,i,j,d)
  let content='<div class=bio16><small>'+styles[i]+' / '+['Control','Finish','Defense'][j]+'</small><h2>'+esc(name)+'</h2><p>'+desc+'</p><b>'+g.xp+' XP available</b></div>'
@@ -2448,8 +2646,8 @@ function detail16(i,j,d){
 }
 function tree12(g,i){
  let t=g.skills[i],n=g.master[i].slice(0,3).filter(Boolean).length,cap=t.value>=t.cap
- let h='<div class="foundation13 base16"><div class=row><div><small>Foundation</small><br><strong>'+t.s+' · '+t.value+'/'+t.cap+'</strong></div><button '+(cap||g.xp<t.cost?'disabled':'')+' onclick="trainBase13('+i+')">'+(cap?'Max':'+'+Math.min(2,t.cap-t.value)+' / '+t.cost+' XP')+'</button></div><progress value='+t.value+' max='+t.cap+'></progress></div><div class="strip switch16">'+['Moves','Development'].map((v,k)=>btn(v,'tab16='+k+';draw()',tab16===k)).join('')+'</div>'
- if(!tab16)return h+moveMap16(g,i)
+ let h='<div class="foundation13 base16"><div class=row><div><small>Foundation · '+g.xp+' XP</small><br><strong>'+t.s+' · '+t.value+'/'+t.cap+'</strong></div><button '+(cap||g.xp<t.cost?'disabled':'')+' onclick="trainBase13('+i+')">'+(cap?'Max':'+'+Math.min(2,t.cap-t.value)+' / '+t.cost+' XP')+'</button></div><progress value='+t.value+' max='+t.cap+'></progress></div><div class="strip switch16">'+['Skill wheel','Development'].map((v,k)=>btn(v,'tab16='+k+';draw()',tab16===k)).join('')+'</div>'
+ if(!tab16)return h+wheel17(g,i)
  h+='<div class=map13>'
  for(let j=0;j<3;j++){
  h+='<div class=trail13><small>'+['Control','Finish','Defense'][j]+'</small>'
@@ -2464,15 +2662,8 @@ function tree12(g,i){
 function arsenal16(g,x){
  return (g.library16||[]).map(k=>tech16[k]).filter(t=>t&&works16(t,x))
 }
-function options15(x){return arsenal16(game,x).map(t=>t.key).concat(standard15(x))}
-function actions15(g){
- let x=g.live,opts=options15(x),n=opts.filter(k=>tech16[k]).length
- const grid=(v,off)=>'<div class=buttons15>'+v.map((a,k)=>{
- let t=tech16[a], [label,cost]=t?[t.name,t.gas]:calls15[a]||[a,4]
- return '<button '+(g.energy<cost?'disabled':'')+' class="'+(t?'learned16 ':'')+(t?t.type==='U'?'sub15':'':!calls15[a]?'sub15':'')+'" onclick="act15('+(k+off)+')">'+esc(label)+'<span>'+(a==='breathe'?'+6 gas':a==='cover'?'Reduce risk':(t?effect16(t)+' · ':calls15[a]?'':'SUB · ')+'−'+cost+' gas')+'</span></button>'
- }).join('')+'</div>'
- return '<section class=actions15><div class=row><small>'+esc(pos15(x))+'</small><small>Gas '+Math.floor(g.energy)+'</small></div>'+(n?'<div class=tag16>★ Learned moves</div>'+grid(opts.slice(0,n),0)+'<div class=tag16>Standard calls</div>':'')+grid(opts.slice(n),n)+'</section>'
-}
+function options15(x){return arsenal16(game,x).map(t=>t.key).concat(standard15(x),extraCalls17(x))}
+
 function autoTech16(g,x,style,focus){
  if(!g.library16?.length||Math.random()>.23)return null
  let a=arsenal16(g,x).filter(t=>styles[t.i]===style&&t.gas<=g.energy&&(!focus||focus===4||['H','B','L','', 'D','U','R','HBL'][focus-1]?.includes(t.type[0])))
@@ -2480,6 +2671,7 @@ function autoTech16(g,x,style,focus){
 }
 function attempt16(t,x,r,s,d,g,clutch){
  let type=t.type,rank=t.d,msg=t.name,stop=''
+ if(type[0]==='E')return tactic17(t,x,r,g);
  if(type==='U'){
   s[10]++
   let rate=.062+[.03,.05,.08][rank]+(x.mat15===4?.07:x.mat15===3?.04:0)+clutch
@@ -2512,7 +2704,7 @@ hair12.push('#442d23','#b09363','#281e39')
 const faceFields16=[
  [['skin','Complexion',['Fair','Warm','Tan','Brown','Deep','Dark','Peach','Bronze','Umber']],['shape','Face shape',['Classic','Broad','Narrow','Square','Long']],['eye','Eyes',['Brown','Blue','Green','Gray','Hazel','Black']],['brow','Brows',['Straight','Angled','Heavy','Thin']],['nose','Nose',['Straight','Wide','Boxer','Slim']],['ears','Ears',['Regular','Cauliflower','Small','Wide']]],
  [['cut','Hair',looks12],['hue','Hair color',['Black','Brown','Blonde','Copper','Silver','Chestnut','Sandy','Plum']],['facial','Facial hair',['Clean','Full beard','Stubble','Mustache','Goatee','Short boxed','Chin strap']],['band','Headband',['None','Volt','Red','Ice','White','Gold','Black']]],
- [['mark','Face detail',['Clean','Scar','Ink','Brow slit','Freckles','Nose tape','Cheek scar','Eye black']],['ink','Neck ink',['None','Bolt','Stripes','Star','Laurel','Wings']],['shirt','Walkout color',['Black','Red','Blue','Lime','White','Gold','Teal','Purple','Orange']],['top','Walkout cut',['Crew','Singlet','Hoodie','V-neck']],['build','Build',['Athletic','Lean','Heavy','Compact']]]
+ [['mark','Face detail',['Clean','Scar','Ink','Brow slit','Freckles','Nose tape','Cheek scar','Eye black']],['ink','Neck ink',['None','Bolt','Stripes','Star','Laurel','Wings']],['shirt','Walkout color',['Black','Red','Blue','Lime','White','Gold','Teal','Purple','Orange']],['top','Walkout cut',['Crew','Singlet','Hoodie','V-neck','Zip jacket','Rash guard','Varsity']],['build','Build',['Athletic','Lean','Heavy','Compact']],['cutFit','Fit',['Regular','Fitted','Relaxed']],['pattern','Design',['Solid','Twin stripes','Split','Chevron','Fight kit']]]
 ]
 const fields16=faceFields16.flat()
 function lookControls16(){
@@ -2562,13 +2754,11 @@ function portrait12(v={}){
  'M25 42Q17 17 29 13L39 8L43 10L59 5L58 9Q80 11 75 42L65 25L50 22L37 28L39 23L31 26Z',
  'M24 46L17 33L20 34Q14 17 35 11L32 7L46 9Q61 1 71 14L76 12L74 18Q85 21 77 42L75 50L68 36L65 22Q62 29 51 35L53 28L38 35L41 26L29 39L30 32Z'][cut]||''
  const silhouette=`<defs><linearGradient id="${uid}s" x2=".88" y2=".5"><stop stop-color="${s}"/><stop offset=".55" stop-color="${s}"/><stop offset="1" stop-color="${dark}"/></linearGradient><linearGradient id="${uid}l" x2=".78" y2=".2"><stop stop-color="${sun}" stop-opacity=".34"/><stop offset=".56" stop-color="${sun}" stop-opacity="0"/><stop offset="1" stop-color="#130f17" stop-opacity=".14"/></linearGradient></defs>`
- let shirtline=['M38 81Q50 94 62 81','M36 81Q50 103 64 81','M37 79L50 93L63 79','M38 81L50 94L62 81'][v.top]||'M38 81Q50 94 62 81'
- let shoulders='M3 108Q5 93 15 91L31 85L37 81Q50 90 63 81L69 85L85 91Q95 93 97 108Z'
+ let shirtline='';
  let back=([2,12,13].includes(cut)?P('M23 27Q23 53 16 81L25 75L24 86L47 79L70 85L70 78L84 83Q77 67 77 25Z',hair):'')+(cut===6?P('M36 15Q28 3 44 2Q65 -2 63 15',hair):'')
- let outfit=P(shoulders,v.top===1?s:shirt)+P('M35 57L35 78L28 86L50 99L72 86L65 78L65 57Z',s)+P('M35 62L35 71L51 90L65 77L65 60Z',dark,.55)+mirrorPair(L('M35 74L43 88',dark,1,.25))
+ let outfit=P('M35 57L35 78L22 90L50 103L78 90L65 78L65 57Z',s)+P('M35 62L35 71L51 90L65 77L65 60Z',dark,.55)+mirrorPair(L('M35 74L43 88',dark,1,.25))
  let ink=['','M33 79L39 76L36 82L41 80L36 87L38 82L33 84Z','M32 81L38 78L33 84L39 81L34 86Z','M36 76L37 79L41 79L38 81L39 85L36 83L33 85L34 81L31 79L35 79Z','M33 85L32 79L35 81L34 75L37 79L40 75L38 82Z','M29 84L35 77L36 81L41 83L35 83L33 87Z'][v.ink]||''
- outfit+=mirrorPair(P(ink,'#172033',.82))+P(shirtline+(v.top===1?'L77 88L82 108H18L23 88Z':'L85 91Q95 93 97 108H3Q5 93 15 91Z'),shirt)+L(shirtline,'#000',2,.45)+mirrorPair(P('M29 86L19 100L32 94L46 96Z',sun,.1)+L('M23 94L20 107','#000',.7,.23))
- if(v.top===2)outfit+=mirrorPair(P('M13 92Q15 76 34 76L50 96L49 105L36 96L20 95Z',shirt)+P('M17 90L45 98L31 81Z','#080b17',.3)+L('M38 94L39 108','#eee',.9,.8))
+ outfit+=mirrorPair(P(ink,'#172033',.82))+jersey17(v,uid,shirt,s)
  let earsvg=mirrorPair(`<g transform="translate(28 45) scale(${ears}) translate(-28 -45)">${P('M29 45Q19 32 22 48L25 57Q28 60 31 56Z',s)}${L('M24 45Q25 42 27 46L26 50L28 54',dark,v.ears===1?3:1,.4)}${v.ears===1?P('M22 43Q26 39 27 48Q22 53 24 46Z',sun,.4):''}</g>`)
  let structure=P(outline,s)+P(outline,'url(#'+uid+'l)')+P('M50 13Q78 11 74 42L72 53L67 68L56 78L49 77L56 73L61 66L57 59L68 51L64 44L69 39L64 24Z',dark,.25)+mirrorPair(P('M28 46L37 51L45 50L34 57L29 55Z',sun,.14)+P('M30 56L39 60L42 69L34 65Z',dark,.13))
  let eyes=mirrorPair(P('M28 39L42 38L48 42L45 52L41 46L32 48Z',dark,.3)+P('M31 45Q38 40 44 45Q38 48 31 45','#fff5e6',.78)+`<circle cx="38.5" cy="44.5" r="1.96" fill="${iris}"/><circle cx="38.5" cy="44.6" r="1.1" fill="#170f14"/><circle cx="38" cy="44" r=".39" fill="white"/>`+L('M31 45Q37 40.8 44 45',dark,.98,.95)+L('M34 47L41 48',dark,.5,.38)+L(v.brow===1?'M30 39L34 36L45 40':'M30 40L34 38L45 39.4',hair,[2.4,2.6,3.7,1.4][v.brow]||2.4,.93))
@@ -2580,7 +2770,7 @@ function portrait12(v={}){
  let mouth=P('M41 65Q49 63 59 65L54 68L46 68Z','#a45950',.72)+L('M41 65L50 65.5L59 65',dark,.96)+L('M46 69L54 69',dark,.8,.42)
  let hairdo=P(haircap,hair)+(cut===5?Array.from({length:7},(_,i)=>L('M'+(38+i*4)+' 11L'+(30+i*6.6)+' 24',sun,.8,.36)).join(''):cut===10?Array.from({length:10},(_,i)=>L('M'+(34+i*3.7)+' 15Q'+(24+i*5)+' 20 '+(27+i*5.1)+' '+(30+i%3*3),hair,3.9)).join(''):cut===4?'':P('M30 18Q45 8 64 15L46 14Z',sun,.12))
  let details=(marks14[v.mark]||[null,null,null,null,null,L('M44 51L56 51','#f6ebdc',3.8),L('M61 50L68 56','#cc826c',1.4),mirrorPair(L('M32 51L41 52','#1c191e',3.2))][v.mark]||'')+(band?P('M24 25Q50 20 76 25L75 32Q50 27 25 32Z',band):'')
- return `<svg class="face12" role="img" aria-label="Fighter portrait" viewBox="0 0 100 108">${silhouette}${back}<g transform="translate(50 0) scale(${body} 1) translate(-50 0)">${outfit}</g><g transform="translate(50 0) scale(${W} ${H}) translate(-50 0)">${earsvg+structure+eyes+nose+fuzz+mouth+hairdo+details}</g></svg>`
+ return `<svg class="face12" role="img" aria-label="Fighter portrait" viewBox="0 0 100 108">${silhouette}${back}<g transform="translate(50 0) scale(${body*.965} 1) translate(-50 0)">${outfit}</g><g transform="translate(50 0) scale(${W} ${H}) translate(-50 0)">${earsvg+structure+eyes+nose+fuzz+mouth+hairdo+details}</g></svg>`
 }
 
 // Append-only kit indices. The same cut, trim and graphics render on the fight HUD.
@@ -2623,9 +2813,9 @@ function trunks9(i){
 let rack16=0
 function wardrobe9(g){
  let b=g.brand,items=kits9.map((k,i)=>i).filter(i=>rack16===0?i>=15:rack16===1?i<15:b.kits.includes(i))
- return '<div class=row><h2>Fight shorts</h2><b>◉ '+g.kit.coins+'</b></div><p class=fine16>Equipped · '+kits9[b.gear][0]+' · Cosmetic only</p><div class="strip switch16">'+['New · 12','Classic','Owned'].map((s,i)=>btn(s,'rack16='+i+';preview=-1;redraw()',rack16===i)).join('')+'</div><div class="grid rack16">'+items.map(i=>{
+ return '<div class=row><h2>Fight shorts</h2><b>◉ '+g.kit.coins+'</b></div><p class=fine16>Equipped · '+kits9[b.gear][0]+' · Cosmetic only</p>'+btn('Fitting room →','tryOn17('+b.gear+')')+'<div class="strip switch16">'+['New · 12','Classic','Owned'].map((s,i)=>btn(s,'rack16='+i+';preview=-1;redraw()',rack16===i)).join('')+'</div><div class="grid rack16">'+items.map(i=>{
  let [name,,,mark,cost]=kits9[i]
- return '<article class="'+(b.gear===i?'using16':'')+'"><svg viewBox="22 77 56 40" role="img" aria-label="'+name+'"><g stroke="#06080c">'+trunks9(i)+'</g></svg><b>'+name+'</b>'+(b.gear===i?'<small>✓ Equipped</small>':b.kits.includes(i)?btn('Wear','wear9('+i+')'):preview===i?btn('Confirm ◉ '+cost,'wear9('+i+')',true)+btn('Cancel','preview=-1;redraw()'):'<button '+(g.kit.coins<cost?'disabled':'')+' onclick="preview='+i+';redraw()">◉ '+cost+' · '+(g.kit.coins<cost?'Locked':'Unlock')+'</button>')+'</article>'
+ return '<article class="'+(b.gear===i?'using16':'')+'"><svg viewBox="22 77 56 40" role="img" aria-label="'+name+'"><g stroke="#06080c">'+trunks9(i)+'</g></svg><b>'+name+'</b><button class=try17 onclick="tryOn17('+i+')">Try on</button>'+(b.gear===i?'<small>✓ Equipped</small>':b.kits.includes(i)?btn('Wear','wear9('+i+')'):preview===i?btn('Confirm ◉ '+cost,'wear9('+i+')',true)+btn('Cancel','preview=-1;redraw()'):'<button '+(g.kit.coins<cost?'disabled':'')+' onclick="preview='+i+';redraw()">◉ '+cost+' · '+(g.kit.coins<cost?'Locked':'Unlock')+'</button>')+'</article>'
  }).join('')+'</div>'+vip14(g)
 }
 
@@ -2945,6 +3135,587 @@ function replyPreview16(p){
  return '<button class=reply16 onclick="react('+p.id+',1)"><strong>'+esc(a)+'</strong> '+esc(t)+'</button>'
 }
 
+
+// League IDs 0–2 keep their original board addresses. The tier is independent of the league ID.
+const orgs17=[
+ {tier:1,pay:700,cut:0,tag:'Midwest',cities:cities[0]},
+ {tier:2,pay:4500,cut:85,tag:'North America',cities:cities[1]},
+ {tier:3,pay:22000,cut:0,tag:'World',cities:cities[2]},
+ {tier:1,pay:850,cut:28,tag:'West Coast',cities:['Portland','Seattle','San Diego','Oakland','Tacoma','Sacramento']},
+ {tier:1,pay:1050,cut:52,tag:'South',cities:['Houston','Mobile','Jacksonville','Tampa','Austin','New Orleans']},
+ {tier:2,pay:5400,cut:110,tag:'Atlantic',cities:['Dublin','Boston','Liverpool','Lisbon','Brooklyn','Manchester']}
+]
+const idx17=(d,k)=>d*3+k%3+(k>=3?24:0),code17=k=>k%3+(k>=24?3:0),div17=k=>Math.floor((k%24)/3),tier17=k=>orgs17[code17(k)].tier
+const leagueName17=n=>leagues[n+1],tierName17=n=>['Amateur','Local','Regional','World'][n]
+function filters17(k){
+ return '<div class=pick13><select aria-label="League" onchange="focusBoard=idx17('+div17(k)+',+this.value);draw()">'+[0,3,4,1,5,2].map(j=>'<option value="'+j+'" '+(code17(k)===j?'selected':'')+'>'+leagueName17(j)+'</option>').join('')+'</select><select aria-label="Weight class" onchange="focusBoard=idx17(+this.value,'+code17(k)+');draw()">'+divisions.map((s,i)=>'<option value="'+i+'" '+(div17(k)===i?'selected':'')+'>'+s+'</option>').join('')+'</select></div>'
+}
+const surnames17='Hale Keane Edwards Sosa Yang Toma Estevez Rios Boone Ricci Sanz Velez Moss Yoon Grantley Murphy Ferrer Badu Volkov Mendez Ramos Fraser White Devine Blake Hill Barker Fox Reedley Alvarez Holt Ortizano Nagar Choi Okada Sato Villar Suh Tran Zhu Morris Barreto Tate Mota Parra Lopes Ali Beard Hodge Davies Silvares Bishop Duncan Perry Dean Cruzado Sutton Roy Salas Hunt Duran Dale Jang Everett Teixeira Vale Collins Ono Oakley Benali Bauer Finch Laurent Salah Foxwell Carver Mercer Moreno Lane Winters Andrade Griffin Milo'.split(' ')
+const names17='Abel Diego Reid Jae Axel Silas Cole Marco Nathan Malik Rafael Aaron Riley Ken Niko John Kade Kai Jean Marcelo Leo Miguel Damon Malikah Sami Igor Zain Ezra Aki Kian Rowan Jorge Damon Coleton Nils Oscar Tino Kaito Toby River Nolan Cain Koji Arthur Theo Julian Drew Alex Ellis Ryder Bryce Gabe Asa Milo Carter Aidan Vaughn Rui Tyrell Asael Pedro Andy Elias Karim Ivan Soren Nikolai Raul Roman Milan Luca Curtis Rory Saul Benny Tony Alexei Johnnie Samir Rafa Jose Joao Joji Khalid Luis Arturo Matteo Don Leon Edgar'.split(' ')
+function nextName17(id,seed){let n=(id-1297)*79+seed;return names17[n%names17.length]+' '+surnames17[Math.floor(n/names17.length)%surnames17.length]}
+function worldInit(g){
+ let w=g.world??={serial:0,seed:rand(1296),time:g.week,start:g.week,boards:[],events:[],watch:[],retired:[]}
+ if(w.format17===1)return
+ if(g.stage)g.promo17??=g.stage-1
+ if(!g.stage&&g.local10&&g.roster.length===8){
+  let extras=stock.fighters.slice(8).map((f,i)=>({...f,rating:35-i}))
+  populate({roster:extras,bio:{}})
+  g.roster.push(...extras)
+ }
+ let own=active(g)
+ // This also expands 1.6 saves without moving the player or replacing any previously followed fighter.
+ for(let k=0;k<orgs17.length*divisions.length;k++){
+  const b=w.boards[k]??={list:[],line:[]}
+  let arr=k===own?g.roster:b.list
+  if(k===own)for(let f of arr)if(f&&!f.uid){f.uid=++w.serial;f.streak=0}
+  while(arr.length<19)arr.push(recruit(g,k,arr.length))
+  if(!b.line.length)reign(g,k,w.time)
+ }
+ w.format17=1
+}
+function schedule(g,at){
+ let n=Math.max(0,at-g.world.start-1),id=n%6,seq=Math.floor(n/6),group=seq%2,cycle=Math.floor(seq/2),bouts=[],tour=orgs17[id]
+ for(let j=0;j<4;j++){
+  let idx=idx17((group*4+(j+cycle)%4),id),list=roster(g,idx)
+  let p=j===0?0:1+((cycle*5+j*4+idx)%17)
+  if(!list[p]||!list[p+1])p=list.findIndex((x,i)=>i>0&&x&&list[i+1])
+  if(p>=0)bouts.push({idx,p,left:list[p],right:list[p+1]})
+ }
+ return {at,city:tour.cities[(seq+id)%tour.cities.length],league:leagueName17(id),bouts}
+}
+function eligible17(g,id){
+ const c=orgs17[id]
+ return !!c&&g.phase==='home'&&!g.retired14&&(g.stage?g.rank===0&&c.tier===g.stage+1:count14(g)>=5&&c.tier<3&&interest14(g)>=c.cut)
+}
+function pro14(i){let id=i-1,g=game;if(g.stage||!eligible17(g,id)||!confirm('Turn pro with '+leagueName17(id)+'? Your amateur record will stay on your profile.'))return
+ g.ad14=g.draws||0;signUp(g,id)}
+function signUp(g,next){
+ let id=next??(g.stage?g.stage:(g.entry14||0)-1)
+ if(!eligible17(g,id))return
+ let w=g.world,old=active(g)
+ if(old>=0){
+  let b=w.boards[old];b.list=g.roster.filter(Boolean);b.list.push(recruit(g,old,18,true));reignAfterVacancy(b,w.time)
+ }
+ g.msg14=null;g.offers17=null;g.ind.deal=null;g.ind.run=0;g.ind.counter=false;g.stage=orgs17[id].tier;g.promo17=id;delete g.entry14
+ let k=active(g),b=w.boards[k]
+ g.rank=18;focusBoard=-1;g.roster=b.list.slice(0,18);g.roster.push(null);b.list=[]
+ g.lastOffer17=null;g.ind.spoken=-1
+ comment16(g,postFeed(g,leagueName17(id),g.n+' has signed. First stop, the '+g.division.toLowerCase()+' rankings.',0,true),'sign')
+ tab=0;draw();scrollTo(0,0)
+}
+function offers14(g){
+ let h='<div class=offers16><small>Scout interest · '+Math.floor(interest14(g))+'</small>'
+ for(let id of [0,3,4,1,5]){
+  let c=orgs17[id]
+  h+=node(leagueName17(id),tierName17(c.tier)+' · '+c.tag+' · $'+c.pay.toLocaleString()+' base'+(eligible17(g,id)?'':' · Need '+c.cut+' interest'),'pro14('+(id+1)+')',!eligible17(g,id))
+ }
+ return h+'<p>Win a regional title to sign with Global Fight League. Local champions can choose either regional league.</p></div>'
+}
+function matches(g){
+ if(!g.stage)return [Math.max(0,g.rank-1)]
+ if(!g.rank)return [1,2,3]
+ if(g.rank===1)return [0,2,3]
+ const jump=g.ind.run>=2||g.life.buzz>=50?5:3
+ let rival=g.roster.findIndex((f,i)=>i>0&&i<g.rank&&g.rank-i<=jump&&f&&g.feuds.some(q=>q.name===f.name&&q.heat>=20))
+ let flex=g.week%2===0?[g.rank+1,g.rank-2,g.rank+2]:[g.rank-2,g.rank+1,g.rank+2]
+ return [...new Set([g.rank-1,Math.max(1,g.rank-jump),rival,...flex])].filter(i=>i>0&&g.roster[i]).slice(0,3)
+}
+function offersNow17(g){
+ let key=[g.week,g.history.length,g.stage,g.rank].join('.')
+ if(g.offers17?.key===key)return g.offers17
+ let rows=matches(g).map(i=>({i,f:g.roster[i]})).filter(q=>q.f)
+ if(!g.stage){
+  let i=matches(g)[0],base=g.roster[i]
+  for(let j=0;j<2;j++){
+   let f={name:nextName17(1297+rand(4200),g.world.seed),style:styles[rand(8)],rating:Math.min(96,Math.max(28,base.rating+(j?6:-3)))}
+   if(rows.some(q=>q.f.name===f.name))f.name+=' Jr.'
+   populate({roster:[f]});rows.push({i,f})
+  }
+ }
+ return g.offers17={key,rows,passes:0}
+}
+function decline17(k){
+ let g=game
+ if(g.phase!=='home'||g.rest||g.retired14)return
+ let box=offersNow17(g),r=box.rows[k]
+ if(!r||r.no)return
+ let odds=Math.min(85,25+20*box.passes+Math.min(20,g.life.buzz*.2))
+ if(!confirm('Decline '+r.f.name+' for this week? '+Math.round(odds)+'% chance it leaks. A leak costs reputation and trust.'))return
+ r.no=true;box.passes++;g.no17=(g.no17||0)+1
+ if(Math.random()*100<Math.round(odds)){
+  let hit=2+box.passes;trend8(g,'Fight declined',-hit,2);cred15(g,'Decline leaked',-hit,1,-2);friction(g,r.f.name,12)
+  g.lastOffer17='The offer leaked. Reputation −'+hit+' · Trust −'+hit+'. '+r.f.name+' called you out.'
+  let p=postFeed(g,r.f.name,g.n+', '+line16(g,'duck'),r.f.uid,true)
+  comment16(g,p,'leak')
+ }else g.lastOffer17='Declined '+r.f.name+'. The matchmaker kept it private.'
+ redraw();document.querySelector('.askNote17')?.scrollIntoView({block:'center'})
+}
+function accept17(k){
+ let g=game,r=offersNow17(g).rows[k]
+ if(!r||r.no||g.rest||g.phase!=='home'||g.retired14||g.stage&&!g.ind.deal?.left)return
+ if(g.stage&&g.roster[r.i]?.uid!==r.f.uid){g.offers17=null;draw();return}
+ let old=g.roster[r.i];if(!g.stage)g.roster[r.i]=r.f
+ book(r.i);if(g.phase==='home'){g.roster[r.i]=old;return}
+ g.lastOffer17=null;scrollTo(0,0)
+}
+function newOffers17(){if(game.phase!=='home'||game.retired14)return;game.lastOffer17=null;game.offers17=null;skip8(7,'rest');scrollTo(0,0)}
+function fightList17(g){
+ if(g.retired14)return legacy14(g)
+ let h='<h2>Matchmaking</h2><small>'+esc(league())+' · '+esc(g.division)+'</small>'
+ if(!g.stage&&count14(g)>=5)h+='<details class=feat14 '+(limit14(g)?'open':'')+'><summary>Turn pro · '+count14(g)+' amateur bouts</summary>'+offers14(g)+'</details>'
+ if(!g.stage&&limit14(g))return h
+ if(g.stage&&!g.rank&&g.stage<3)h+='<article class=moveup17><small>Title secured</small><h2>Move up or defend</h2>'+orgs17.map((t,i)=>eligible17(g,i)?node(leagueName17(i),tierName17(t.tier)+' · $'+t.pay.toLocaleString()+' base · Vacate your belt','promote17('+i+')'):'').join('')+'</article>'
+ if(g.rest)return h+'<p>'+g.rest+' week hold. You can book again once cleared.</p>'+btn('Recovery →','rest12()',true)
+ if(g.stage){h+=deal9(g);if(!g.ind.deal?.left)return h+'<p>Sign a contract to receive offers. A win can also earn a performance bonus.</p>'}
+ let box=offersNow17(g)
+ h+='<p class=fine17>Pick one opponent. Passing can leak. More passes this week increase the risk.</p>'
+ if(g.lastOffer17)h+='<div role=status class="notice17 askNote17">'+esc(g.lastOffer17)+'</div>'
+ if(!g.stage&&g.rematch14&&!box.passes)h+=btn('Request rematch · '+esc(g.rematch14.name),'game.offers17=null;swap14()')
+ h+=box.rows.map(({i,f,no},k)=>no?'<div class=passed17>Passed · '+esc(f.name)+'</div>':'<article class=ask17><small>'+(!g.rank||!i?'TITLE BOUT':g.stage?'Rank #'+i:'Amateur')+' · '+(g.stage&&(!g.rank||!i)?5:3)+' × '+(g.stage?5:3)+' MIN</small><div class=faceRow17>'+face13(f.name)+'<div><h2>'+esc(f.name)+'</h2>'+esc(f.style)+' · '+f.rating+' OVR'+(g.stage?' · '+f.w+'–'+f.l:'')+'</div></div>'+scout(f)+'<div class=two17>'+btn('Accept fight','accept17('+k+')',true)+btn('Decline','decline17('+k+')')+'</div></article>').join('')
+ return h+btn('Refresh offers · Rest 1 week','newOffers17()')+'<p class=fine17>Weekly expenses apply. Some opponents may be offered again.</p>'
+}
+
+function reignAfterVacancy(b,at){b.line.unshift({name:b.list[0].name,at})}
+function promote17(i){if(confirm('Vacate your belt and change promotions?'))advance(i)}
+
+let page17=0,selected17='',wheelStyle17=-1,show17=35
+function openWheel17(i,k){
+ if(!routes16[i])return
+ if(k==='prev'||k==='next'){
+  const pages=Math.ceil(routes16[i].length/6)
+  page17=(page17+pages+(k==='prev'?-1:1))%pages
+  k=byStyle16[i].find(x=>x.j===page17*6&&!owns16(game,x))?.key||byStyle16[i][page17*18].key
+ }
+ const t=tech16[k];if(!t||t.i!==i)return
+ page17=Math.floor(t.j/6);branch=i;wheelStyle17=i;selected17=k;tab16=0
+ redraw();reveal17()
+}
+function focusLane17(i,j){
+ let t=byStyle16[i].filter(v=>v.j===j)
+ openWheel17(i,(t.find(v=>!owns16(game,v))||t[2]).key)
+}
+function skillFind17(){
+ sheet13('<h2>Move library</h2><input type=search aria-label="Find techniques" id=find17 placeholder="Move, style or position" oninput="searchTech17(this.value)"><div id=search17></div>')
+ show17=35;searchTech17('');$('find17').focus()
+}
+function searchTech17(q){
+ let list=Object.values(tech16).filter(t=>[t.name,t.lane,styles[t.i],effect16(t),condition16(t)].join(' ').toLowerCase().includes(q.trim().toLowerCase()))
+ let n=list.length
+ $('search17').innerHTML='<p>'+n+' matches'+(n>show17?' · Showing the first '+show17:'')+'</p>'+list.slice(0,show17).map(t=>node(t.name,styles[t.i]+' · '+t.lane+' · '+(owns16(game,t)?'Learned':price16(game,t)+' XP'),"dismiss13();openWheel17("+t.i+",'"+t.key+"')")).join('')+(n>show17?btn('Show more moves',"show17+=35;searchTech17($('find17').value)"):'')
+}
+function kind17(t){return ({H:'Head strike',B:'Body strike',L:'Leg strike',U:'Submission',R:'Transition',D:'Takedown',E:'Tactic'})[t.type[0]]}
+function wheel17(g,i){
+ let all=byStyle16[i],n=routes16[i].length/6,t=tech16[selected17]
+ if(wheelStyle17!==i||!t||t.i!==i||page17!==Math.floor(t.j/6)){
+  wheelStyle17=i;t=all.find(a=>!owns16(g,a)&&!lock16(g,a))||all.find(a=>!owns16(g,a))||all[0];selected17=t.key;page17=Math.floor(t.j/6)
+ }
+ let paths=routes16[i].slice(page17*6,page17*6+6),svg='',controls=''
+ const position=(a,r)=>[180+Math.cos(a)*r,180+Math.sin(a)*r]
+ let angles=paths.map((_,j)=>Math.PI*j/3-Math.PI/2)
+ function style(a,r){let [x,y]=position(a,r);return 'style="left:'+x/3.6+'%;top:'+y/3.6+'%"'}
+ for(let r of [63,99,135]){
+  svg+='<circle cx="180" cy="180" r="'+r+'" stroke="#8699ac40" stroke-dasharray="2 5" fill="none"/><polygon points="'+angles.map(a=>position(a,r).join(',')).join(' ')+'" stroke="#8d9db52e" fill="none"/>'
+ }
+ paths.forEach(([lane],j)=>{
+  let l=page17*6+j,a=angles[j],focus=l===t.j
+  controls+='<button class="axis17 '+(focus?'focus17':'')+'" '+style(a,161)+' onclick="focusLane17('+i+','+l+')">'+lane+'</button>'
+  all.filter(v=>v.j===l).forEach(v=>{
+   let r=62+34*v.d,[x,y]=position(a,r),[p,q]=position(a,r-34)
+   let have=owns16(g,v),lock=lock16(g,v),state=have?'owned17':lock?'locked17':'ready17'
+   svg+='<line x1="'+p+'" y1="'+q+'" x2="'+x+'" y2="'+y+'" stroke="'+(have?'var(--accent)':focus?'#dce2f5':'#465664')+'" stroke-width="'+(focus?3:2)+'"/>'
+   controls+='<button id="move'+v.key+'" class="spoke17 '+state+(v===t?' chosen17':'')+'" '+style(a,r)+' aria-pressed="'+(v===t)+'" aria-label="'+v.name+' · '+(have?'Learned':lock||price16(g,v)+' XP')+'" onclick="openWheel17('+i+',\''+v.key+'\')"><i>'+(have?'✓':lock?'<svg width="12" height="14" viewBox="0 0 12 14"><rect x="1" y="6" width="10" height="7" rx="1" fill="currentColor"/><path d="M3 6V4a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>':v.d+1)+'</i></button>'
+  })
+ })
+ let have=owns16(g,t),req=lock16(g,t),cost=price16(g,t)
+ let cta=have?'✓ Learned':req?'Locked':g.xp>=cost?'Learn · '+cost+' XP':'Need '+(cost-g.xp)+' XP'
+ return '<section class=skill17><div class=row><button aria-label="Previous paths" onclick="openWheel17('+i+',\'prev\')">‹</button><button class=laneIndex17 onclick="lanes17('+i+')">Wheel '+(page17+1)+' / '+n+' · '+all.filter(v=>owns16(g,v)).length+' of '+all.length+' ⌄</button><button aria-label="More paths" onclick="openWheel17('+i+',\'next\')">›</button></div><div class=wheel17><svg viewBox="0 0 360 360">'+svg+'</svg><button class=core17 onclick="skillFind17()"><b>'+g.skills[i].value+'</b>FIND</button>'+controls+'</div>'+
+ '<div class=inspect17><div class=row><small>'+t.lane+' · '+(t.d+1)+'/3 · '+kind17(t)+'</small><b>'+g.xp+' XP</b></div><h2>'+t.name+'</h2><p>'+condition16(t)+' · '+t.gas+' gas</p>'+
+ (req?'<div class=hint17>'+req+' · '+cost+' XP</div>':'')+'<div class=grid>'+btn('Details',"inspect16('"+t.key+"')")+'<button class=primary '+(have||req||g.xp<cost?'disabled':'')+' onclick="learn16(\''+t.key+'\')">'+cta+'</button></div></div></section>'+
+ '<div class=row>'+btn('Find any move','skillFind17()')+btn('Learned moves','sheet13(known16(game))')+'</div><p class=fine17>Tap a branch or a dot. Learn from the center out at foundation 30, 40 and 50. Arrows switch branches. Your main styles cost less.</p>'
+}
+function reveal17(){
+ const box=document.querySelector('.inspect17'),bar=document.querySelector('.nav17')
+ if(!box||!bar)return
+ const d=box.getBoundingClientRect().bottom-bar.getBoundingClientRect().top
+ if(d>0)scrollBy(0,d+8)
+}
+function lanes17(i){
+ sheet13('<h2>'+styles[i]+'</h2><small>Choose a branch</small>'+routes16[i].map(([lane],j)=>{
+  let a=byStyle16[i].filter(v=>v.j===j)
+  return node(lane+' · '+a.filter(v=>owns16(game,v)).length+'/3',a.map(t=>t.name).join(' / '),'dismiss13();focusLane17('+i+','+j+')')
+ }).join(''))
+}
+
+// Keep active opponents usable directly. Encode only the many off-screen scouting reports.
+function saveData17(g){
+ if(!g?.world||g.world.packed17)return JSON.stringify(g)
+ let boards=g.world.boards.map(b=>({...b,list:b.list.map(f=>{
+  if(!f?.scout03)return f
+  let {uid,name,style,rating,w,l,streak,scout03:q,...more}=f
+  const {reach,age,attr,plus,minus,...extra}=q
+  return [uid,name,style,rating,w,l,streak,reach,age,attr,plus,minus,more,extra]
+ })}))
+ return JSON.stringify({...g,world:{...g.world,packed17:1,boards}})
+}
+function unpack17(g){
+ if(!g?.world?.packed17)return g
+ for(let b of g.world.boards)b.list=b.list.map(f=>{
+  if(!Array.isArray(f))return f
+  let [uid,name,style,rating,w,l,streak,reach,age,attr,plus,minus,more,extra]=f
+  return {uid,name,style,rating,w,l,streak,scout03:{reach,age,attr,plus,minus,...extra},...more}
+ })
+ delete g.world.packed17
+ return g
+}
+const age17=g=>g.bio.age+Math.floor((g.week-1)/52)
+const usd17=n=>'$'+n.toLocaleString('en-US')
+function onWeek17(g){
+ g.offers17=null;g.lastOffer17=''
+ if(g.week>1&&g.week%52===1){
+  g.birthday17=g.week
+  if(g.social)comment16(g,postFeed(g,'Cageside',g.n+' turns '+age17(g)+' today. '+g.history.length+' bouts on the books. What’s been the best one?',0,true),'birthday')
+ }
+}
+function paths17(g){
+ let a=g.archive||[],p=a.filter(f=>f.stage14>0),wins=p.filter(f=>f.w===1),run=0,best=0
+ for(let f of p){run=f.w===1?run+1:0;best=Math.max(best,run)}
+ let finishes=wins.filter(x=>x.stop).length,subs=wins.filter(x=>/Submission/.test(x.stop)).length
+ let feats=[
+ ['pro','Pro victories',g.w-g.aw,20],['fin','Pro finishes',finishes,12],['run','Best pro win streak',Math.max(best,g.stage?g.ind.run:0),8],
+ ['world','Global Fight League champion',+g.belts.includes(leagues[3]),1],['holds','Pro title defenses',g.def||0,3]]
+ let other=[
+ ['first','Answer the bell','Complete a fight',g.history.length,1],['win','Hand raised','Win your first fight',g.w,1],
+ ['local','On the radar','Complete five amateur bouts',count14(g),5],['ink','Signed','Turn professional',+!!g.stage,1],
+ ['home','Hometown hero','Win an amateur belt',+g.belts.includes(g.db.promotion),1],
+ ['stop','Lights out','Pro knockouts',wins.filter(x=>/KO/.test(x.stop)).length,5],
+ ['tap','Tap artist','Pro submissions',subs,5],['both','Dual threat','Win by both KO and submission as a pro',+(subs>0)+(+wins.some(x=>/KO/.test(x.stop))),2],
+ ['gold','Gold rush','Win two different pro titles',g.belts.filter(x=>leagues.slice(1).includes(x)).length,2],
+ ['veteran','Still here','Career fights',g.history.length,30],
+ ['paper','Bonus hunter','Earn pro fight bonuses',p.reduce((n,x)=>n+(x.awards?.length||0),0),5],
+ ['above','Upset special','Win an underdog bonus',+wins.some(x=>x.awards?.some(q=>q[0]==='Upset')),1],
+ ['lab','In the lab','Learn techniques',g.library16.length,15],
+ ['arts','Cross-trained','Learn a move in each style',new Set(g.library16.map(k=>tech16[k]?.i).filter(Number.isInteger)).size,8],
+ ['fans','Main attraction','Build a following',g.fans,5000],['rep','Class act','Reach 80 reputation',g.life.rep,80],
+ ['pick','Called it','Predict five Ringside winners',g.picks17?.right||0,5]]
+ return {feats,other}
+}
+function init17(g){
+ if(tab===14&&g.phase==='home'&&!g.retired14&&!g.rest&&(!g.stage||g.ind.deal?.left))offersNow17(g)
+ let old=!g.awards17&&g.history.length>0
+ g.awards17??={};g.picks17??={right:0,total:0}
+ let {feats,other}=paths17(g),newly=[]
+ for(let [id,title,,n,goal] of [...feats.map(([id,title,n,k])=>[id,title,'',n,k]),...other]){
+  if(n>=goal&&!g.awards17[id]){g.awards17[id]=old?-1:g.week;newly.push(title)}
+ }
+ if(feats.every(([key])=>g.awards17[key])&&!g.awards17.goat){
+  g.awards17.goat=g.week;newly.unshift('GOAT')
+  comment16(g,postFeed(g,'Fight Desk',g.n+' has completed the GOAT chase. The debate starts now.',0,true),'title')
+ }
+ if(newly.length&&!old){
+  if(g.lastWins17?.week!==g.week)g.lastWins17={week:g.week,names:[]}
+  g.lastWins17.names.push(...newly)
+ }
+}
+function score17(g){
+ let {feats}=paths17(g)
+ return g.awards17?.goat?100:Math.min(99,Math.floor(feats.reduce((a,[key,,n,k])=>a+(g.awards17?.[key]?1:Math.min(n/k,1)),0)*100/feats.length))
+}
+function won17(g){
+ let a=g.lastWins17
+ return a&&a.week===g.week?'<div class=notice17><small>★ Unlocked</small><br>'+a.names.map(esc).join(' · ')+'</div>':''
+}
+function honours17(g){
+ const {feats,other}=paths17(g),pct=score17(g),n=Object.keys(g.awards17).length
+ let card=(id,title,why,v,target)=>{
+  let time=g.awards17[id],count=time?target:Math.max(0,Math.min(target,v))
+  return '<div class="task17 '+(time?'done17':'')+'"><div class=row><b>'+(time?'✓ ':'')+esc(title)+'</b><span>'+(time?(time<0?'Earned':'W'+time):count.toLocaleString()+' / '+target.toLocaleString())+'</span></div>'+(why?'<div>'+esc(why)+'</div>':'')+'<progress max="'+target+'" value="'+count+'"></progress></div>'
+ }
+ return '<section class=chase17><div class="dial17" style="--arc:'+pct+'%"><b>'+pct+'%</b></div><div><small>'+n+' / '+(other.length+feats.length+1)+' earned</small><h2>'+(pct===100?'★ GOAT':'GOAT chase')+'</h2><span>'+(pct===100?'All five milestones earned.':'Complete all five milestones in one career.')+'</span></div></section>'+feats.map(([id,t,v,n])=>card(id,t,'',v,n)).join('')+'<h2>Career milestones</h2>'+other.map(x=>card(...x)).join('')+'<p class=fine17>W marks the week earned. Once unlocked, a milestone stays with your fighter.</p>'+btn('View fight history','go(5)')
+}
+function bonus17(g,x,w,stop){
+ if(!g.stage)return []
+ let pool=orgs17[g.promo17??g.stage-1].pay,out=[],a=totals(x.rows)
+ const give=(title,m)=>out.push([title,Math.round(pool*m)])
+ if(w===1){
+  if(stop)give(/Submission/.test(stop)?'Submission bonus':'Knockout bonus',.65)
+  if(g.roster[g.target].rating>=ovr12(g)+6)give('Upset',.5)
+  if(!g.rank||!g.target)give(!g.rank?'Successful defense':'Title victory',1)
+ }
+ if(a.every(z=>z[1]+z[8]*3+z[10]*2>=17)&&a.reduce((n,z)=>n+z[0]*8+z[1]+z[10]*3,0)>=70)give('Fight of the night',.8)
+ return out
+}
+function prizes17(a){
+ if(!a?.stage14||a.basePay==null)return ''
+ return '<article class=prize17><small>'+esc(leagueName17(a.promo17??a.stage14-1))+' · Age '+a.age17+'</small><div class=row>Purse <b>'+usd17(a.basePay)+'</b></div>'+a.awards.map(([name,v])=>'<div class=row>★ '+esc(name)+' <b>+'+usd17(v)+'</b></div>').join('')+'<div class=row>Total <b>'+usd17(a.pay14)+'</b></div></article>'
+}
+function postFight17(g){
+ let a=g.archive[0];g.offers17=null;g.lastOffer17=''
+ if(a.awards.length)comment16(g,postFeed(g,league(),g.n+' collects '+usd17(a.pay14-a.basePay)+' in bonuses. '+a.awards.map(x=>x[0]).join(' · '),0,true),'money')
+}
+
+// Reply pools use the same per-career shuffle history as the press room.
+for(const row of (
+'voices|NoGiNora|The Southpaw|FenceView|HalfGuardDad|June at Ringside|LastBusHome|Coach Romy|Tape Club|The Other Judge|Cage Door Carl|Floor Seats|WristTape|ThreeRounds|The Night Shift|Manny on Mats|Jules • Row G|119 Seconds|Clinch Clinic|Rubber Guard Radio|UnderCardOnly|Sunday Sparring|Upstairs Neighbor|Split Slip|The Yellow Stool\n'+
+'fan|I owe someone at work an apology tomorrow.|My dad just asked if this was live for the third time.|Who else got here from the gym group chat?|My streaming app picked a great time to log me out.|If the replay starts with a close-up of the crowd again I’m done.|We’ve got two coaches arguing in the kitchen.|The front row is mostly people I see at open mat.|I come here for the comments when I miss the card.|Anybody get a photo with the team after?|My favorite part is both corners yelling at once.|My brother swears he had this whole thing figured out last week.|Just saw the coach at a gas station. Still wearing the pass.\n'+
+'title|Is the belt coming to the open workout?|I need the number one contender on the desk for this interview.|Start printing the shirts.|Please make the next defense in my city.|My entire division group chat just woke up.|Did someone get a shot of the belt going on?|The rankings guy is working late tonight.\n'+
+'arena|We heard the corner from the cheap seats.|Why do they always cut away before the handshake?|The guy next to me was scoring this on his phone.|I need more undercards like this.|Lights came up and half the room was still arguing.|The replay angle from the blue corner was perfect.|Someone tell the desk the mics are still live.|Judges could hear our whole section tonight.|Missed my train for the main card. Worth it.|Front row paid twice what I did and I saw more.\n'+
+'sign|Who’s the first matchup?|Any chance we see a debut on the next hometown card?|I remember watching the old gym clips.|Save this post for when everybody says they knew first.|That’s another name in a very crowded division.|I know who I’d book right away.\n'+
+'duck|I had a date and a contract. What happened?|don’t tell me the calendar is full again.|your name came off my bout agreement. Call me.|guess I’ll unpack my bag then.|the promoter told me to find a new opponent. Any idea why?|I booked the hotel already. You owe me a weekend.|we had an offer. Tell them who passed.\n'+
+'leak|Somebody in that office talks way too much.|I’d like to see the purse before we start calling it a duck.|The matchmaker’s group chat must be unbelievable.|Some camps need a full eight weeks. Relax.|I was about to buy tickets for this one.|Nobody turns down a fight on my couch. Undefeated here.|Here come the screenshots.|Did either of them even sign?\n'+
+'money|Agent’s buying dinner tonight.|That should cover a few camps.|Good. Give the prelim fighters some love too.|Pay the corner before the afterparty.|How many months of gym dues is that?|The coaches are getting new pads tomorrow.\n'+
+'birthday|Birthday rounds at the gym?|I remember the debut like it was yesterday.|Somebody keep the birthday cake out of the sauna.|One more year of telling us this is the best shape of your life.|We need a birthday highlight reel.\n'+
+'poll|I voted with my heart and immediately regretted it.|Saw both guys at the weigh-ins. Still torn.|One of these camps is hiding something.|Bad week to be the favorite.|I refuse to pick against my gym.|I’ve changed my mind twice since breakfast.|Saving this one for receipts.|If this goes the distance I’m losing my pick.\n'+
+'right|Called it before the walkouts.|I have witnesses. Nobody touch the poll.|Finally got one right. Taking the rest of the week off.|Please send my results to the commentary desk.|We actually watched film this week.\n'+
+'wrong|Deleting my entire prediction thread.|That last pick was my little brother using my phone.|I’m retiring from predictions until next weekend.|Someone please turn the poll off.|Going back to picking by walkout music.\n'+
+'grace|Good to hear it from you. See you on the circuit.|Respect. Let’s get on the same card sometime.|My coach has been saying good things about your camp.|I’ll tell the room you said that.|Right back at you. The division’s getting interesting.\n'+
+'spice|You keep typing. I’ll keep my calendar open.|You want the early slot or the main event?|Bold in the comments. Put it in writing.|Bring that energy to the press table.|I knew you’d end up under this post.|I took a screenshot for the gym wall.\n'+
+'pickfight|You’re really trying to get booked in the comments.|I’d take that matchup in a heartbeat.|Somebody tag the promoter.|Put them on the same side of the poster and see what happens.|Are we getting a date or a podcast first?|That’s one way to skip the queue.\n'+
+'gym17|Our coach just sent this with a 6 am calendar invite.|Open mat Sunday if you want fresh rounds.|Can you post a day of training from the new camp?|Which gym are you at this week?|Every camp looks good until the stairs home.\n'+
+'tape17|I’ve got the second round on repeat.|We need a round-by-round breakdown.|Can someone post the stats with the replay?|Nobody in my house scores control the same way.|My scorecard looked different after the replay.\n'+
+'next17|Who gets the next phone call?|I want to see a different style next.|Anyone else want a short turnaround?|Just give us a date before I book my flights.|My whole gym’s asking who’s next.|Run it back on home turf.\n'+
+'winner|Back at the hotel. Just watched it with the team.|First thing I heard backstage was my mom on speaker.|Ate dinner in the parking lot with my coaches. Good night.|Two buses and a flight home tomorrow. Worth it.|Kept the wrist tape for my kid.|Someone send me the crowd video.|The corner gets the win photo before anyone else.\n'+
+'rival|I’ll watch it back when I get home.|Tough night. Appreciate everyone who showed up.|I’ll let the tape tell me what went wrong.|Thanks to the people who drove out. I know it was a long one.|Going quiet for a couple days. Then we start again.').split('\n')){
+ let [k,...v]=row.split('|');(chatter16[k]??=[]).push(...v)
+}
+function eventPosts17(g,c,results){
+ let t=g.picks17??={right:0,total:0}
+ for(let p of g.social.posts){
+  if(!p.poll||p.resolved17||p.ids?.length!==2||p.week>=c.at)continue
+  let fight=results.find(r=>r.ids.every(k=>p.ids.includes(k)))
+  if(!fight){if(p.week<c.at){p.resolved17='Matchup changed · no pick scored'}continue}
+  const i=p.ids.indexOf(fight.ids[0]),win=p.vote===i
+  p.resolved17='Winner · '+p.poll[i]
+  if(p.vote!==undefined){
+   t.total++;if(win)t.right++
+   p.resolved17+=win?' · Correct pick':' · Missed pick'
+   t.last=p.resolved17
+   let q=postFeed(g,'Pick desk',c.city+' · '+p.resolved17+'. You’re '+t.right+' for '+t.total+' on the circuit.',0,true,p.ids)
+   q.week=c.at;comment16(g,q,win?'right':'wrong')
+  }
+  comment16(g,p,'arena')
+ }
+ for(let r of results){
+  if(!r.ids.some(id=>g.world.watch.includes(id)))continue
+  let [a,b]=r.ids.map(id=>roster(g,r.idx).find(f=>f?.uid===id))
+  if(!a||!b)continue
+  let q=postFeed(g,a.name,c.city+' was loud. '+(a.streak>1?a.streak+' in a row. ':'')+'Respect to '+b.name+' and the whole team.',a.uid,false,r.ids)
+  q.week=c.at;comment16(g,q,'grace',b.name)
+  q.replies.push([line16(g,'voices'),a.w+'–'+a.l+' now. Where does that put '+a.name+' at '+divisions[div17(r.idx)].toLowerCase()+'?'])
+ }
+}
+function community17(g){
+ let p=g.picks17,w=g.social.posts.find(p=>p.poll&&!p.resolved17&&p.ids?.length===2)
+ return '<details class=picks17><summary>Fight picks · '+p.right+' / '+p.total+' correct'+(w&&w.vote===undefined?' · Vote now':'')+'</summary><p>'+esc(p.last||'Pick a winner. Results arrive when the week advances.')+'</p>'+(w?'<small>'+esc(w.author)+' · '+esc(w.city)+'</small>'+poll13(w):'No matchups open.')+'</details>'
+}
+function direct17(g,p,target){
+ const a={Showman:'Give the crowd a minute to catch up. Then we can talk dates.',Technician:'I’ve seen your '+g.a.toLowerCase()+'. Interesting matchup.',Respectful:'You have my respect. I’d sign that one.','Trash talker':'I hope you’re still online when they send the contract.',Quiet:'Send the date.',Joker:'Do I need a manager or do we just shake phones?'}
+ if(Math.random()<.6)p.replies.push([target.name,a[personality(target)]])
+ else comment16(g,p,'call',target.name)
+ comment16(g,p,'pickfight')
+}
+function respond17(g,p,msg,own=false){
+ let k=/respect|congrat|thank|legend|love|great|gg\b/i.test(msg)?'grace':/fight|duck|scared|trash|fraud|bum|smoke/i.test(msg)?'spice':/gym|coach|train|camp/i.test(msg)?'gym17':/robbed|judge|score|round|decision/i.test(msg)?'tape17':/next|rematch|date|who/i.test(msg)?'next17':own?'fan':'reply'
+ comment16(g,p,k,own||p.mine||!p.uid||k.endsWith('17')?'':p.author)
+ if(k==='spice')comment16(g,p,'pickfight')
+ p.likes+=1+rand(6)
+}
+function quick17(g,p){
+ if(p.mine||!p.uid)return ''
+ if(p.quick17)return '<small>✓ '+esc(p.quick17)+'</small>'
+ if(g.response17===g.week)return '<small>Public reactions refresh next week</small>'
+ return '<div class=two17>'+btn('Show respect','reply17('+p.id+',0)')+btn('Talk trash','reply17('+p.id+',1)')+'</div>'
+}
+function reply17(id,i){
+ let g=game,p=g.social.posts.find(t=>t.id===id)
+ if(!p?.uid||p.mine||p.quick17||g.response17===g.week||g.retired14)return
+ g.response17=g.week;p.quick17=i?'Rivalry +8 · Hype +4 · Reputation −2':'Reputation +2 · Rivalry −3'
+ p.replies.push([g.n,pick(i?['I’d take that spot off you in a round.','All that noise for one fight?','We both know who sells that matchup.']:['Good work. Respect to the whole team.','Always a fan of your camp.','Respect from '+g.bio.town+'.'])])
+ friction(g,p.author,i?8:-3);trend8(g,'Ringside exchange',i?-2:2,i?4:1)
+ cred15(g,'Ringside exchange',i?-1:1,i?2:0,i?-1:2)
+ comment16(g,p,i?'spice':'grace',p.author)
+ comment16(g,p,i?'pickfight':'warm');p.mention=true;p.likes+=rand(13)+4;redraw()
+}
+
+const effects17=[
+ ['Counter window','Reduce incoming damage on the next exchange. Gain an edge if you attack.'],
+ ['Set up','Open a timing window. Switch to another attack on the next exchange for an edge.'],
+ ['Catch breath','Recover gas immediately on success. Higher ranks recover more.'],
+ ['Clinch control','Take control of the clinch and get an edge on your next attack.'],
+ ['Recover guard','Return to bottom guard, with lower incoming damage next exchange.'],
+ ['Escape','Break free and return to standing. Get room to set up the next attack.']
+]
+const calls17={
+ bait17:['Feint',1,'Set up an attack'],angle17:['Circle out',2,'Slow their pressure'],deny17:['Sprawl & reset',2,'Read a shot'],
+ turn17:['Turn the clinch',3,'Reverse control'],frame17:['Frame & exit',2,'Reset to standing'],lean17:['Cage pressure',3,'Drain 6 gas'],
+ pin17:['Heavy ride',2,'Drain 6 gas'],posture17:['Posture up',2,'Set up strikes'],float17:['Follow hips',2,'Cover an escape'],
+ wall17:['Wall walk',4,'Return to feet'],guard17:['Recover guard',2,'Regain guard'],trap17:['Trap an arm',2,'Set up a sweep'],
+ shell17:['Cover & counter',2,'Protect next turn'],pace17:['Steady pace',1,'Recover 8 gas']
+}
+Object.assign(calls15,calls17)
+function extraCalls17(x){
+ return (x.pos==='Standing'?['bait17','angle17','deny17']:x.pos==='Clinch'?['turn17','frame17','lean17']:x.owner?['guard17','wall17','trap17']:['pin17','posture17','float17']).concat('shell17','pace17')
+}
+function setWindow17(x,bonus,guard=0){x.window17={bonus,guard}}
+function tactic17(t,x,r,g){
+ let e=+t.type[1],info='',n=t.d
+ if(e===0){setWindow17(x,5+n,.33+n*.08);info='counter ready'}
+ if(e===1){setWindow17(x,12+3*n);info='opening made'}
+ if(e===2){g.energy=Math.min(140,g.energy+10+n*3);info='catches breath'}
+ if(e===3){x.pos='Clinch';x.owner=0;setWindow17(x,7+n*2);info='takes the clinch'}
+ if(e===4){x.pos='Ground';x.owner=1;x.mat15=0;setWindow17(x,4+n,.4);info='guard restored'}
+ if(e===5){x.pos='Standing';x.owner=0;setWindow17(x,4+n);info='back to the feet'}
+ return [t.name+' · '+info,'']
+}
+function utility17(call,x,r,g,s){
+ switch(call){
+ case 'pace17':g.energy=Math.min(140,g.energy+8);return 'Buys time and gets a breath'
+ case 'turn17':x.owner=0;setWindow17(x,7);return 'Reverses control on the fence'
+ case 'lean17':case 'pin17':x.owner=0;g.enemy=Math.max(0,g.enemy-6);return 'Makes the other fighter carry weight · −6 gas'
+ case 'frame17':case 'wall17':x.owner=0;x.pos='Standing';return 'Gets back to open space'
+ case 'guard17':x.mat15=0;setWindow17(x,3,.32);return 'Recovers guard and slows the pace'
+ case 'bait17':case 'posture17':case 'trap17':setWindow17(x,13);return calls17[call][0]+' · opening for the next attack'
+ default:setWindow17(x,7,.42);return calls17[call][0]+' · ready to counter'
+ }
+}
+function intent17(g,x){
+ const list=x.pos==='Standing'?[['Loading up','Circle out','angle17'],['Level change','Sprawl & reset','deny17'],['High guard','Body work','body'],['Backing off','Feint','bait17']]:
+ x.pos==='Clinch'?[['Driving in','Turn the clinch','turn17'],['Looking for a trip','Frame & exit','frame17'],['Resting on the fence','Cage pressure','lean17']]:
+ x.owner?[['Heavy pressure','Recover guard','guard17'],['Creating space','Wall walk','wall17'],['Looking to pass','Trap an arm','trap17']]:
+ [['Building a base','Follow hips','float17'],['Framing up','Heavy ride','pin17'],['Guard opening','Posture up','posture17']]
+ if(x.intent17&&list.some(t=>t[2]===x.intent17[2]))return x.intent17
+ let opp=g.roster[g.target],pool=list.filter(t=>t[2]!==x.previous17)
+ if(x.pos==='Standing'&&ground(opp.style)&&x.previous17!=='deny17')pool.push(list[1])
+ if(g.enemy<24&&x.pos==='Standing'&&x.previous17!=='bait17')pool.push(list[3])
+ return x.intent17=pick(pool.length?pool:list)
+}
+function readFight17(g,x,r,call,plan){
+ let intent=intent17(g,x),w=x.window17||{}
+ x.window17=null;x.guard17=w.guard||0
+ x.damage17=x.health[0].slice();x.counter17=!!call&&intent[2]===call
+ x.chain17=!!w.bonus&&call!==x.prevChoice17&&(!call||!(calls17[call]||['cover','breathe'].includes(call)||tech16[call]?.type.startsWith('E')))
+ let mod=(x.counter17?15:0)+(x.chain17?w.bonus:0)
+ if(!call&&((plan===2&&['angle17','deny17','frame17','guard17'].includes(intent[2]))||(plan===1&&['lean17','pin17','bait17'].includes(intent[2]))))mod+=5
+ if(g.d===3&&call&&call===x.prevChoice17)mod-=8
+ if(call==='pace17')mod-=14
+ x.prevChoice17=call;x.previous17=intent[2];delete x.intent17
+ return mod+Math.min(4,x.health[1][1]/20)-Math.min(4,x.health[0][1]/20)
+}
+function settleExchange17(g,x,r,i,call,msg,stop){
+ let extra=''
+ if(i&&!stop&&x.guard17){
+  let reduced=0
+  x.health[0].forEach((v,k)=>{let saved=Math.round((v-x.damage17[k])*x.guard17);reduced+=saved;x.health[0][k]-=saved})
+  if(reduced>0)extra=' · absorbed '+reduced+' damage'
+ }
+ if(!i&&!stop){
+  if(x.counter17)extra=' · read the setup'
+  if(x.chain17)extra=' · linked attack'
+ }
+ if(g.d===3)g.energy=Math.max(0,g.energy-.38)
+ delete x.damage17
+ return msg+extra
+}
+function hud17(g,x){
+ let a=intent17(g,x)
+ let damage=k=>'<div class=zones17>'+x.health[k].map((d,z)=>'<span class="'+(d>=65?'high17':d>=30?'mid17':'')+'">'+'HBL'[z]+' '+d+'</span>').join('')+'</div>'
+ return '<div class=reads17><div class=row>'+damage(0)+'<small>DMG</small>'+damage(1)+'</div><div class=cue17><small>Corner read</small> '+esc(a[0])+' → <b>'+esc(a[1])+'</b></div>'+(x.window17?'<div class=boost17>'+ (x.window17.guard?'Guard up · ':'')+'Next attack +'+x.window17.bonus+' edge this exchange</div>':'')+'</div>'
+}
+function actions15(g){
+ let x=g.live,opts=options15(x),best=intent17(g,x)[2]
+ let groups=[['Core',opts.filter(k=>calls15[k]&&!calls17[k])],['Tactics',opts.filter(k=>calls17[k])],['Moves',opts.filter(k=>tech16[k])],['Subs',opts.filter(k=>!calls15[k]&&!tech16[k]||tech16[k]?.type==='U')]].filter(v=>v[1].length)
+ let active=groups.find(([key])=>key===x.group17)||groups[0]
+ function action(a){
+ let t=tech16[a],[label,cost]=t?[t.name,t.gas]:calls15[a]||[a,4],sub=t?t.type==='U':!calls15[a]
+ return '<button '+(g.energy<cost?'disabled':'')+' class="'+(t?'learned16 ':'')+(sub?'sub15 ':'')+(a===best?'read17':'')+'" onclick="act15('+opts.indexOf(a)+')">'+esc(label)+'<span>'+(a==='breathe'?'+6 gas':a==='cover'?'Reduce risk':(t?effect16(t)+' · ':calls17[a]?calls17[a][2]+' · ':sub?'SUB · ':'')+'−'+cost+' gas')+'</span></button>'
+ }
+ let calls=active[1],quick=best===calls[0]?calls:([best,...calls.filter(k=>k!==best)])
+ if(active[0]!=='Core')quick=calls
+ return '<section class=actions15><div class=strip>'+groups.map(([title,a])=>btn(title+' '+(title==='Core'?'':a.length),"game.live.group17='"+title+"';redraw()",active[0]===title)).join('')+'</div><div class=buttons15>'+quick.map(action).join('')+'</div><details><summary>How to read the corner</summary><p>Damage goes up for head, body and legs. Your corner highlights an answer to their next move in Core. It improves your odds. Use Tactics to set up a different attack on the next exchange. A repeated call loses its edge. Moves lists your unlocked techniques in this position.</p></details></section>'
+}
+
+pages.push('Accomplishments','Fight offers')
+const signs17={
+ 0:'M3 10L12 3L21 10V21H15V13H9V21H3Z',
+ 1:'M3 8V16M6 5V19M18 5V19M21 8V16M6 12H18',
+ 8:'M12 2L21 7V17L12 22L3 17V7ZM12 2V22M3 7L21 17M3 17L21 7',
+ 9:'M4 4H20Q22 4 22 6V15Q22 17 20 17H11L5 21V17H4Q2 17 2 15V6Q2 4 4 4M7 9H17M7 13H13',
+ 14:'M8 2H16L22 8V16L16 22H8L2 16V8ZM8 8L16 16M16 8L8 16',
+ 13:'M6 3H18V9Q18 15 12 15Q6 15 6 9ZM6 6H2Q2 13 8 12M18 6H22Q22 13 16 12M12 15V20M7 21H17',
+ 6:'M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2M2 12H22M12 2Q3 12 12 22Q21 12 12 2'
+}
+function icon17(i){
+ return '<svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="'+signs17[i]+'"/></svg>'
+}
+function dock17(g){
+ return '<nav class="dock nav17" aria-label="Career">'+[0,1,14,8,9].map((k,i)=>btn(icon17(k)+'<span>'+['Home','Camp','Offers','Skills','Feed'][i]+(k===9&&g.social.seen<g.social.num?' •':'')+'</span>','go('+k+')',tab===k)).join('')+'</nav>'
+}
+function home17(g){
+ let l=g.life,inj=g.inj13.find(x=>x.end>g.week),blocked=g.rest>0,pr=score17(g),n=count14(g),pro=g.stage!==0
+ let next=blocked?(g.banUntil14>g.week?'Suspended':inj?.name||'Medical hold')+' · '+g.rest+' wk':!pro?n>=5?'Pro offers available':n+' / 5 amateur bouts to turn pro':!g.rank&&g.stage<3?'Move up or defend your belt':g.ind.deal?.left?g.ind.deal.left+' fights on contract':'Contract available'
+ let action=blocked?'Open recovery':!pro&&limit14(g)?'Choose a promotion':pro&&!g.ind.deal?.left?'View contracts & offers':'View fight offers'
+ let health=100-Math.floor(g.miles14*100/60)
+ return '<div class=row><small>'+date8(g)+' · W'+g.week+'</small><small>'+['Normal','Casual','Hard','Legend'][g.d]+' · Age '+age17(g)+'</small></div>'+identity(g)+
+ '<div class=stats17>'+[[ovr12(g),'OVR',3],[g.slots+'/'+cap10(g),'Camp',1],[g.xp,'XP',8],[l.stress+'%','Fatigue',-1]].map(([m,title,i])=>'<button onclick="'+(i<0?'rest12()':'go('+i+')')+'"><b class="'+(i<0&&l.stress>=60?'high17':'')+'">'+m+'</b>'+title+'</button>').join('')+'</div>'+
+ (g.week-g.birthday17<6?'<div class=notice17>Happy birthday · Age '+age17(g)+' this season</div>':'')+won17(g)+
+ '<button class="primary book17" onclick="'+(blocked?'rest12()':'go(14)')+'"><span><small>'+esc(next)+'</small>'+action+'</span><span>→</span></button>'+
+ '<div class=two17>'+btn('Rest & recovery','rest12()')+btn('My fighter','go(3)')+'</div>'+
+ '<div class=row><small>Injury risk '+risk13(l.stress)+'%</small><small>Longevity '+health+'%</small></div>'+
+ (g.msg14?btn('New invitation →','inbox14()',true):'')+(l.event?btn('Calendar opportunity →','go(10)'):'')+
+ '<button class=track17 onclick="go(13)">'+icon17(13)+'<div><div class=row>GOAT chase <b>'+pr+'%</b></div><progress max=100 value="'+pr+'"></progress><small>'+Object.keys(g.awards17).length+' accomplishments</small></div>›</button>'+
+ '<button class=rep17 onclick="go(11)"><span>Fans <b>'+g.fans.toLocaleString()+'</b></span><span>Rep <b>'+l.rep+'</b></span><span>Hype <b>'+l.buzz+'</b></span></button>'+
+ '<div class=two17>'+[6,2,12,10,4,7,5,13].map(i=>btn(i===10?'Jobs & team':i===4?'Press room'+(g.ind.spoken!==g.week?' •':''):pages[i],'go('+i+')')).join('')+'</div>'
+}
+function jersey17(v,u,shirt,skin){
+ const fit=v.cutFit||0,top=v.top||0,h=top===2,kit=kits9[game?.brand?.gear||0]||kits9[0],repl=v.pattern===4
+ let color=repl?kit[1]:shirt,trim=repl?kit[2]:[3,4,5].includes(v.kit)?'#1c2738':'#f0f2ef'
+ let side=[2,6,-2][fit],neck=[33,35,31][fit],y=top===5?76:top===4?77:top===1?81:79,depth=top===1?108:top===5?86:top===4?91:top===6?96:97
+ let rim='M'+neck+' '+y+(top===3?' L50 96 L':' Q50 '+depth+' ')+(100-neck)+' '+y
+ let shoulders=' L84 87 Q'+(99-side)+' 91 '+(100-side)+' 111 H'+side+' Q'+(side+1)+' 91 16 87 Z'
+ let profile=rim+shoulders,cut=top===1?rim+' L78 85 Q68 95 84 111 H16 Q32 95 22 85 Z':profile
+ let p=(d,c,a=1)=>'<path d="'+d+'" fill="'+c+'" opacity="'+a+'"/>',l=(d,c,w=1,a=1)=>'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" opacity="'+a+'"/>',duo=d=>d+'<g transform="translate(100 0) scale(-1 1)">'+d+'</g>'
+ let pattern=['',duo(l('M34 78L10 101M38 79L14 102',trim,1.9,.88)),p('M50 74H100V111H50Z',trim,.95),p('M0 74L50 100L100 74V81L50 107L0 81Z',trim,.92),duo(p('M14 83L36 92L28 111H0V80Z',trim)+p('M7 93L30 109H18Z',color))][v.pattern||0]
+ let base=(top===1?p(profile,skin):'')+'<defs><clipPath id="'+u+'tee">'+p(cut,'white')+'</clipPath></defs><g clip-path="url(#'+u+'tee)">'+p(cut,color)+pattern
+ if(top===6)base+=duo(p('M20 83Q30 95 23 112H0V83Z',trim))+l('M50 87V110','#141724',2)+l('M50 90V110',trim,.6)
+ if(top===4)base+=l('M50 78V112','#10121b',3)+l('M50 84V110',trim,.6)+duo(l('M24 82L35 104',trim,1,.45))
+ if(top===5)base+=duo(p('M32 76L8 106H0V78Z',trim,.69)+l('M32 80L7 107',trim,.85))
+ base+=duo(p('M1 110L18 90L13 110Z','#fff',.12)+p('M22 109L29 95L26 110Z','#121321',.26)+p('M39 94L14 88L29 82Z','#fff',.1))
+ base+=p('M65 78L98 82L100 111L38 111L66 101Z','#02051b',.16)+l(rim,'#10131a',4,.7)+l(rim,trim,1.5,.68)
+ base+=p('M61 96H70L69 98H63L62 99H67L66 101H61L60 103H58Z',v.pattern===2?color:trim,.91)+'</g>'
+ if(h)base+=duo(p('M8 93Q15 76 33 75L50 91L49 100L27 92Z',color)+p('M14 88L45 96L31 79Z','#101227',.42)+l('M38 92L39 109',trim,1))
+ return base
+}
+function kitModel17(v,i){
+ const tone=tones12[v.skin]||tones12[1],kit=kits9[i],dark='#100b18',shirt=v.pattern===4?kit[1]:['#242934','#aa2935','#2256a2','#b3d733','#eeede4','#c69331','#177672','#603f84','#d96029'][v.kit]||'#242934',accent=v.pattern===4?kit[2]:[3,4,5].includes(v.kit)?'#25303a':'#eef4f4'
+ const id='fit'+(++svgSerial16),shape=[1,.89,1.13,1.07][v.build]||1,width=[0,-2,2][v.cutFit]||0
+ let p=(d,f,o=1)=>'<path fill="'+f+'" d="'+d+'" opacity="'+o+'"/>',mirror=d=>d+'<g transform="translate(100 0) scale(-1 1)">'+d+'</g>'
+ let head=portrait12({...v,top:1,pattern:0}).replace('class="face12"','x="31" y="0" width="38" height="31"').replace('0 0 100 108','0 0 100 81.58')
+ let legs=mirror(p('M34 95L49 95L46 117L41 131L40 144L33 164L35 169L29 172L14 172L13 169L23 162L25 143L29 130L28 114Z',tone)+p('M32 115L36 123L44 119L40 142L32 165L26 163L34 138L32 131L37 130Z',dark,.28)+p('M29 111L37 111L31 122Z','#fff',.15)+p('M20 164L32 162L34 166L25 169Z',dark,.2))
+ let arm='M31 35L18 39L12 62L9 72L11 88H19L24 69L31 54Z',arms=mirror(p(arm,tone)+p('M28 48L24 66L18 87L13 87L19 65L15 61L23 62Z',dark,.29)+p('M10 83L19 84L20 90L23 94L21 98L18 96L17 100L10 99L7 92Z','#14161d')+p('M10 85L19 86V89L9 88Z',kit[1])+p('M8 91L13 90L10 97Z',accent,.5))
+ let top=v.top||0,edge=35-width,cut='M43 29L24 35L29 52L'+edge+' 83H'+(100-edge)+'L71 52L76 35L57 29'+(top===3?'L50 43Z':top===5?'Q50 34 43 29Z':'Q50 43 43 29Z')
+ let cloth=p('M43 22V31L36 34L50 49L64 34L57 31V22Z',tone)+p('M43 23V30L51 35L57 32V23Z',dark,.26)
+ if(top!==1)cloth+=mirror(p('M26 34L18 37L13 52L27 57L34 41Z',top===6?accent:shirt)+p('M14 49L29 54L27 57L13 52Z',top===6?shirt:accent))
+ if([2,4,5].includes(top))cloth+=mirror(p('M15 49L10 68L9 84L19 86L25 66L28 51Z',shirt)+p('M27 53L18 74L19 85L25 68Z',dark,.24))
+ cloth+='<defs><clipPath id="'+id+'">'+p(cut,'white')+'</clipPath></defs><g clip-path="url(#'+id+')">'+p(cut,shirt)
+ cloth+=['',mirror(p('M22 31H27L38 83H34ZM29 31H31L41 83H39Z',accent)),p('M50 28H80V86H50Z',accent),p('M20 36L50 52L80 36V44L50 60L20 44Z',accent),mirror(p('M24 30L33 35L45 84H32Z',accent))][v.pattern||0]
+ cloth+=mirror(p('M22 32L38 48L32 51L36 57L41 80L32 81Z',dark,.27)+p('M38 42L46 48L32 46Z','#fff',.15))+p('M29 60L49 68L64 65L75 80L28 84Z',dark,.12)
+ if(top===4||top===6)cloth+=p('M49 31H51V83H49Z',dark)+p('M50 35H50.5V83H50Z',accent)
+ cloth+=p('M57 42H64L63 44H59L58 45H62L61 46H57L56 48H54Z',v.pattern===2?shirt:accent)+'</g>'
+ if(top===2)cloth+=mirror(p('M21 37L29 28L41 26L50 37V43Z',shirt)+p('M27 34L41 29L48 39Z',dark,.3)+p('M43 36L44 37L43 49L42 48Z',accent))
+ return '<svg class=model17 viewBox="0 0 100 180" role="img" aria-label="Full outfit with '+esc(kit[0])+'"><ellipse cx="50" cy="172" rx="46" ry="5" fill="#0006"/><g transform="translate(50 0) scale('+shape+' 1) translate(-50 0)">'+legs+arms+cloth+trunks9(i)+'</g>'+head+'</svg>'
+}
+function tryOn17(i){
+ let g=game,k=kits9[i],b=g.brand,owned=b.kits.includes(i),canBuy=i<12||i>14
+ let action=i===b.gear?'✓ Equipped':owned?'Equip kit':canBuy?'Unlock · '+k[4]+' coins':'VIP set only'
+ let d=$('sheet13')
+ let h='<div class=row><small>Fitting room</small><small>◉ '+balance12()+'</small></div><div class=fitting17>'+kitModel17(g.face12||{},i)+'</div><div class="row cycle17"><button aria-label="Previous kit" onclick="tryOn17('+(i+kits9.length-1)%kits9.length+')">‹</button><h2>'+esc(k[0])+'</h2><button aria-label="Next kit" onclick="tryOn17('+(i+1)%kits9.length+')">›</button></div><button class=primary '+(i===b.gear||!owned&&(!canBuy||balance12()<k[4])?'disabled':'')+' onclick="dress17('+i+')">'+action+'</button>'
+ if(d.open){d.querySelector('.fitFrame17').innerHTML=h;return}
+ sheet13('<div class=fitFrame17>'+h+'</div>')
+}
+function dress17(i){
+ let g=game
+ if(!g.brand.kits.includes(i)&&(!confirm('Use '+kits9[i][4]+' coins for '+kits9[i][0]+'?')||i>=12&&i<=14))return
+ dismiss13();preview=i;wear9(i)
+}
 
 try{if(key==='fc4-0'&&db11.getItem(key)===null){if(db11.getItem('full-contact-v3')!==null)game=JSON.parse(db11.getItem('full-contact-v3'));else if(db11.getItem('full-contact-v2')!==null)game=JSON.parse(db11.getItem('full-contact-v2'))
 else{game=JSON.parse(db11.getItem('full-contact-v1'));if(game)init()}}}catch{}
