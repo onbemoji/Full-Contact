@@ -77,7 +77,7 @@ header #badge11{max-width:82px;overflow:hidden;text-overflow:ellipsis;padding:8p
 .reply16{width:100%;margin:0 0 10px;padding:9px 11px;background:#ffffff06;border:0;border-left:2px solid #69747e;border-radius:0 9px 9px 0;text-align:left;color:#d3dcdf;font-weight:450;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
 .reply16 strong{color:var(--accent);font-weight:740;margin-right:4px}
 
-/* Career 1.7 */
+/* Career 1.8 */
 body{font-variant-numeric:tabular-nums}
 main{padding-bottom:calc(98px + env(safe-area-inset-bottom))}
 button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -176,8 +176,8 @@ section.actions15{margin:7px 0;border:none;padding:0;background:none}.actions15 
 .skill17>.row button.laneIndex17{width:auto;flex:1;min-width:0;font:700 11px monospace;text-transform:uppercase;letter-spacing:.15px;color:#ced7de;background:transparent;border-color:#ffffff15}
 @media(min-height:800px){.skill17 .wheel17{max-width:clamp(286px,34svh,360px)}}
 
-</style>
-<main><header><button id=menu12 aria-label="Open menu" onclick="mode12==='title'?settings12():menu()">☰</button><i>FULL <b>COMBAT</b></i><button id=badge11 onclick="accounts11()">Account</button><button id=cash12 onclick="if(game&&game.phase==='home')go(10)"></button></header><dialog id=sheet13></dialog><dialog id=rest12></dialog><dialog id=account11></dialog><small hidden>Career / 1.7</small><dialog id=drawer><div class=row><i>FULL <b>COMBAT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
+.fc18,.tip18,.line18,.parts18{display:block;padding:12px 14px;border-radius:14px;background:#192328;color:#e9efed;margin:9px 0;overflow-wrap:anywhere;font-size:14px;line-height:1.42}.fc18{border:1px solid #354346}.fc18 summary{font-weight:800;color:#dcff56;padding:7px 0}.line18{background:#243025;color:#dbff56;font-weight:800}.line18 small,.parts18{font-size:12px;letter-spacing:.25px}.tip18{border-left:3px solid #dbff56}.tip18 b{color:#dbff56}.fc18 p{font-size:15px}.fc18 select{max-width:100%}</style>
+<main><header><button id=menu12 aria-label="Open menu" onclick="mode12==='title'?settings12():menu()">☰</button><i>FULL <b>COMBAT</b></i><button id=badge11 onclick="accounts11()">Account</button><button id=cash12 onclick="if(game&&game.phase==='home')go(10)"></button></header><dialog id=sheet13></dialog><dialog id=rest12></dialog><dialog id=account11></dialog><small hidden>Career / 1.8</small><dialog id=drawer><div class=row><i>FULL <b>COMBAT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
 <script>
 const styles=['Boxing','Kickboxing','Muay Thai','Jiu-Jitsu','Wrestling','Capoeira','Judo','Sambo']
 const stock={promotion:'Motor City Combat',fighters:['Ivo Park','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Mauro Rosa','Zeke Hayes','Emil Novak','Jun Hattori','Tomas Silva'].map((name,i)=>({name,style:styles[i%styles.length],rating:38+i*3}))}
@@ -266,7 +266,7 @@ function camp15(g){
 let l=g.life,v=gyms[l.gym],d=g.prep15
 return '<section class=feat14><small>Fight camp / '+esc(v.coach)+'</small><h2>Build a game plan</h2><p>One session per drill. Each rank adds 3 to your advantage on matching exchanges until your next bout.</p>'+drills15.map(([a,b,c,p],i)=>node(a+' · '+d[i]+'/3',b+' · +'+c+' fatigue'+(p?' · $'+p:''),'drill15('+i+')',g.retired14||!g.slots||l.stress>=90||d[i]>=3||(p&&g.cash<p))).join('')+'<p>'+esc(g.notes15||'Choose drills for the matchup.')+'</p></section>'
 }
-function drill15(i){
+function drill15(i){if(game.rest&&i!==3)return alert('Medical hold. Use recovery or light work.')
 let g=game,l=g.life,[a,b,c,p]=drills15[i]
 if(g.retired14||!g.slots||l.stress>=90||g.prep15[i]>=3||p&&g.cash<p)return
 if(p)note8(g,a,-p)
@@ -453,7 +453,7 @@ return '<div class=grid>'+btn('My fighter · '+rec14(g),'go(3)')+btn('Ringside �
 function after14(g,x,w,stop,inj){
 afterSocial15(g,w,stop);let kd=totals(x.rows)[1][0],ko=w<0&&/KO/.test(stop),con=(ko||kd)&&Math.random()<(ko?.65:.28),major=inj?.level===2
 let drain=1+kd*.32+Number(ko)*.7+Number(con)*.6+Number(major)*.65+(g.ped14?.5:0)
-g.miles14=Math.min(60,g.miles14+Math.min(2,drain));g.retired14=g.miles14>=60&&g.history.length>=30
+g.miles14=Math.min(60,g.miles14+Math.min(2.15,drain+(x.parts18?.[0]?.[2]||0)/300+(ground(g.a)?kd*.03:x.health[0][0]/700)-(g.fc18?.camp?.staff?.includes(6)?.09:0)));g.retired14=age17(g)>=56||g.miles14>=60
 g.wear14=[kd?kd+' knockdowns taken':'',ko?'KO/TKO loss':'',con?'Concussion':'',major?'Major injury':'',g.ped14?'PED penalty':''].filter(Boolean).join(' · ')||'Routine wear'
 if(con){g.rest=Math.max(g.rest,6);g.inj13.unshift({name:'Concussion',weeks:6,week:g.week,end:g.week+6,fatigue:inj?.fatigue??g.life.stress,chance:ko?65:28})}
 if(Math.random()<.12)tests15(g,'After fight')
@@ -502,7 +502,7 @@ let l=g.life,v=gyms[l.gym]
 return '<details class=feat14><summary>Camp focus · '+['General','Sparring','Film room','Mobility'][g.coach14||0]+'</summary><p>'+esc(v.coach)+' · Bond '+l.club+'/100 · '+v.s+'</p><p>One session per focus. Pick once per fight.</p>'+['Sparring · +'+(3+v.tier)+' edge, +16 fatigue','Film room · +5 film, +4 fatigue','Mobility · −15 fatigue'].map((s,i)=>node(s,'One session','focus14('+(i+1)+')',!g.slots||!!g.coach14)).join('')+'</details>'+btn('Recovery · '+l.stress+' fatigue','rest12()')+lab15(g)
 }
 function ped14(){let g=game;if(!g.rest&&!g.retired14&&g.cash>=2500&&!g.ped14&&confirm('Risk a suspension for this fight?')){note8(g,'Underground offer',-2500);g.ped14=true;draw()}}
-function focus14(i){let g=game,l=g.life;if(l.stress>=90&&i!==3)return alert('Rest or choose Mobility first.');if(!g.slots||g.coach14||g.retired14)return;g.coach14=i;l.used10++;l.club=Math.min(100,l.club+5);l.stress=clamp8(l.stress+[0,16,4,-15][i]);if(i===2)g.film=Math.min(12,g.film+5);draw()}
+function focus14(i){let g=game,l=g.life;if(l.stress>=90&&i!==3)return alert('Rest or choose Mobility first.');if(!g.slots||g.coach14||g.retired14||init18(g).focusUsed)return;g.fc18.focusUsed=true;g.coach14=i;l.used10++;l.club=Math.min(100,l.club+5);l.stress=clamp8(l.stress+[0,16,4,-15][i]);if(i===2)g.film=Math.min(12,g.film+5);draw()}
 function vip14(g){return '<article class=feat14><small>VIP / Founders</small><h2>After hours</h2><p>Onyx, 24K and Royal kits. Cosmetic only.</p>'+node(g.brand.vip14?'Owned':'Unlock bundle','180 coins · No real payment','unlock14()',g.brand.vip14||balance12()<180)+'</article>'}
 function unlock14(){let g=game;if(g.brand.vip14||!charge12(180))return;g.brand.vip14=true;g.brand.kits=[...new Set([...g.brand.kits,12,13,14])];draw()}
 const jokes14=[
@@ -525,12 +525,9 @@ const shots14=['Double leg','Single leg','Body lock','Outside trip','Inside trip
 const schemes14=[['Read & react','Balanced. No extra gas cost.'],['Stay outside','Less takedown danger. Costs gas when trapped.'],['Chain wrestling','More attempts. Expensive if denied.'],['Play guard','Submission threat underneath. Give up standing initiative.'],['Counter rush','Punish aggressive opponents. Struggle against patient ones.'],['Empty the tank','Short burst of offense. Heavy cost late.']]
 function plans14(x){return '<label>Round strategy<select onchange="choose10(\'plan14\',+this.value)">'+schemes14.map(([n],i)=>'<option '+(i===(x.plan14||0)?'selected':'')+'>'+n+'</option>').join('')+'</select></label><p>'+schemes14[x.plan14||0][1]+'</p>'}
 function balanceFight14(g,x,e,p,f){
-let k=x.plan14||0,r=x.rows.at(-1),opp=g.roster[g.target],rush=x.enemyPlan==='Rally'||opp.style==='Muay Thai',style=x.alt&&g.b!=='Specialist'?g.b:g.a,key=k+'-'+p+'-'+f
-x.repeat14=x.key14===key?(x.repeat14||0)+1:0;x.key14=key
-let tax=[0,x.pos==='Standing'?.1:.75,.9,.25,.1,1.7][k],bonus=[0,x.pos==='Standing'?3:-5,x.pos!=='Standing'?3:style==='Wrestling'?5:0,x.pos==='Ground'?6:-4,rush?7:-3,g.energy>38?8:-10][k]
-g.energy=Math.max(0,g.energy-tax-g.life.stress*.009)
-let skill=g.skills.find(t=>t.s===style).value,over=Math.max(0,skill-opp.rating)
-return e*.79+bonus+(g.ped14?5:0)+(g.coach14===1?3+gyms[g.life.gym].tier:0)-[0,-7,6,10][g.d]-Math.min(4,x.repeat14*.24)-g.life.stress*.105-over*.15+(g.energy<20?-7:0)+(g.enemy<20?6:0)
+ let k=x.plan14||0,rush=x.enemyPlan==='Rally'||g.roster[g.target].style==='Muay Thai'
+ g.energy=Math.max(0,g.energy-[0,.1,.25,.16,.1,.64][k]-g.life.stress*.003)
+ return e*.76+[0,x.pos==='Standing'?2:-2,x.pos==='Standing'?0:2,x.pos==='Ground'?4:-2,rush?5:-1,g.energy>35?5:-6][k]+(g.ped14?3:0)+(g.coach14===1?2+gyms[g.life.gym].tier*.6:0)-g.life.stress*.066+(g.energy<15?-5:0)+(g.enemy<15?5:0)
 }
 const mat15=['Full guard','Half guard','Side control','Mount','Back control','Turtle','Leg entanglement']
 const holds15=[
@@ -544,8 +541,8 @@ const holds15=[
 const calls15={
  jab:['Box',1],body:['Body work',2],kick:['Leg kicks',2],clinch:['Tie up',2],ankle:['Ankle pick',2],lock:['Body lock',4],duck:['Duck under',3],toss:['Lateral drop',5],single:['Single leg',3],double:['Power double',5],throw:['Hip toss',3],trip:['Inside trip',3],drag:['Arm drag',2],mat:['Mat return',4],exit:['Break away',2],pass:['Advance',3],strike:['Ground strikes',3],back:['Take back',4],sweep:['Sweep',3],stand:['Stand up',3],legs:['Leg entry',3],scramble:['Scramble',3],cover:['Defend',0],breathe:['Recover',0]}
 function standard15(x){
-if(x.pos==='Standing')return ['jab','body','kick','clinch','single','double','ankle','duck','cover','breathe']
-if(x.pos==='Clinch')return ['body','throw','trip','drag','mat','lock','toss','exit','cover','breathe']
+if(x.pos==='Standing')return ['jab','cross18','body','kick','high18','rear18','arm18','clinch','single','double','ankle','duck','cover','breathe']
+if(x.pos==='Clinch')return ['body','knee18','elbow18','throw','trip','drag','mat','lock','toss','exit','cover','breathe']
 let p=x.mat15||0,top=!x.owner
 let list=top?['strike',...([0,1,2,5,6].includes(p)?['pass']:[]),...(p===4?[]:['back']),'stand']:['sweep','stand','scramble']
 if([0,1].includes(p))list.push('legs')
@@ -557,7 +554,7 @@ return list.concat(subs,['cover','breathe'])
 function pos15(x){return x.pos==='Ground'?mat15[x.mat15||0]+' · '+(x.owner?'Bottom':'Top'):x.pos}
 function act15(k){
 let g=game,x=g.live;if(!x||x.break10||![2,3].includes(x.mode))return
-let a=options15(x)[k];if(!a)return
+let a=options15(x)[k];if(!a)return;x.note18=''
 let cost=tech16[a]?.gas??calls15[a]?.[1]??4
 if(cost>g.energy)return
 clearTimeout(timer);playing=false;x.prompt=null;x.started=true;x.call15=a;view8=0
@@ -576,19 +573,13 @@ x.mode=2;view8=0;playing=true;x.started=true;draw();scrollTo(0,0);liveStep()
 function speed15(v){speed=v;if(playing){clearTimeout(timer);timer=setTimeout(liveStep,2600/speed)}}
 function liveUI15(g,f){
 let x=g.live
-return '<div id=stream15>'+broadcast15(g)+'</div>'+(x.mode===2?'<div class=transport15>'+btn(playing?'Ⅱ Pause & call':'▶ Play live','toggle15()',true)+'<select aria-label="Broadcast speed" onchange="speed15(+this.value)">'+[1,2,5,10].map(v=>'<option value='+v+' '+(speed===v?'selected':'')+'>'+v+'×</option>').join('')+'</select></div>':'')+(playing?'<p class=help15>Pause to choose the next move.</p>':actions15(g)+btn('Let fighter decide · 1 exchange','auto15()')+'<details><summary>Strategy & style</summary>'+controls10(g)+'</details>')+'<details id=report15 ontoggle="if(this.open&&playing)reportPause15()"><summary>Damage, stats & commentary log</summary><div id=detail15>'+board8(g,f)+fightTools11(g)+'</div></details>'
+return '<div id=stream15>'+broadcast15(g)+'</div>'+(x.mode===2?'<div class=transport15>'+btn(playing?'Ⅱ Pause & call':'▶ Play live','toggle15()',true)+'<select aria-label="Broadcast speed" onchange="speed15(+this.value)">'+[1,2,5,10].map(v=>'<option value='+v+' '+(speed===v?'selected':'')+'>'+v+'×</option>').join('')+'</select></div>':'')+(playing?'<p class=help15>Pause to choose the next move.</p>':actions15(g)+combos18(g,x)+btn('Let fighter decide · 1 exchange','auto15()')+'<details><summary>Strategy & style</summary>'+controls10(g)+'</details>')+'<details id=report15 ontoggle="if(this.open&&playing)reportPause15()"><summary>Damage, stats & commentary log</summary><div id=detail15>'+board8(g,f)+fightTools11(g)+'</div></details>'
 }
 function auto15(){let x=game.live;if(!x||x.break10)return;clearTimeout(timer);playing=false;x.prompt=null;x.started=true;tick(x.pace||0);draw()}
-function callEffect15(x,a){
-if(!a)return 0
-let g=game,gas=tech16[a]?.gas??calls15[a]?.[1]??4;x.same15=x.last15===a?(x.same15||0)+1:0;x.last15=a
-g.energy=Math.max(0,g.energy-gas)
-let skill=tech16[a]?.i??(['double','single','mat','drag','trip','sweep','scramble','toss','lock','ankle','duck'].includes(a)?4:!calls15[a]||x.pos==='Ground'?3:a==='throw'?6:a==='kick'?1:0)
-return (a==='breathe'?-32:a==='cover'?-5:6+(g.skills[skill].value-40)*.18)-Math.min(20,x.same15*5)
-}
+
 function matMove15(x,i,a,s){
 let top=x.owner===i,p=x.mat15||0
-if(a==='stand'){x.pos='Standing';return 'Returns to the feet'}
+if(a==='stand'){set18(x,'Standing');return 'Returns to the feet'}
 if(a==='pass'){x.mat15=[1,2,3,3,4,4,1][p];return 'Advances to '+mat15[x.mat15]}
 if(a==='back'){if(Math.random()<.58){x.mat15=4;return 'Takes the back'}x.mat15=5;return 'Forces a turtle scramble'}
 if(a==='legs'){x.mat15=6;return 'Enters a leg entanglement'}
@@ -622,7 +613,7 @@ return Math.min(100,Math.round(.42*s+.2*t+.28*a+.1*g.skills.reduce((x,y)=>x+y.va
 }
 function title12(){
 mode12='title';apply12();clearTimeout(timer);playing=false;closeMenu();paint(game?.look||0);head12()
-$('app').innerHTML='<div class="cover12 cover15"><small>CAREER SIMULATOR &nbsp; / &nbsp; 1.7</small><div class=cage12></div><div class=badge15>FC<br>17</div><h1>FULL<br><b>COMBAT</b></h1><div class=player12>'+esc(profile11?'Signed in · '+profile11:'Guest · This browser')+'</div></div><div class=eyebrow12>Choose a mode</div><button class="tile12 start12" onclick="enter12()"><small>01 &nbsp; / &nbsp; '+(game?'CONTINUE':'PLAY')+'</small><h2>MMA Career Mode <span>↗</span></h2>'+(game?esc(game.n)+' · '+rec14(game):'Start your amateur career')+'</button><button class=tile12 disabled><small>02 &nbsp; / &nbsp; 🔒 LOCKED</small><h2>Promoter Mode</h2>In development</button><div class=grid>'+btn('Careers · 5 slots','slots()')+btn('Settings','settings12()')+'</div>'+(profile11?btn('Account · '+esc(profile11),'accounts11()'):'<div class=grid>'+btn('Google login',"accounts11()",true)+btn('Local profiles',"accounts11('local')")+'</div>')+btn('Open playbook','guide(0)')
+$('app').innerHTML='<div class="cover12 cover15"><small>CAREER SIMULATOR &nbsp; / &nbsp; 1.8</small><div class=cage12></div><div class=badge15>FC<br>18</div><h1>FULL<br><b>COMBAT</b></h1><div class=player12>'+esc(profile11?'Signed in · '+profile11:'Guest · This browser')+'</div></div><div class=eyebrow12>Choose a mode</div><button class="tile12 start12" onclick="enter12()"><small>01 &nbsp; / &nbsp; '+(game?'CONTINUE':'PLAY')+'</small><h2>MMA Career Mode <span>↗</span></h2>'+(game?esc(game.n)+' · '+rec14(game):'Start your amateur career')+'</button><button class=tile12 disabled><small>02 &nbsp; / &nbsp; 🔒 LOCKED</small><h2>Promoter Mode</h2>In development</button><div class=grid>'+btn('Careers · 5 slots','slots()')+btn('Settings','settings12()')+'</div>'+(profile11?btn('Account · '+esc(profile11),'accounts11()'):'<div class=grid>'+btn('Google login',"accounts11()",true)+btn('Local profiles',"accounts11('local')")+'</div>')+btn('Open playbook','guide(0)')
 scrollTo(0,0)
 }
 function enter12(){unpack17(game);mode12='career';tab=0;draw()}
@@ -676,8 +667,8 @@ $('steps12').innerHTML=['Identity','Look','Style','Talent'].map((x,n)=>btn(x,'st
 $('next12').innerHTML=(i?btn('Back','stepTo12('+(i-1)+')'):'')+(i<3?btn('Next →','stepTo12('+(i+1)+')',true):'')
 previewFace12();scrollTo(0,0)
 }
-const plus12=['Early edge','More finishing power','Late rally','Extra technical XP','Extra stamina','More fans per fight','Lower training fatigue','Better film study','Recover more gas in corner','Higher starting composure']
-const minus12=['Sluggish start','Late slowdown','Debut nerves','Less technical XP','Less stamina','Fewer fans per fight','Higher training fatigue','Less effective film','Less gas from corner','Lower starting composure']
+const plus12=['Early edge','More finishing power','Late rally','Extra technical XP','Extra stamina','More fans per fight','Lower training fatigue','Better film study','Recover more gas in corner','More first-round initiative']
+const minus12=['Sluggish start','Late slowdown','Debut nerves','Less technical XP','Less stamina','Fewer fans per fight','Higher training fatigue','Less effective film','Less gas from corner','Less first-round initiative']
 function random12(d){
 let order=perks.map((_,i)=>i)
 function take(n){return Array.from({length:n},()=>order.splice(rand(order.length),1)[0])}
@@ -1237,9 +1228,9 @@ function note8(g,msg,n){g.cash+=n;g.life.ledger.unshift('W'+g.week+' · '+msg+' 
 function pass8(g,days,act='normal'){
 let l=g.life;l.day+=days
 while(l.day>=7){
-l.day-=7;g.week++;l.used10=0;g.rest=Math.max(0,(g.rest||0)-1);l.weeks++;week15(g);onWeek17(g)
+l.day-=7;g.week++;if(g.bio)yearly18(g);l.used10=0;g.rest=Math.max(0,(g.rest||0)-1);l.weeks++;week15(g);onWeek17(g)
 let job=jobs[l.job],gym=gyms[l.gym],paid=act==='rest'?Math.round(job[1]*.5):job[1],fee=275+gym.fee
-let bonus=act==='work'&&l.job?140:0
+if(act==='rest'&&g.fc18)g.fc18.rehab++;let bonus=act==='work'&&l.job?140:0
 note8(g,job[0]+' $'+(paid+bonus)+' / costs $'+fee,paid+bonus-fee)
 l.stress=clamp8(l.stress+(g.d===3&&act!=='rest'?3:0)+job[2]+(act==='rest'?-28-4*mod12(g,17):act==='work'&&l.job?10:act==='media'?6:-2))
 if(act==='media'){g.fans+=20;trend8(g,'Media appearance',1,5)}
@@ -1260,7 +1251,7 @@ l.event={id,week:g.week};l.prev=id
 }
 }
 }
-function skip8(n,act){pass8(game,n,act);draw()}
+function skip8(n,act){if(game.retired14)return;pass8(game,n,act);draw()}
 function event8(g){
 let l=g.life;if(!l.event)return ''
 let [s,a,c,x,h,r,t]=eventSet[l.event.id]
@@ -1329,7 +1320,7 @@ function finish8(g,x,w,stop){
 let rows=x.rows,r=rows.at(-1),prior=rows.slice(0,-1),down=[0,1,2].filter(j=>prior.reduce((v,y)=>v+y.cards[j][0]-y.cards[j][1],0)<=-2).length
 let lost=prior.filter(y=>y.cards.filter(c=>c[0]<c[1]).length>=2).length
 let big=w===1&&stop&&lost>=2&&down>=2,late=w===1&&stop&&r.time>=duration14()-30&&rows.length===x.max
-let name=big?'COMEBACK':late?'AT THE BUZZER':w===1&&!g.target?'AND NEW':w===1&&!g.rank?'AND STILL':w===1?'VICTORY':w===0?'DRAW':'DEFEAT'
+let name=big?'COMEBACK':late?'AT THE BUZZER':w===1&&!g.rank?'AND STILL':w===1&&!g.target?'AND NEW':w===1?'VICTORY':w===0?'DRAW':'DEFEAT'
 let desc=big?'Down on '+down+' cards after losing '+lost+' rounds'+(x.cuts[0]?', bleeding from '+x.cuts[0]+(x.cuts[0]===1?' cut':' cuts'):'')+'. '+(rows.length===x.max?clock(duration14()-r.time)+' left in the fight. ':'')+stop+' in round '+rows.length+'. The whole building is on its feet.':late?'Just '+(duration14()-r.time)+' seconds from the final horn.':w===1&&stop?'The referee steps in. It’s over.':w===1?'The judges have their winner.':w===0?'Nothing separates them.':'The corner regroups.'
 let boost=big?34:late?22:w===1?stop?13:8:w===0?3:-4
 trend8(g,name,w===1?big?12:4:w===0?1:-2,boost)
@@ -1378,7 +1369,7 @@ a.week=g.week
 if(g.history.length>(a.record??g.history.length)){
 let confirmed=postFeed(g,'Fight Desk',g.n+' · '+g.result,0,true);confirmed.result13=g.result;resultThread16(g,confirmed)
 postFeed(g,pick(['MatSide',g.bio.town+' Fight Club','Round Six']),g.won?'Who do you want to see '+g.n+' fight next?':'What should '+g.n+' change for the next camp?',0,true)
-charge12(-6);flash8(g)
+charge12(-fc18.coins);flash8(g)
 }
 a.record=g.history.length
 }
@@ -1457,7 +1448,7 @@ redraw()
 }
 function shop(g){
 let k=g.kit
-return '<div class=row><h2>Shop</h2><b>'+k.coins+' coins</b></div><small>Cosmetics only · No real payments</small><p>Earn 6 coins per fight. Everything you unlock stays in this career.</p>'+looks.map(([name,a,b,c],i)=>{
+return '<div class=row><h2>Shop</h2><b>'+k.coins+' coins</b></div><small>Cosmetics only · No real payments</small><p>Earn 5 coins per fight. Everything you unlock stays in this career.</p>'+looks.map(([name,a,b,c],i)=>{
 let owned=k.owned.includes(i),active=(g.look||0)===i,price=100+(i-4)*25
 return '<section style="background:linear-gradient(125deg,'+b+','+c+');border-color:'+a+'"><small style="color:'+a+'">'+name+'</small><h2>'+badges[Math.max(0,i-3)]+' '+esc(g.n)+'</h2><small>'+esc(g.a)+' · '+esc(g.division)+'</small>'+(active?'<p>✓ Equipped</p>':owned?btn('Equip','equip('+i+')'):preview===i?btn('Confirm · '+price+' coins','equip('+i+')',true)+btn('Cancel','preview=-1;redraw()'):btn(price+' coins · '+(k.coins>=price?'Unlock':'Need '+(price-k.coins)+' more'),k.coins>=price?'preview='+i+';redraw()':''))+'</section>'
 }).join('')
@@ -1484,8 +1475,8 @@ if(!res.ok)throw Error()
 let version=(await res.text()).match(/Career \/ (\d+\.\d+)/)
 if(!version)throw Error()
 let [major,minor]=version[1].split('.').map(Number)
-if(major>1||(major===1&&minor>7)){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
-if(manual)box.textContent=major===1&&minor===7?'Up to date · 1.7':'Site still serves '+version[1]
+if(major>1||(major===1&&minor>8)){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
+if(manual)box.textContent=major===1&&minor===8?'Up to date · 1.8':'Site still serves '+version[1]
 }catch{if(manual)box.textContent='Update check unavailable. Your game still works.'}
 }
 
@@ -1578,7 +1569,7 @@ let list=roster(g,idx),up=Math.random()<1/(1+Math.exp((left.rating-right.rating+
 winner.w++;loser.l++;winner.streak=(winner.streak||0)+1;loser.streak=0
 let how=pick(['Decision','Decision','TKO','KO','Submission']),title=!p
 honors(g,winner.name,how,tier17(idx),title,winner.rating+5<=loser.rating)
-if(up)[list[p],list[p+1]]=[right,left]
+tape18(winner,1,how);tape18(loser,-1,how);if(up)[list[p],list[p+1]]=[right,left]
 if(title)reign(g,idx,at)
 for(let f of [winner,loser]){
 let change=f.scout03.age<26&&rand(3)===0?1:f.scout03.age>34&&rand(3)===0?-1:0
@@ -1609,7 +1600,7 @@ reign(g,k,at)
 w.retired.length=Math.min(w.retired.length,50)
 }
 }
-function syncWorld(g){
+function syncWorld(g){if(g.fc18?.camp)return
 worldInit(g)
 let w=g.world
 if(active(g)>=0&&w.time===g.week)reign(g,active(g),w.time)
@@ -1721,10 +1712,10 @@ b.gear=i;preview=-1;redraw()
 function store9(g){
 let b=g.brand
 let h='<div class=strip>'+['Packs','Themes','Card','Kits','Coins'].map((s,i)=>btn(s,'storeTab='+i+';preview=-1;draw()',storeTab===i)).join('')+'</div>'
-if(storeTab===4)return h+vip14(g)+'<section><small>Shared balance</small><h1>◉ '+balance12()+'</h1>Earn 6 coins for each completed fight.</section><article><h2>Talent rolls</h2><p>Spend coins when creating a new career. Traits cost 25. Genetics cost 40. Your existing fighters keep their stats.</p>'+btn('Open career slots','slots()')+'</article><p>Shared across this profile’s five careers. Cosmetics stay with the fighter. No real-money purchases.</p>'
+if(storeTab===4)return h+vip14(g)+'<section><small>Shared balance</small><h1>◉ '+balance12()+'</h1>Earn 5 coins for each completed fight.</section><article><h2>Talent rolls</h2><p>Spend coins when creating a new career. Traits cost 25. Genetics cost 40. Your existing fighters keep their stats.</p>'+btn('Open career slots','slots()')+'</article><p>Shared across this profile’s five careers. Cosmetics stay with the fighter. No real-money purchases.</p>'
 if(storeTab===3)return h+wardrobe9(g)
 if(storeTab===1)return h+shop(g)
-h+='<div class=row><h2>Fight packs</h2><b>'+g.kit.coins+' coins</b></div><p>Banner, broadcast colors and a downloadable story card. Earn 6 coins per fight. No cash purchases.</p>'
+h+='<div class=row><h2>Fight packs</h2><b>'+g.kit.coins+' coins</b></div><p>Banner, broadcast colors and a downloadable story card. Earn 5 coins per fight. No cash purchases.</p>'
 if(storeTab===2)return h+identity(g)+'<label>Nickname<input id=alias9 maxlength=22 value="'+esc(b.alias)+'"></label>'+btn('Save nickname',"game.brand.alias=document.getElementById('alias9').value.trim().replace(/[<>]/g,'');draw()")+btn('Download story card ↓','export9()',true)
 return h+packs.map((p,i)=>'<article><div class=row><b>'+p[0]+'</b><small>'+p[1]+'</small></div>'+identity(g,i)+(b.skin===i?btn('Equipped · My card →','storeTab=2;draw()'):b.items.includes(i)?btn('Equip','style9('+i+')'):preview===i?btn('Confirm · '+p[3]+' coins','style9('+i+')',true)+btn('Cancel','preview=-1;redraw()'):node('Unlock · '+p[3]+' coins',g.kit.coins<p[3]?'Need '+(p[3]-g.kit.coins)+' more':'Preview above','preview='+i+';redraw()',g.kit.coins<p[3]))+'</article>').join('')
 }
@@ -1770,7 +1761,7 @@ g.ind??={pool:[],awards:[],run:0,deal:null,spoken:-1,mentions:[]}
 const manual11=[
 ['Welcome to Full Combat','Open Fight offers to see your matchups. Train, spend XP and recover before accepting. Your fighter has a birthday every 52 weeks. Legend adds three flaws, faster fatigue and tougher opposition.',0],
 ['Picking opponents','Decline an offer to pass for the week. You’ll see the risk of a leak first. Repeated passes increase it. If word spreads, trust and reputation fall. Rest to refresh. Championships take five pro rounds.',14],
-['The GOAT chase','Collect milestones on Accomplishments. Win 20 pro bouts, finish 12, put eight wins together, win the Global Fight League belt and defend pro gold three times. Your high marks are permanent.',13],
+['The GOAT chase','Collect milestones on Accomplishments. Win 22 pro bouts, finish 13, put nine wins together, win the Global Fight League belt and defend pro gold four times. Your high marks are permanent.',13],
 ['Corner reads','Watch your opponent’s intent. Use the suggested answer for an edge, vary your calls and cash in setups on the following exchange. Extra tactics depend on position. Damage to the body costs stamina. Leg damage makes movement harder.',0],
 ['Fight night bonuses','Pro finishes earn bonuses, as do title wins and beating a fighter rated six points above you. A high-action bout can pay both fighters. Check your receipt in Fight history.',5],
 ['The social game','Use Ringside to message fighters, find posts and quote them. Open New post to publish a weekly fan poll. Your public identity changes how people react. Tap your identity for recent changes.',9],
@@ -1801,7 +1792,7 @@ const manual11=[
 ['Ringside','This feed is simulated within your career. Publish a post, call out a fighter, reply, like or share. Tags shows mentions, Watch shows followed fighters and Hot sorts by activity. Callouts build rivalry heat.',9],
 ['Public image','Reputation measures conduct. Hype spikes after finishes and cools between events. Both affect sponsors and contracts. Fatigue lowers starting stamina. Tap the meters to review recent changes.',11],
 ['Fight World','Follow upcoming cards, search pro fighters, view division rankings, title lineage, prospects, retirements, pound-for-pound leaders and annual awards. Tap a fighter to follow them. Simulating an event advances time and expenses.',6],
-['Shop & exports','Earn 6 coins per bout. Preview packs, themes and kits. Buy cosmetics with coins only. My card exports a vertical image. Looks do not change ratings or scoring.',7],
+['Shop & exports','Earn 5 coins per bout. Preview packs, themes and kits. Buy cosmetics with coins only. My card exports a vertical image. Looks do not change ratings or scoring.',7],
 ['Your record','Profile contains personal details, traits, achievements and belts. Fight history has career averages, stats, round reports, highlights and scorecards. Medical holds must clear before booking.',5],
 ['Accounts & backups','Guest saves stay on this browser. Open Account to copy them into a locked profile. Keep your passphrase and export the encrypted file for all five slots. Lock before handing over your phone. If cloud is enabled, verify your email and wait for Synced before switching devices.',-1],
 ['Milestones & fight rewards','Win or lose, the result shows your XP, new fans and coins. Look in Profile for eight milestones. Fight history keeps the key exchanges from new bouts.',3],
@@ -1996,7 +1987,7 @@ return (g.mic&&!post?'<small>'+esc(g.clips[0]?.detail||'')+'</small><hr>':'')+'<
 }
 function skipPress(){
 let g=game;g.mic=0;tab=0
-if(g.phase==='interview'){g.phase='home';tab=0;draw()}else{g.phase='bout';g.energy=100+mod12(g,4)*10-Math.floor(g.life.stress*.65)+g.gas+(g.bg===0?12:0);g.enemy=100;g.rounds=[];launch();draw()}
+if(g.phase==='interview'){g.phase='home';tab=0;draw()}else{g.phase='bout';g.energy=100+mod12(g,4)*10-Math.floor(g.life.stress*.46)+g.gas+(g.bg===0?12:0);g.enemy=100;g.rounds=[];launch();draw()}
 }
 function answer(i,own){
 let g=game,{q,name,post}=question(g),x=g.feuds.find(v=>v.name===name)
@@ -2041,6 +2032,7 @@ $('world').onchange=()=>{$('editor').open=$('world').selectedIndex===2}
 document.querySelector('.form12').oninput=previewFace12
 stepTo12(0)
 }
+manual11.push(['Booked camps','Select a date, weekly blocks and optional staff. A quick camp is free. Staff fees recur each full camp. Two weeks pass after the fight. Age 56 ends a career.',14],['Combinations','Camp or Skills → Combination studio. Save 2–4 actions for 12 coins. Look in Interactive or paused Live. Each move can fail. No stat boost.',8],['Damage and timing','Use a jab before a cross or an entry. Lead and rear leg damage slow movement. Body damage drains gas. Arms affect control. Risky turns invite counters.',1])
 function start(){
 let age=+$('years').value,cm=+$('cm').value,reach=+$('reach').value,nation=$('nation').value.trim()
 if(![age,cm,reach].every(Number.isInteger)||age<18||age>50||cm<140||cm>230||reach<130||reach>250||!nation)return alert('Enter nationality, age 18–50, height 140–230 cm and reach 130–250 cm.')
@@ -2081,12 +2073,12 @@ else return
 g.life.stress=clamp8(g.life.stress+8-mod12(g,6)*2);g.life.used10++;g.slots--;let pos=scrollY,opened=[...document.querySelectorAll('details')].map(x=>x.open);draw();document.querySelectorAll('details').forEach((x,i)=>x.open=!!opened[i]);scrollTo(0,pos)
 }
 function book(i){if(!game.roster[i]||!matches(game).includes(i)||game.retired14||(!game.stage&&limit14(game))||game.phase!=='home')return;if(game.stage&&!game.ind.deal?.left)return alert('Choose a contract first.');if(game.rest)return alert("Complete recovery before booking.")
-let g=game;if(g.life.stress>=60&&!confirm('High fatigue. Base injury risk is '+risk13(g.life.stress)+'% before fight damage. Accept anyway?'))return;g.offers17=null;tab=0;g.bookFatigue13=g.life.stress;g.promise04=false;g.verdict='';g.mic=0;g.heat=g.feuds.find(v=>v.name===g.roster[i].name)?.heat||0;g.target=i;g.phase='press';g.rival=g.roster[i].name===g.last;if(options12().auto)skipPress();else draw()
+let g=game;if(g.life.stress>=60&&!confirm('High fatigue. Base injury risk is '+risk13(g.life.stress)+'% before fight damage. Accept anyway?'))return;g.offers17=null;tab=0;g.bookFatigue13=g.life.stress;g.promise04=false;g.verdict='';g.mic=0;g.heat=g.feuds.find(v=>v.name===g.roster[i].name)?.heat||0;g.target=i;g.rival=g.roster[i].name===g.last;book18(g,g.roster[i])
 }
 function media(i){
 let g=game;g.heat=i===1?g.heat+20:Math.max(0,g.heat-8);g.respect+=i===0?5:0
 g.fans+=i===1?50*(1+g.stage):10;g.hype=i===1;g.phase='bout'
-g.energy=100+mod12(g,4)*10-Math.floor(g.life.stress*.65)+g.gas+(g.bg===0?12:0);g.enemy=100;g.rounds=[];launch();draw()
+g.energy=100+mod12(g,4)*10-Math.floor(g.life.stress*.46)+g.gas+(g.bg===0?12:0);g.enemy=100;g.rounds=[];launch();draw()
 }
 const ground=s=>['Wrestling','Judo','Sambo','Jiu-Jitsu'].includes(s)
 let timer,playing=false,speed=1
@@ -2117,15 +2109,16 @@ let counts=new Map;ends.forEach(x=>counts.set(x.stop,(counts.get(x.stop)||0)+1))
 return '<p>Career draws · '+(g.draws||0)+'</p><h2>Performance</h2><small>Since v0.4 · '+a.length+' bouts</small>'+(t?'<article>'+Object.entries({'Cage time':clock(t),'Average bout':clock(Math.round(t/a.length)),'Finish rate':pct(ends.length,wins.length),'Fastest win':ends.length?clock(Math.min(...ends.map(x=>x.seconds))):'—','Top finish':[...counts].sort((a,b)=>b[1]-a[1])[0]?.[0]||'—','Win streak record':best,'Landed / min':(s[1]*60/t).toFixed(2),'Absorbed / min':(b[1]*60/t).toFixed(2),'Accuracy':pct(s[1],s[2]),'Strike defense':pct(b[2]-b[1],b[2]),'TD accuracy':pct(s[8],s[9]),'TD defense':pct(b[9]-b[8],b[9]),'Subs / 15 min':(s[10]*900/t).toFixed(2)}).map(([k,v])=>'<p class=row>'+k+'<b>'+esc(v)+'</b></p>').join('')+'</article>':'')
 }
 function fresh(){return {time:0,stats:pair(),log:[]}}
-function launch(){view8=0;round8=-1;
+function launch(){view8=0;round8=-1;init18(game);
 let g=game
-g.live={duration14:g.stage?300:180,rows:[fresh()],mode:options12().mode??1,health:[[0,0,0],[0,0,0]],cuts:[0,0],pos:'Standing',owner:0,max:g.stage&&(!g.rank||!g.target)?5:3}
+g.live={duration14:g.stage?300:180,plan14:g.fc18?.camp?.plan||0,rows:[fresh()],mode:options12().mode??1,health:[[0,0,0],[0,0,0]],cuts:[0,0],pos:'Standing',owner:0,max:g.stage&&(!g.rank||!g.target)?5:3}
 }
 function power(g,style){
 let v=s=>g.skills.find(t=>t.s===s).value
-return (gyms[g.life.gym].s===style?2:0)+.66*v(style)+.19*v(style===g.a&&g.b!=='Specialist'?g.b:g.a)+.15*v(g.roster[g.target].style)+g.film+[0,9,-3,-7][g.d]
+let support=g.b==='Specialist'?v(style):v(style===g.a?g.b:g.a)
+return (gyms[g.life.gym].s===style?2:0)+.76*v(style)+.12*support+.12*v(g.roster[g.target].style)+g.film*.76+(g.b!=='Specialist'?3:0)
 }
-function score(s){return s[1]+s[0]*8+s[8]*2+s[10]*3+s[12]/24+s[3]*.2}
+function score(s){return s[1]+s[0]*8+s[8]*2+(s[13]||0)*1.35+s[12]/22+s[3]*.2}
 function tick(plan){
 let g=game,x=g.live,f=g.roster[g.target],a=g.bio,b=f.scout03,r=x.rows.at(-1),n=x.rows.length
 let style=(x.alt||plan===3)&&g.b!=='Specialist'?g.b:g.a,L=a.levels[styles.indexOf(style)],delta=i=>a.attr[i]-b.attr[i]
@@ -2134,85 +2127,13 @@ let perks8=g.elite[styles.indexOf(style)],trail=read8(x.rows),risk=x.push?.1:0,c
 let focus=x.focus||0,grap=ground(style),onTop=x.pos==='Ground'&&x.owner===0
 let arts=g.art12[styles.indexOf(style)],perks13=g.spec13[styles.indexOf(style)]
 if((perks13[1]===1&&n===1)||(perks13[1]===2&&n>=3))closing+=perks13[1]===1?.05:.06
-let edge=(plan===perks13[0]&&plan!==0?4:0)+(arts[0]&&x.pos!=='Standing'?3:0)+(n===1?mod12(g,9)*3:0)+(x.burst>0?7:x.burst<0?-5:0)+(x.momentum||0)*.24+(x.read10?4:0)+(focus===7&&onTop?6:0)+(focus===8&&x.pos==='Standing'?2:0)+(focus===4&&x.pos==='Clinch'?5:0)+(focus>=1&&focus<=3&&grap?-3:0)+(perks8[0]&&n===1?3:0)+extra*.5+M[3]*2.5+M[0]*2+(power(g,style)-f.rating)*.62+bonus(a,n)-bonus(b,n)+[0,5,-4,2][plan]+(g.energy-g.enemy)*.18+delta(0)*.07+delta(3)*.08+delta(4)*.06+L[0]+L[2]*.7+(x.pos==='Standing'?Math.max(-3,Math.min(3,(a.reach-b.reach)/5)):x.owner===0?4:-4)+(x.health[1][2]-x.health[0][2])*.1
+let edge=(plan===perks13[0]&&plan!==0?4:0)+(arts[0]&&x.pos!=='Standing'?3:0)+(n===1?mod12(g,9)*3:0)+(x.burst>0?7:x.burst<0?-5:0)+(x.momentum||0)*.24+(x.read10?4:0)+(focus===7&&onTop?6:0)+(focus===8&&x.pos==='Standing'?2:0)+(focus===4&&x.pos==='Clinch'?5:0)+(focus>=1&&focus<=3&&grap?-3:0)+(perks8[0]&&n===1?3:0)+extra*.5+M[3]*2.5+M[0]*2+(power(g,style)-f.rating)*.62+bonus(a,n)-bonus(b,n)+[0,5,-4,2][plan]+clip18((g.energy-g.enemy)*.105,-8,8)+delta(0)*.07+delta(3)*.08+delta(4)*.06+L[0]+L[2]*.7+(x.pos==='Standing'?Math.max(-3,Math.min(3,(a.reach-b.reach)/5)):x.owner===0?4:-4)+(x.health[1][2]-x.health[0][2])*.1
 edge=balanceFight14(g,x,edge,plan,focus)+traitEdge16(g,x);if(x.enemyPlan==='Rally')edge-=g.enemy>15?4:-4
-if(x.enemyPlan==='Read'&&x.lastFocus===focus)edge-=3
+if(x.enemyPlan==='Read'&&focus&&x.lastFocus===focus)edge-=fc18.adapt[g.d]*2
 if(x.enemyPlan==='Protect')edge+=2
 x.lastFocus=focus
-let call=x.call15||'';delete x.call15;x.lastCall15=call
-edge+=readFight17(g,x,r,call,plan)+callEffect15(x,call)+campEdge15(g,x,r,call,focus)
-if(call==='breathe')g.energy=Math.min(140,g.energy+6)
-if(call==='body')focus=2
-if(call==='kick')focus=3
-if(call==='jab')focus=1
-let i=Math.random()<1/(1+Math.exp(-edge/26))?0:1,j=1-i,s=r.stats[i],d=x.health[j],art=i?f.style:style,att=i?b:a,opp=i?a:b
-let sec=Math.min(duration14()-r.time,10+rand(13)),msg='',stop='',gr=ground(art)
-r.time+=sec
-if(x.pos!=='Standing')r.stats[x.owner][12]+=sec
-let roll=Math.random(),td=gr?.43:.09,sub=gr?.43:.14
-if(i&&x.enemyPlan==='Control')td=Math.min(.8,td+.22)
-if(i){
- if(x.previous17==='deny17')td=Math.max(td,.73)
- if(x.previous17==='angle17'){td=.025;roll=.85}
- if(x.previous17==='frame17')td=Math.max(td,.7)
- if(x.previous17==='guard17')sub=Math.max(sub,.48)
- if(x.previous17==='float17'&&x.owner!==i)roll=.3
- if(x.previous17==='trap17'&&x.owner===i)roll=.87
-}
-if(!i){if(focus===5||focus===6||focus===7)td=gr?.72:.46
-if(focus===8||focus>=1&&focus<=3)td=.025
-if(focus===6)sub=gr?.75:.42
-if(focus===7)sub=.04
-if(focus===4&&x.pos==='Standing')roll=.78+roll*.22
-}
-if(!i&&x.plan14===2)td+=.2
-if(!i&&x.plan14===3&&x.pos==='Ground')sub+=.21
-if(i&&x.plan14===1)td*=.62
-let shot15={ankle:'Ankle pick',lock:'Body lock',duck:'Duck under',toss:'Lateral drop',single:'Single leg',double:'Power double',trip:'Inside trip',throw:'Hip toss',mat:'Mat return',drag:'Arm drag'}
-let direct=!i&&call
-let tech=!i&&(call?tech16[call]:autoTech16(g,x,style,focus))
-if(tech&&!call)g.energy=Math.max(0,g.energy-tech.gas)
-if(direct&&!tech){if(shot15[call]){td=1;focus=5}
-else if(['jab','body','kick','strike'].includes(call)){td=sub=0;roll=.86;focus=call==='strike'?7:focus}
-else if(!calls15[call]){sub=1;roll=0}}
-if(i&&call==='cover')risk-=.035
-let shift=direct&&!tech&&x.pos==='Ground'?matMove15(x,0,call,s):''
-if(!i&&calls17[call]){msg=utility17(call,x,r,g,s)}else if(tech){
- let k=tech.i,subtech=tech.type==='U'
- let convert=risk+closing+(g.art12[k][1]?.03:0)+g.bio.levels[k][1]*(subtech?.013:.018)+(subtech&&g.master[k][1]?.04:0)+(att.plus.includes('Finisher')?(subtech?.06:.10):0)
- ;[msg,stop]=attempt16(tech,x,r,s,d,g,convert)
-}else if(shift)msg=shift
-else if(direct&&call==='clinch'){x.pos='Clinch';x.owner=0;msg='Takes control of the clinch'}
-else if(direct&&call==='exit'){x.pos='Standing';msg='Breaks the clinch'}
-else if(direct&&call==='cover')msg='Blocks the attack and resets'
-else if(direct&&call==='breathe')msg='Finds room to recover'
-else if(!direct&&x.pos==='Ground'&&i===x.owner&&roll>.77&&![3,4].includes(x.mat15))msg=matMove15(x,i,Math.random()<.65?'pass':'back',s)
-else if(!direct&&!i&&focus===8&&x.pos!=='Standing'&&roll<.78){x.pos='Standing';msg='Returns to open space'}
-else if(!direct&&!i&&focus===4&&x.pos==='Standing'&&roll>.82){x.pos='Clinch';x.owner=0;msg='Controls the clinch'}
-else if(!direct&&x.pos==='Ground'&&i!==x.owner&&roll<(art==='Jiu-Jitsu'?.38:.74)){
-if(roll<.24){s[11]++;x.owner=i;x.mat15=1;msg=pick(['Granby roll','Switch','Hip sweep','Elevator sweep','Wrestle-up'])+' · reversal to top'}else{x.pos='Standing';msg='Scrambles back to the feet'}
-}else if(x.pos==='Ground'&&roll<sub&&(direct||i===x.owner||art==='Jiu-Jitsu'&&Math.random()<.55)){
-s[10]++;let move=direct?call:pick(i!==x.owner?['Triangle','Armbar','Omoplata','Guillotine']:x.mat15===0?['São Paulo choke','Can opener']:holds15[x.mat15||1])
-if(Math.random()<.062-(i?.027*mod12(g,14):0)+(x.mat15===4?.07:x.mat15===3?.04:0)+risk+(i?0:closing+(arts[1]?.03:0)+L[1]*.013+M[1]*.04)+(att.plus.includes('Finisher')?.06:0)){stop='Submission · '+move;msg=move+' draws the tap'}else msg=move+' attempt defended'
-}else if(x.pos!=='Ground'&&roll<td){
-let shot=direct?shot15[call]:pick(art==='Wrestling'?shots14.concat(['Knee block','Inside reap','Ankle sweep','Slide-by','Rear trip']):shots14.slice(0,6))
-s[9]++;if(Math.random()<.48+(i?0:.045*mod12(g,12))+(x.pos==='Clinch'?.16:0)+(direct?['double','toss'].includes(call)?.22:call==='ankle'?.06:.13:0)){s[8]++;x.pos='Ground';x.owner=i;x.mat15=direct&&call==='drag'?5:direct&&call==='ankle'?0:direct&&call==='lock'?2:pick([0,1,1,2]);msg=shot+' into '+mat15[x.mat15]}else msg=shot+' denied'
-
-}else if(x.pos==='Standing'&&roll>.89){x.pos='Clinch';x.owner=i;msg='Closes into the clinch'}
-else{
-let zone=!i&&focus>=1&&focus<=3&&Math.random()<.68?focus-1:pick([0,0,0,1,2]),tries=2+rand(6),hits=1+rand(tries),sig=Math.ceil(hits*.72);if(i&&call==='cover'){hits=1;sig=1}
-s[1]+=sig;s[2]+=tries;s[3]+=hits;s[4]+=tries+rand(3);s[5+zone]+=sig
-d[zone]+=Math.max(1,Math.round((i&&perks13[2]===1&&g.energy<35?.88:1)*(i&&arts[2]?.9:1)*(i&&M[2]?.88:1)*sig*(1.24+att.attr[1]/140-opp.attr[5]/190)))
-msg=pick(x.pos==='Ground'?['Top exchanges','Short punches','Ground flurry']:x.pos==='Clinch'?['Inside exchange','Clinch flurry']:['Counter','Combination','Rush','Feint and return'])+' · '+hits+' landed · '+['head','body','leg'][zone]
-if(zone===0&&Math.random()<.065-(i?.03*mod12(g,13):0))x.cuts[j]++
-if(!zone&&x.pos!=='Ground'&&Math.random()<.052+d[0]/950-(i?.018*mod12(g,15):0)){s[0]++;msg+=' · KNOCKDOWN';if(x.mode!==0)roar8(.42);if(Math.random()<.22+risk+(i?0:closing+(arts[1]?.03:0)+L[1]*.018+M[1]*.04)+(att.plus.includes('Finisher')?.1:0))stop=x.pos==='Ground'?'TKO · Ground and pound':pick(['KO','TKO'])}
-if(x.cuts[j]>=3)stop='TKO · Doctor stoppage'
-if(d[zone]>=100)stop='TKO · '+(zone?'Injury':'Referee stoppage')
-if(x.pos==='Clinch'&&roll>.6)x.pos='Standing'
-}
-if(call!=='breathe')g.energy=Math.max(0,g.energy-([5,6].includes(focus)?.36:0)-(x.push?.85:0)-Math.max(.25,[1.65,2.75,.7,1.9][plan]-(perks13[2]===2?.3:0)-delta(2)*.011+x.health[0][1]/130-.14*mod12(g,18)))
-g.enemy=Math.max(0,g.enemy-(x.enemyPlan==='Rally'?2.6:x.enemyPlan==='Protect'?1:1.7)-x.health[1][1]/130)
-msg=settleExchange17(g,x,r,i,call,msg,stop);voice15(g,x,r,i,msg,stop);r.log.push(clock(r.time)+' · '+(i?f.name:g.n)+' — '+msg)
+let {i,msg,stop}=exchange18(g,x,r,style,edge,plan,closing,risk)
+voice15(g,x,r,i,msg,stop);r.log.push(clock(r.time)+' · '+(i?f.name:g.n)+' — '+msg)
 track11(x,r,i,msg,stop)
 if(stop)return settle(i?-1:1,stop,stop)
 if(x.mode===1&&!r.mid14&&r.time>=duration14()/2&&r.time<duration14()){x.half14=r.mid14=true;return}
@@ -2226,16 +2147,16 @@ return settle(w,w?'Decision · '+(votes.every(v=>v===w)?'Unanimous':votes.includ
 if(Math.max(...x.health[0])>90||Math.max(...x.health[1])>90)return settle(Math.max(...x.health[0])>90?-1:1,'TKO · Corner stoppage','TKO · Corner stoppage')
 let estimate=read8(x.rows)
 x.enemyPlan=estimate.w>estimate.l?'Rally':g.enemy<30?'Protect':ground(f.style)?'Control':'Read'
-x.momentum=Math.trunc((x.momentum||0)/2);x.burst=0;x.rows.push(fresh());x.window17=null;x.intent17=null;x.group17='Core';x.pos='Standing';g.energy+=7+(perks8[2]?6:0);g.enemy+=7;x.push=false;x.read10=false;if(x.mode!==0){x.break10=true;playing=false;view8=0}
+x.momentum=Math.trunc((x.momentum||0)/2);x.burst=0;x.rows.push(fresh());x.window17=null;x.intent17=null;x.group17='Core';set18(x,'Standing');x.tactics18.forEach(t=>{t.open=t.guard=t.exposed=t.run=0});g.energy+=Math.max(2,8-x.health[0][1]*.06)+(perks8[2]?6:0);g.enemy+=Math.max(2,8-x.health[1][1]*.06);x.push=false;x.read10=false;if(x.mode!==0){x.break10=true;playing=false;view8=0}
 }
 }
 function settle(w,method,stop){
 let g=game,x=g.live,win=w===1,f=g.roster[g.target],r=x.rows.at(-1),seconds=(x.rows.length-1)*duration14()+r.time
 playing=false
 let fatigue13=g.bookFatigue13??g.life.stress;delete g.bookFatigue13;let startFans11=g.fans,startXP11=g.xp;let pay=pay9(g,win)
-if(g.agent14&&pay)pay=Math.round(pay*(g.agent14===1?1.12:.95));let awards=bonus17(g,x,w,stop);let basePay=pay;pay+=awards.reduce((a,b)=>a+b[1],0);g.cash+=pay;g.xp+=6+(g.bg===1?3:0)+(win?2:0);pass8(g,Math.max(0,42-g.life.weeks*7-g.life.day));g.life.weeks=0;g.fans+=Math.round(((win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat)*(1+.25*mod12(g,5)))
+if(g.agent14&&pay)pay=Math.round(pay*(g.agent14===1?1.12:.95));let awards=bonus17(g,x,w,stop);let basePay=pay;pay+=awards.reduce((a,b)=>a+b[1],0);g.cash+=pay;g.xp+=6+(g.bg===1?3:0)+(win?2:0);pass8(g,g.fc18.camp?14:Math.max(0,42-g.life.weeks*7-g.life.day));g.life.weeks=0;g.fans+=Math.round(((win?100:15)*(g.stage+1)+(g.bg===2?90:0)+g.heat)*(1+.25*mod12(g,5)))
 if(w){g[win?'w':'l']++;if(!g.stage)g[win?'aw':'al']++}else g.draws=(g.draws||0)+1
-let harm=Math.max(...x.health[0])
+let harm=Math.max(...x.health[0],x.parts18?.[0]?.[2]||0)
 g.rest=harm>=75?6:harm>=45||x.cuts[0]?2:0;let wound13=injury13(g,fatigue13,x)
 g.wear=(g.wear||0)+x.health[0][0]
 if(g.wear>=220){g.bio.attr[5]=Math.max(1,g.bio.attr[5]-1);g.wear-=220}
@@ -2251,7 +2172,7 @@ g.clips.unshift({name:g.last,q:g.result,a:'I’m calling a finish.',week:g.week,
 g.ind.run=win?g.ind.run+1:0
 if(g.stage&&w)honors(g,win?g.n:f.name,method,g.stage,!g.rank||!g.target,win&&power(g,g.a)+5<f.rating)
 finish8(g,x,w,stop)
-g.archive[0].earned={XP:g.xp-startXP11,Fans:g.fans-startFans11,Coins:6}
+g.archive[0].earned={XP:g.xp-startXP11,Fans:g.fans-startFans11,Coins:fc18.coins}
 g.ind.help=false
 if(pay){g.life.ledger.unshift('W'+g.week+' · Fight purse +'+basePay);for(let [n,v] of awards)g.life.ledger.unshift('W'+g.week+' · '+n+' +'+v)}
 g.live=null
@@ -2267,7 +2188,7 @@ g.roster[g.rank]=f;g.rank=g.target;g.roster[g.rank]=null
 if(!g.rank&&win&&!g.belts.includes(league()))g.belts.push(league())
 
 }
-after14(g,x,w,stop,wound13);postFight17(g);g.film=g.gas=0;g.phase='result'
+after14(g,x,w,stop,wound13);record18(g,f,x,w,stop);postFight17(g);g.film=g.gas=0;g.phase='result'
 }
 function run(plan){
 let x=game.live,n=x.rows.length
@@ -2287,15 +2208,15 @@ $('stream15').innerHTML=broadcast15(game)
 save();timer=setTimeout(liveStep,2600/speed)
 }
 function arena(g,f){
-let x=g.live,r=x.rows.at(-1),p=Math.max(3,Math.min(97,Math.round(100/(1+Math.exp((f.rating-power(g,g.a))/13)))))
+let x=g.live,r=x.rows.at(-1),p=g.fc18.camp?.line??line18(g,f);prepare18(g,x)
 let odds=n=>n>=50?'−'+Math.round(100*n/(100-n)):'+'+Math.round(100*(100-n)/n)
 let h=''
 if(!x.started&&![2,3].includes(x.mode))h+='<div class=walk10>'+esc(g.bio.walk)+' · Fighting out of '+esc(g.bio.town)+' · '+esc(g.bio.stance)+'</div>'
 if(!x.started&&![2,3].includes(x.mode))h+='<details><summary>Tale of the tape</summary>'+table([['Record',(g.stage?g.w-g.aw:g.aw)+'–'+(g.stage?g.l-g.al:g.al),g.stage?f.w+'–'+f.l:'—'],['Height',g.bio.cm,Math.round(f.scout03.reach*.95+6)],['Division',g.division,g.division],['Age',g.bio.age+Math.floor((g.week-1)/52),f.scout03.age],['Reach',g.bio.reach,f.scout03.reach],['Style',g.a,f.style],['Rating',Math.round(power(g,g.a)),f.rating],['Estimate',p+'%',100-p+'%'],['Sim odds',odds(p),odds(100-p)]])+'<p>Desk pick · '+esc(p>=50?g.n:f.name)+' based on camp and style ratings. '+(g.bio.reach>f.scout03.reach?'You have the reach advantage.':g.bio.reach===f.scout03.reach?'Reach is even.':'Your opponent has the reach advantage.')+'</p></details>'
-h+='<select aria-label="Mode" onchange="playing=false;clearTimeout(timer);game.live.mode=+this.value;game.live.prompt=null;game.live.half14=false;draw()">'+modes.map((m,i)=>'<option value="'+i+'" '+(x.mode===i?'selected':'')+'>'+m+'</option>').join('')+'</select>'
+h+=(x.started?'':odds18(p))+'<select aria-label="Mode" onchange="playing=false;clearTimeout(timer);game.live.mode=+this.value;game.live.prompt=null;game.live.half14=false;draw()">'+modes.map((m,i)=>'<option value="'+i+'" '+(x.mode===i?'selected':'')+'>'+m+'</option>').join('')+'</select>'
 if([2,3].includes(x.mode)&&!x.break10)return h+liveUI15(g,f)
 h+=(x.mode===2&&!x.break10?desk14(g):'')+board8(g,f)+(x.mode!==2||x.break10?desk14(g):'')
-if(view8===0)h+=fightTools11(g)+(x.mode!==2&&x.rows.at(-1).log.length?'<div class=last8>'+esc(x.rows.at(-1).log.at(-1))+'</div>':'')+controls10(g)
+if(view8===0)h+=corner18(g,x)+damage18(x)+fightTools11(g)+(x.mode!==2&&x.rows.at(-1).log.length?'<div class=last8>'+esc(x.rows.at(-1).log.at(-1))+'</div>':'')+controls10(g)
 else h+=btn('Return to action','view8=0;draw()',true)
 let log=x.rows.flatMap(y=>y.log).reverse()
 return h+btn(crowdOn?'Crowd sound · On':'Crowd sound · Off','toggleCrowd8()')
@@ -2321,7 +2242,7 @@ function round(plan){launch();game.live.mode=0;return run(plan)}
 function league(){return game.stage?leagues[1+(game.promo17??game.stage-1)]:game.db.promotion}
 function reply(i){let g=game;g.fans+=[40,180,85][i]*(1+g.stage);g.respect+=[10,-3,4][i];g.heat=i===1?g.heat+25:0;g.phase='home';tab=0;draw()}
 function draw(){
-unpack17(game);
+unpack17(game);if(game?.bio)init18(game);
 mode12='career';apply12();head12();let g=game;if(!g)return setup()
 prepare9(g);pressData(g);populate(g);syncWorld(g);setup8(g);refresh10(g);upgrade(g);init13(g);init14(g);init17(g);if(g.live&&[2,3].includes(g.live.mode)&&!g.live.break10)intent17(g,g.live);g.kit.coins=balance12();g.art12??=styles.map(()=>[false,false,false]);head12();paint(g.look);g.archive??=[];save()
 let f=g.roster[g.target],title=g.rank?'#'+g.rank:'Champion'
@@ -2329,22 +2250,22 @@ let h=g.phase==='home'?'':identity(g)+'<div class=row><small>'+date8(g)+'</small
 if(g.phase==='home'){
 if(g.retired14&&tab===0){h=identity(g)+legacy14(g)+btn("Accomplishments","go(13)",true)}else{
 if(tab&&![6,8,9].includes(tab))h='<div class=row><button style="width:auto" onclick="go(0)">‹ Home</button><small>'+pages[tab]+'</small></div>'
-if(tab===6||tab===9)h='';if(tab===10)h+=office14(g)+life8(g);if(tab===11)h+=rep8(g);if(tab===6)h+=board9(g);if(tab===7)h+=store9(g);if(tab===8)h=skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
-if(!tab)h=home17(g)
+if(tab===6||tab===9)h='';if(tab===10)h+=office14(g)+life8(g);if(tab===11)h+=rep8(g);if(tab===6)h+=board9(g);if(tab===7)h+=store9(g);if(tab===8)h=btn('Combination studio','editor18()')+skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
+if(!tab)h=(g.fc18.rebuild?'<p class=tip18>Rebuild • +4 XP after the skid. Look for a recovery matchup in Offers.</p>':'')+home17(g)
 if(tab===13)h+=honours17(g)
 if(tab===14)h+=fightList17(g)
  
-if(tab===1)h+=camp10(g)+camp15(g)+coach14(g);if(tab===12)h+=coach14(g)+directory10(g)
+if(tab===1)h+=btn('Combination studio','editor18()')+team18(g)+camp10(g)+camp15(g)+coach14(g);if(tab===12)h+=coach14(g)+directory10(g)
 if(tab===2)h+='<h2>'+esc(league())+'</h2>'+btn('All leagues →','go(6)')+ranks13(g,active(g))
 if(tab===5)h+=career(g)+'<h2>Fight history</h2>'+g.history.map((s,i)=>'<details><summary>'+esc(s)+'</summary>'+(g.archive[i]?report(g.archive[i])+'<p>'+esc(g.archive[i].med)+'</p>':g.bio.reports.find(z=>z.result===s)?.lines.map(esc).join('<br>')||'Only the result was recorded in this version.')+'</details>').join('')
-if(tab===3){h+=identity(g)+btn('Accomplishments · GOAT '+score17(g)+'%','go(13)',true)+btn(identity15(g.public15)+' · Reputation →','go(11)')+profile14(g)+known16(g)+medical13(g)+'<div class=two17>'+btn('Edit appearance','changeLook12()')+btn('Fitting room','tryOn17(game.brand.gear)')+'</div>'+'<article><b>'+ovr12(g)+' OVR</b><p>Primary 42% · Secondary 20% · Attributes 28% · All styles 10%. Learned skills add bonuses. A specialist uses the primary rating twice.</p></article>'+badges11(g)+btn('Export fighter card ↓','export9()')+summary03(g)
+if(tab===3){h+='<article>Age '+age17(g)+' · Retirement at 56 or when longevity runs out.<p>'+esc(g.fc18.year||'No new birthday review yet.')+'</p></article>'+identity(g)+btn('Accomplishments · GOAT '+score17(g)+'%','go(13)',true)+btn(identity15(g.public15)+' · Reputation →','go(11)')+profile14(g)+known16(g)+medical13(g)+'<div class=two17>'+btn('Edit appearance','changeLook12()')+btn('Fitting room','tryOn17(game.brand.gear)')+'</div>'+'<article><b>'+ovr12(g)+' OVR</b><p>Primary 42% · Secondary 20% · Attributes 28% · All styles 10%. Learned skills add bonuses. A specialist uses the primary rating twice.</p></article>'+badges11(g)+btn('Export fighter card ↓','export9()')+summary03(g)
 h+='<details><summary>Edit personal details</summary>'+identity10(g.bio,g.brand.alias)+'<label>Nationality<input id="homeCountry" maxlength="32" value="'+esc(g.bio.nation)+'"></label><label>Starting age<input readonly id="newAge" type=number value="'+g.bio.age+'"></label><label>Height in cm<input id="newHeight" type=number value="'+g.bio.cm+'"></label><label>Reach in cm<input id="newReach" type=number value="'+g.bio.reach+'"></label>'+btn('Save details','editBio()')+'</details>'
 h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular · +3 XP per fight','Local celebrity · +90 fans per fight'][g.bg]+'<br>Respect '+g.respect+' · Heat '+g.heat+'<br>Amateur '+g.aw+'–'+g.al+' · Pro '+(g.w-g.aw)+'–'+(g.l-g.al)+'</p><h2>Trophy room</h2>'+g.belts.map(s=>'<article>★ '+esc(s)+'</article>').join('')+'Pro title defenses · '+g.def+(g.retired14?btn('Back to career recap','go(0)'):btn('Retire this fighter','retire14()'))
 }
- }}else if(['press','interview'].includes(g.phase)){h=interview(g)
+ }}else if(g.phase==='camp18'){h=camp18(g,f)}else if(['press','interview'].includes(g.phase)){h=(g.phase==='press'&&g.fc18.camp?odds18(g.fc18.camp.line):'')+interview(g)
 }else if(g.live){h='<div class=broadcast9 style="--ink:'+packs[g.brand.skin][4]+';--shade:'+packs[g.brand.skin][5]+'">'+esc(g.brand.alias||packs[g.brand.skin][0])+' / '+(g.live.max===5?'CHAMPIONSHIP':'FIGHT NIGHT')+'</div>'+arena(g,f)
 }else if(g.phase==='result'&&g.archive[0]?.result===g.result){
-h=recap8(g.archive[0])+won17(g)+rewards11(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +6 shop coins · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':g.retired14?'Career recap →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
+h=(g.archive[0].upset18?'<h2>UPSET • '+money18(g.archive[0].odds18)+'</h2>':'')+(g.archive[0].net18!=null?'<p>After team & travel • $'+g.archive[0].net18+'</p>':'')+recap8(g.archive[0])+won17(g)+rewards11(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +'+(g.archive[0].earned?.Coins??6)+' shop coins · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':g.retired14?'Career recap →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
 }else{
 let done=g.phase==='result'
 h+='<h2>'+(done?esc(g.result):'Round '+(g.rounds.length+1)+' vs '+esc(f.name))+'</h2>'
@@ -2630,7 +2551,7 @@ function learn16(key){
 function inspect16(key){
  let t=tech16[key],g=game,have=owns16(g,t),cost=price16(g,t),req=lock16(g,t)
  let effect=t.type[0]==='E'?effects17[t.type[1]][1]:t.type==='U'?('+'+[3,5,8][t.d]+' percentage points to finish a successful exchange.'):t.type[0]==='R'?'On success you take top position without a strike.':t.type[0]==='D'?'On a won exchange, '+[60,66,72][t.d]+'% base chance to complete the takedown.':'Targets '+['the head','the body','the legs']['HBL'.indexOf(t.type)]+' with '+[5,12,20][t.d]+'% extra impact.'
- sheet13('<div class=bio16><small>'+styles[t.i]+' / '+t.lane+' · '+(t.d+1)+'/3</small><h1>'+t.name+'</h1><b>'+effect16(t)+' · '+t.gas+' gas</b><p>'+effect+'</p><small>Available from</small><p>'+condition16(t)+'</p></div><p>Choose it in Interactive or paused Live. Your fighter can also use it in simulations.</p><div class=row><small>Foundation '+t.min+'</small><b>'+g.xp+' XP left</b></div>'+node(have?'✓ Learned':req|| (g.xp<cost?'Need '+(cost-g.xp)+' more XP':'Learn '+t.name),cost+' XP · Permanent',"learn16(\u0027"+key+"\u0027)",have||!!req||g.xp<cost||g.retired14,have))
+ sheet13('<div class=bio16><small>'+styles[t.i]+' / '+t.lane+' · '+(t.d+1)+'/3</small><h1>'+t.name+'</h1><b>'+effect16(t)+' · '+t.gas+' gas</b>'+info18(key)+'<small>Available from</small><p>'+condition16(t)+'</p></div><p>Choose it in Interactive or paused Live. Your fighter can also use it in simulations.</p><div class=row><small>Foundation '+t.min+'</small><b>'+g.xp+' XP left</b></div>'+node(have?'✓ Learned':req|| (g.xp<cost?'Need '+(cost-g.xp)+' more XP':'Learn '+t.name),cost+' XP · Permanent',"learn16(\u0027"+key+"\u0027)",have||!!req||g.xp<cost||g.retired14,have))
 }
 
 function detail16(i,j,d){
@@ -2668,33 +2589,6 @@ function autoTech16(g,x,style,focus){
  if(!g.library16?.length||Math.random()>.23)return null
  let a=arsenal16(g,x).filter(t=>styles[t.i]===style&&t.gas<=g.energy&&(!focus||focus===4||['H','B','L','', 'D','U','R','HBL'][focus-1]?.includes(t.type[0])))
  return a.length?pick(a):null
-}
-function attempt16(t,x,r,s,d,g,clutch){
- let type=t.type,rank=t.d,msg=t.name,stop=''
- if(type[0]==='E')return tactic17(t,x,r,g);
- if(type==='U'){
-  s[10]++
-  let rate=.062+[.03,.05,.08][rank]+(x.mat15===4?.07:x.mat15===3?.04:0)+clutch
-  if(Math.random()<Math.min(.65,rate)){stop='Submission · '+msg;msg+=' draws the tap'}else msg+=' attempt defended'
- }else if(type[0]==='D'){
-  s[9]++
-  if(Math.random()<.60+rank*.06+(x.pos==='Clinch'?.09:0)+.045*mod12(g,12)){
-   s[8]++;x.pos='Ground';x.mat15=+type[1];x.owner=0;msg+=' into '+mat15[x.mat15]
-  }else msg+=' denied'
- }else if(type[0]==='R'){
-  if(x.owner){s[11]++;msg+=' · reversal'}x.mat15=+type[1];x.owner=0;msg+=' into '+mat15[x.mat15]
- }else{
-  let z='HBL'.indexOf(type),tries=2+rand(5),hits=1+rand(tries),sig=Math.ceil(hits*.72)
-  s[1]+=sig;s[2]+=tries;s[3]+=hits;s[4]+=tries+rand(3);s[5+z]+=sig
-  d[z]+=Math.max(1,Math.round(sig*(1.24+g.bio.attr[1]/140-g.roster[g.target].scout03.attr[5]/190)*[1.05,1.12,1.2][rank]))
-  msg+=' · '+hits+' landed · '+['head','body','leg'][z]
-  if(!z&&Math.random()<.065)x.cuts[1]++
-  if(!z&&Math.random()<.052+d[0]/950+rank*.01){s[0]++;msg+=' · KNOCKDOWN';if(x.mode)roar8(.42);if(Math.random()<.22+clutch)stop=pick(['KO','TKO'])}
-  if(x.cuts[1]>=3)stop='TKO · Doctor stoppage'
-  if(d[z]>=100)stop='TKO · '+(z?'Injury':'Referee stoppage')
-  if(x.pos==='Clinch'&&Math.random()<.4)x.pos='Standing'
- }
- return [msg,stop]
 }
 
 // The first 9 haircuts and initial palette indices match existing fighters.
@@ -3111,7 +3005,7 @@ function audience16(g,p,i){
  comment16(g,p,['warm','loud','measured','funny','quiet','crowd'][i]||'fan')
  if(g.life.buzz>45||g.fans>500)comment16(g,p)
 }
-function resultThread16(g,p){
+function resultThread16(g,p){social18(g,p)
  let f=g.archive[0],s=totals(f.rows),a=s[0],b=s[1],r=f.rows.at(-1)
  let key=f.result.includes('Split')?'split':f.stop?.includes('Submission')?'tap':f.stop?'ko':'cards'
  comment16(g,p,key)
@@ -3189,9 +3083,9 @@ function eligible17(g,id){
 }
 function pro14(i){let id=i-1,g=game;if(g.stage||!eligible17(g,id)||!confirm('Turn pro with '+leagueName17(id)+'? Your amateur record will stay on your profile.'))return
  g.ad14=g.draws||0;signUp(g,id)}
-function signUp(g,next){
+function signUp(g,next,down=false){
  let id=next??(g.stage?g.stage:(g.entry14||0)-1)
- if(!eligible17(g,id))return
+ if(!eligible17(g,id)&&!(down&&canRebuild18(g)&&id===g.stage-2))return
  let w=g.world,old=active(g)
  if(old>=0){
   let b=w.boards[old];b.list=g.roster.filter(Boolean);b.list.push(recruit(g,old,18,true));reignAfterVacancy(b,w.time)
@@ -3215,6 +3109,10 @@ function matches(g){
  if(!g.stage)return [Math.max(0,g.rank-1)]
  if(!g.rank)return [1,2,3]
  if(g.rank===1)return [0,2,3]
+ if(form18(g)>=3&&g.rank>2){
+ let path=g.roster.map((f,i)=>({f,i})).filter(v=>v.i&&v.f&&Math.abs(g.rank-v.i)<=5).sort((a,b)=>a.f.rating-b.f.rating)
+ return [...new Set([g.rank-1,path[0]?.i,path[1]?.i,path[2]?.i])].filter(i=>g.roster[i]).slice(0,3)
+ }
  const jump=g.ind.run>=2||g.life.buzz>=50?5:3
  let rival=g.roster.findIndex((f,i)=>i>0&&i<g.rank&&g.rank-i<=jump&&f&&g.feuds.some(q=>q.name===f.name&&q.heat>=20))
  let flex=g.week%2===0?[g.rank+1,g.rank-2,g.rank+2]:[g.rank-2,g.rank+1,g.rank+2]
@@ -3255,7 +3153,9 @@ function accept17(k){
  if(!r||r.no||g.rest||g.phase!=='home'||g.retired14||g.stage&&!g.ind.deal?.left)return
  if(g.stage&&g.roster[r.i]?.uid!==r.f.uid){g.offers17=null;draw();return}
  let old=g.roster[r.i];if(!g.stage)g.roster[r.i]=r.f
- book(r.i);if(g.phase==='home'){g.roster[r.i]=old;return}
+ book(r.i);if(g.phase==='camp18'){
+ let p=postFeed(g,'Fight Desk',g.n+' vs '+r.f.name+' • '+r.f.style+' • opening line '+money18(g.fc18.camp.line)+' for '+g.n,0,true);p.debate18=true;p.replies.push([line16(g,'voices'),pick(['How do you prepare for '+r.f.style+'?','Who controls the first round?','That rating doesn’t tell the whole story.'])]);save()}
+ if(g.phase==='home'){g.roster[r.i]=old;return}
  g.lastOffer17=null;scrollTo(0,0)
 }
 function newOffers17(){if(game.phase!=='home'||game.retired14)return;game.lastOffer17=null;game.offers17=null;skip8(7,'rest');scrollTo(0,0)}
@@ -3266,12 +3166,12 @@ function fightList17(g){
  if(!g.stage&&limit14(g))return h
  if(g.stage&&!g.rank&&g.stage<3)h+='<article class=moveup17><small>Title secured</small><h2>Move up or defend</h2>'+orgs17.map((t,i)=>eligible17(g,i)?node(leagueName17(i),tierName17(t.tier)+' · $'+t.pay.toLocaleString()+' base · Vacate your belt','promote17('+i+')'):'').join('')+'</article>'
  if(g.rest)return h+'<p>'+g.rest+' week hold. You can book again once cleared.</p>'+btn('Recovery →','rest12()',true)
- if(g.stage){h+=deal9(g);if(!g.ind.deal?.left)return h+'<p>Sign a contract to receive offers. A win can also earn a performance bonus.</p>'}
+ if(canRebuild18(g))h+=btn('Rebuild one tier down','rebuild18()');if(g.stage){h+=deal9(g);if(!g.ind.deal?.left)return h+'<p>Sign a contract to receive offers. A win can also earn a performance bonus.</p>'}
  let box=offersNow17(g)
  h+='<p class=fine17>Pick one opponent. Passing can leak. More passes this week increase the risk.</p>'
  if(g.lastOffer17)h+='<div role=status class="notice17 askNote17">'+esc(g.lastOffer17)+'</div>'
  if(!g.stage&&g.rematch14&&!box.passes)h+=btn('Request rematch · '+esc(g.rematch14.name),'game.offers17=null;swap14()')
- h+=box.rows.map(({i,f,no},k)=>no?'<div class=passed17>Passed · '+esc(f.name)+'</div>':'<article class=ask17><small>'+(!g.rank||!i?'TITLE BOUT':g.stage?'Rank #'+i:'Amateur')+' · '+(g.stage&&(!g.rank||!i)?5:3)+' × '+(g.stage?5:3)+' MIN</small><div class=faceRow17>'+face13(f.name)+'<div><h2>'+esc(f.name)+'</h2>'+esc(f.style)+' · '+f.rating+' OVR'+(g.stage?' · '+f.w+'–'+f.l:'')+'</div></div>'+scout(f)+'<div class=two17>'+btn('Accept fight','accept17('+k+')',true)+btn('Decline','decline17('+k+')')+'</div></article>').join('')
+ h+=box.rows.map(({i,f,no},k)=>no?'<div class=passed17>Passed · '+esc(f.name)+'</div>':'<article class=ask17><small>'+(!g.rank||!i?'TITLE BOUT':g.stage?'Rank #'+i:'Amateur')+' · '+(g.stage&&(!g.rank||!i)?5:3)+' × '+(g.stage?5:3)+' MIN</small><div class=faceRow17>'+face13(f.name)+'<div><h2>'+esc(f.name)+'</h2>'+esc(f.style)+' · '+f.rating+' OVR'+(g.stage?' · '+f.w+'–'+f.l:'')+'</div></div>'+scout(f)+odds18(line18(g,f,!i||!g.rank))+report18(g,f)+'<div class=two17>'+btn('Accept fight','accept17('+k+')',true)+btn('Decline','decline17('+k+')')+'</div></article>').join('')
  return h+btn('Refresh offers · Rest 1 week','newOffers17()')+'<p class=fine17>Weekly expenses apply. Some opponents may be offered again.</p>'
 }
 
@@ -3381,8 +3281,8 @@ function paths17(g){
  for(let f of p){run=f.w===1?run+1:0;best=Math.max(best,run)}
  let finishes=wins.filter(x=>x.stop).length,subs=wins.filter(x=>/Submission/.test(x.stop)).length
  let feats=[
- ['pro','Pro victories',g.w-g.aw,20],['fin','Pro finishes',finishes,12],['run','Best pro win streak',Math.max(best,g.stage?g.ind.run:0),8],
- ['world','Global Fight League champion',+g.belts.includes(leagues[3]),1],['holds','Pro title defenses',g.def||0,3]]
+ ['pro','Pro victories',g.w-g.aw,fc18.goals[0]],['fin','Pro finishes',finishes,fc18.goals[1]],['run','Best pro win streak',Math.max(best,g.stage?g.ind.run:0),fc18.goals[2]],
+ ['world','Global Fight League champion',+g.belts.includes(leagues[3]),1],['holds','Pro title defenses',g.def||0,fc18.goals[3]]]
  let other=[
  ['first','Answer the bell','Complete a fight',g.history.length,1],['win','Hand raised','Win your first fight',g.w,1],
  ['local','On the radar','Complete five amateur bouts',count14(g),5],['ink','Signed','Turn professional',+!!g.stage,1],
@@ -3438,7 +3338,7 @@ function bonus17(g,x,w,stop){
  const give=(title,m)=>out.push([title,Math.round(pool*m)])
  if(w===1){
   if(stop)give(/Submission/.test(stop)?'Submission bonus':'Knockout bonus',.65)
-  if(g.roster[g.target].rating>=ovr12(g)+6)give('Upset',.5)
+  if((g.fc18?.camp?.line??50)<=35||g.roster[g.target].rating>=ovr12(g)+6)give('Upset',.5)
   if(!g.rank||!g.target)give(!g.rank?'Successful defense':'Title victory',1)
  }
  if(a.every(z=>z[1]+z[8]*3+z[10]*2>=17)&&a.reduce((n,z)=>n+z[0]*8+z[1]+z[10]*3,0)>=70)give('Fight of the night',.8)
@@ -3520,6 +3420,7 @@ function respond17(g,p,msg,own=false){
  p.likes+=1+rand(6)
 }
 function quick17(g,p){
+ if(p.debate18&&!p.answered18&&!g.retired14)return '<div class=two17>'+['Run it back','Fresh matchup','Study tape'].map((s,i)=>btn(s,'react18('+p.id+','+i+')')).join('')+'</div>'
  if(p.mine||!p.uid)return ''
  if(p.quick17)return '<small>✓ '+esc(p.quick17)+'</small>'
  if(g.response17===g.week)return '<small>Public reactions refresh next week</small>'
@@ -3577,48 +3478,11 @@ function utility17(call,x,r,g,s){
  default:setWindow17(x,7,.42);return calls17[call][0]+' · ready to counter'
  }
 }
-function intent17(g,x){
- const list=x.pos==='Standing'?[['Loading up','Circle out','angle17'],['Level change','Sprawl & reset','deny17'],['High guard','Body work','body'],['Backing off','Feint','bait17']]:
- x.pos==='Clinch'?[['Driving in','Turn the clinch','turn17'],['Looking for a trip','Frame & exit','frame17'],['Resting on the fence','Cage pressure','lean17']]:
- x.owner?[['Heavy pressure','Recover guard','guard17'],['Creating space','Wall walk','wall17'],['Looking to pass','Trap an arm','trap17']]:
- [['Building a base','Follow hips','float17'],['Framing up','Heavy ride','pin17'],['Guard opening','Posture up','posture17']]
- if(x.intent17&&list.some(t=>t[2]===x.intent17[2]))return x.intent17
- let opp=g.roster[g.target],pool=list.filter(t=>t[2]!==x.previous17)
- if(x.pos==='Standing'&&ground(opp.style)&&x.previous17!=='deny17')pool.push(list[1])
- if(g.enemy<24&&x.pos==='Standing'&&x.previous17!=='bait17')pool.push(list[3])
- return x.intent17=pick(pool.length?pool:list)
-}
-function readFight17(g,x,r,call,plan){
- let intent=intent17(g,x),w=x.window17||{}
- x.window17=null;x.guard17=w.guard||0
- x.damage17=x.health[0].slice();x.counter17=!!call&&intent[2]===call
- x.chain17=!!w.bonus&&call!==x.prevChoice17&&(!call||!(calls17[call]||['cover','breathe'].includes(call)||tech16[call]?.type.startsWith('E')))
- let mod=(x.counter17?15:0)+(x.chain17?w.bonus:0)
- if(!call&&((plan===2&&['angle17','deny17','frame17','guard17'].includes(intent[2]))||(plan===1&&['lean17','pin17','bait17'].includes(intent[2]))))mod+=5
- if(g.d===3&&call&&call===x.prevChoice17)mod-=8
- if(call==='pace17')mod-=14
- x.prevChoice17=call;x.previous17=intent[2];delete x.intent17
- return mod+Math.min(4,x.health[1][1]/20)-Math.min(4,x.health[0][1]/20)
-}
-function settleExchange17(g,x,r,i,call,msg,stop){
- let extra=''
- if(i&&!stop&&x.guard17){
-  let reduced=0
-  x.health[0].forEach((v,k)=>{let saved=Math.round((v-x.damage17[k])*x.guard17);reduced+=saved;x.health[0][k]-=saved})
-  if(reduced>0)extra=' · absorbed '+reduced+' damage'
- }
- if(!i&&!stop){
-  if(x.counter17)extra=' · read the setup'
-  if(x.chain17)extra=' · linked attack'
- }
- if(g.d===3)g.energy=Math.max(0,g.energy-.38)
- delete x.damage17
- return msg+extra
-}
+
 function hud17(g,x){
  let a=intent17(g,x)
  let damage=k=>'<div class=zones17>'+x.health[k].map((d,z)=>'<span class="'+(d>=65?'high17':d>=30?'mid17':'')+'">'+'HBL'[z]+' '+d+'</span>').join('')+'</div>'
- return '<div class=reads17><div class=row>'+damage(0)+'<small>DMG</small>'+damage(1)+'</div><div class=cue17><small>Corner read</small> '+esc(a[0])+' → <b>'+esc(a[1])+'</b></div>'+(x.window17?'<div class=boost17>'+ (x.window17.guard?'Guard up · ':'')+'Next attack +'+x.window17.bonus+' edge this exchange</div>':'')+'</div>'
+ return corner18(g,x)+damage18(x)+(x.note18?'<small>'+esc(x.note18)+'</small>':'')+'<div class=reads17><div class=row>'+damage(0)+'<small>DMG</small>'+damage(1)+'</div><div class=cue17><small>Corner read</small> '+esc(a[0])+' → <b>'+esc(a[1])+'</b></div>'+(x.window17?'<div class=boost17>'+ (x.window17.guard?'Guard up · ':'')+'Next attack +'+x.window17.bonus+' edge this exchange</div>':'')+'</div>'
 }
 function actions15(g){
  let x=g.live,opts=options15(x),best=intent17(g,x)[2]
@@ -3717,6 +3581,480 @@ function dress17(i){
  dismiss13();preview=i;wear9(i)
 }
 
+// 1.8 • one save extension per fighter. Existing wallets, profiles and technique keys remain authoritative.
+const fc18={
+ coins:5,recipe:12,goals:[22,13,9,4],difficulty:[0,5,-2,-4],adapt:[.53,.28,.72,.91],
+ camps:[[1,0,'Short notice'],[3,95,'Standard'],[6,320,'Extended']],
+ plans:['Balanced','Stay outside','Chain wrestling','Play guard','Counter rush','Empty the tank'],
+ focus:['Strike timing','Defensive striking','Entries','Sprawl defense','Grappling','Submission defense','Conditioning','Film','Recovery','Sparring'],
+ team:[
+ ['Head','Rae Porter','Measured','Film and counters',110,'Sharper reads','Limited physical work',7,79],
+ ['Striking','Leon Banks','Old school','Boxing combinations',75,'Hand timing','No ground work',0,72],
+ ['Grappling','Nina Silva','Patient','Guard and subs',95,'Better chains','Less entry work',4,82],
+ ['Grappling','Omar Park','Relentless','Chain wrestling',85,'Better entries','No guard bonus',2,80],
+ ['Conditioning','Theo Price','Demanding','Interval training',65,'Extra gas','No tactical work',6,69],
+ ['Nutrition','Ada Chen','Conservative','Weight and recovery',60,'Faster recovery','No offense',8,73],
+ ['Head','Mika Ito','Analytical','Sports science',130,'Reduces wear','Limited film',8,86]],
+ arts:[
+ ['Fast hands','Short combinations • reset after the cross','Leg attacks and level changes',.08,1,2],
+ ['Range kicker','Long kicks • exit to range','Clinch pressure',.11,2,1],
+ ['Inside pressure','Thai clinch • knees and elbows','Long counters',.16,0,2],
+ ['Guard hunter','Sweep • chain submissions','Stand up instead of chasing guard',.45,1,5],
+ ['Pressure wrestler','Chain shots • ride and strike','Frames and angles',.57,0,3],
+ ['Angle striker','Disguise a high kick behind a feint','Smother the turn',.14,2,2],
+ ['Throw specialist','Tie up • off-balance into a throw','Break grips early',.37,0,3],
+ ['Combat sambo','Trip • leg entanglement','Clear the legs',.42,1,5]]
+}
+const clip18=(v,a,b)=>Math.min(b,Math.max(a,v)), art18=s=>Math.max(0,styles.indexOf(s))
+function init18(g){
+ let z=g.fc18??={};z.recipes??=[];z.team??=[];z.bond??={};z.memory??=[];z.strain??=0;z.activity??=0;z.rehab??=0;z.birth??=age17(g)
+ if(g.coach14)z.focusUsed=true
+ return z
+}
+function yearly18(g){
+ let z=init18(g),age=age17(g)
+ if(g.retired14||age<=z.birth)return
+ z.birth=age
+ let a=g.bio,late=age-31-(a.ceil[0]+a.ceil[5]-160)/18+z.strain/12+Number(z.activity>9)-Math.min(2,z.rehab/12)
+ let old=a.attr.slice()
+ for(let k of [0,1,2,5]){
+ let decline=late+(k===0?2:k===5?z.strain/8:-2)+(k===2&&!z.activity?2:0)
+ if(decline>0)a.attr[k]=Math.max(Math.min(25,a.attr[k]),a.attr[k]-Math.min(4,Math.ceil(decline/6)))
+ }
+ if(z.activity>=2)for(let i of [3,4])a.attr[i]=Math.min(a.ceil[i],a.attr[i]+1)
+ z.year=stats.map((v,i)=>[v,a.attr[i]-old[i]]).filter(v=>v[1]).map(([n,d])=>n+' '+(d>0?'+':'')+d).join(' · ')||'Attributes steady'
+ if(age>=34)g.miles14=Math.min(60,(g.miles14||0)+Math.min(5,(age-33)*.28))
+ z.activity=z.rehab=0
+ if((age>=56||g.miles14>=60)&&g.phase==='home'){g.retired14=true;g.retiredWeek14=g.week}
+}
+function memory18(g,f){return init18(g).memory.find(m=>m.key===(f.uid?'u'+f.uid:'n'+f.name))}
+function form18(g){let n=0;for(let r of g.archive||[]){if(r.w!==-1)break;n++}return n}
+function line18(g,f,title=false){
+ let recent=(g.archive||[]).slice(0,4),exp=g.history.length,opp=(f.w||0)+(f.l||0),m=memory18(g,f)
+ let edge=(ovr12(g)-f.rating)*.78+(g.skills[art18(g.a)].value-f.rating)*.23+recent.reduce((v,r)=>v+r.w+(r.rating18?r.w*clip18((r.rating18-55)/80,-.2,.5):0),0)
+ edge+=clip18((exp-opp)*.24,-4,4)+clip18((g.life.rep-50)/18,-2,2)+Math.min(4,g.belts.length*(title?1.6:.6))-Math.min(4,f.streak||0)
+ edge+=.15*(g.skills[art18(f.style)].value-35)+.24*(Math.max(0,f.scout03.age-33)-Math.max(0,age17(g)-33))-.14*g.life.stress-(g.rest?8:0)+(m?m.last*2:0)+.37*g.film
+ return clip18(Math.round(100/(1+Math.exp(-edge/18))),8,92)
+}
+function money18(n){return n>50?'−'+Math.round(100*n/(100-n)):'+'+Math.round(100*(100-n)/n)}
+function odds18(n){return '<div class="line18">You '+money18(n)+' &nbsp; / &nbsp; Rival '+money18(100-n)+'<small> Fictional odds</small></div>'}
+function report18(g,f){
+ let a=f.scout03.attr,k=art18(f.style),v=fc18.arts[k],m=memory18(g,f),z=init18(g),hist=f.tape18||[],i=a.indexOf(Math.max(...a)),j=a.indexOf(Math.min(...a))
+ let finish=hist.filter(b=>b.w===1).map(b=>b.method)
+ return '<details class="fc18"><summary>Scout • '+esc(personality(f))+' / '+v[0]+'</summary>'+odds18(z.camp?.line??line18(g,f))+'<p>'+esc(f.style)+' · '+(f.w==null?'Local record unavailable':f.w+'–'+f.l)+' · Cardio '+a[2]+'</p><p>Best • '+stats[i]+' '+a[i]+'<br>Lowest • '+stats[j]+' '+a[j]+'</p><p>'+v[1]+'. Try '+v[2].toLowerCase()+'.</p><p>Likely attack • '+esc(label18(preferred18(k)))+'<br>Defense • '+['Slip and counter','Check and reset','Clinch turn','Recover guard','Sprawl','Circle away','Break balance','Leg pummel'][k]+'</p><p>Observed form • '+(hist.map(b=>b.w>0?'W':b.w<0?'L':'D').join(' ')||'No tape yet')+'<br>Wins on tape • '+esc(finish.join(', ')||'None recorded')+'</p>'+(m?'<p>Met '+m.n+'× • '+esc(m.text)+'</p>':'')+(z.team.includes(0)||gyms[g.life.gym].tier>1||z.camp?.weeks>=3||g.history.length>=8?'<p>Film estimate • '+Math.round(v[3]*100)+'% open-range shot tendency before adjustments. Composure '+a[4]+'.</p>':'<small>Longer camp or experienced staff unlocks detailed reads.</small>')+'</details>'
+}
+function team18(g){
+ let z=init18(g)
+ return '<details class="fc18 team18"><summary>Camp team • '+z.team.length+' specialists</summary><p>'+esc(gyms[g.life.gym].coach)+' · gym lead. Manager • '+['Self','Purse agent','Publicist'][g.agent14]+' (change in Life). Fees apply once per booked camp.</p>'+fc18.team.map(([role,n,p,e,c,s,w,k,rep],i)=>node((z.team.includes(i)?'✓ ':'')+n+' · '+role,p+' / '+rep+' rep · $'+c+'<br>'+e+' · '+s+' · '+w+' · Bond '+(z.bond[i]||0)+'/10','hire18('+i+')',g.retired14,z.team.includes(i))).join('')+'</details>'
+}
+function hire18(i){
+ let g=game,z=init18(g),v=fc18.team[i];if(!v||g.retired14||!['camp18','home'].includes(g.phase))return
+ let active=z.team.includes(i);z.team=z.team.filter(j=>fc18.team[j][0]!==v[0]);if(!active)z.team.push(i)
+ draw();let d=document.querySelector('.fc18.team18');if(d){d.open=true;d.scrollIntoView()}
+}
+function book18(g,f){
+ let z=init18(g),v=fc18.arts[art18(f.style)],title=!g.rank||!g.target
+ z.camp={line:line18(g,f,title),title,weeks:3,plan:ground(f.style)?1:2,work:[v[5],7,8,6,0,8],ready:false}
+ g.phase='camp18';draw()
+}
+function fee18(g){let z=init18(g);return fc18.camps.find(r=>r[0]===z.camp.weeks)[1]+z.team.reduce((a,i)=>a+fc18.team[i][4],0)}
+function configure18(k,i){
+ let g=game,z=init18(g),c=z.camp;if(!c||c.ready||g.phase!=='camp18')return
+ if(k==='weeks')c.weeks=i;else if(k==='plan')c.plan=i;else c.work[k]=i
+ redraw()
+}
+function select18(label,opts,sel,key){return '<label>'+label+'<select onchange="configure18(\''+key+'\',+this.value)">'+opts.map(([v,n])=>'<option value="'+v+'" '+(v===sel?'selected':'')+'>'+n+'</option>').join('')+'</select></label>'}
+function camp18(g,f){
+ let z=init18(g),c=z.camp,fee=fee18(g),gym=gyms[g.life.gym],job=jobs[g.life.job],weeks=c.weeks,v=fc18.arts[art18(f.style)],date=date8({week:g.week+weeks,life:g.life})
+ return '<section class="fc18"><small>Booked / '+(c.title?'Championship':g.stage?'Pro':'Amateur')+' · '+date+'</small><h2>'+esc(f.name)+'</h2>'+odds18(c.line)+'<p>'+f.style+' · '+f.rating+' OVR · Fatigue '+g.life.stress+'%<br>'+v[1]+' • Prepare '+fc18.focus[v[5]].toLowerCase()+'.</p></section>'+report18(g,f)+
+ select18('Fight date • weeks from today',fc18.camps.map(([w,p,n])=>[w,n+' · '+w+' wk · $'+p]),weeks,'weeks')+select18('Opening game plan',fc18.plans.map((n,i)=>[i,n]),c.plan,'plan')+
+ '<details class="fc18"><summary>Weekly plan • edit '+weeks+' blocks</summary>'+c.work.slice(0,weeks).map((u,i)=>select18('Week '+(i+1),fc18.focus.map((a,j)=>[j,a]),u,i)).join('')+'<p>One focused block per week. Recovery replaces a block. Repeated drills cap at three. Technical XP stays after the fight.</p></details>'+team18(g)+
+ '<article>Cash $'+g.cash+' · Camp + staff $'+fee+'<p>Weekly pay $'+job[1]+' / bills $'+(275+gym.fee)+'. Estimated cash after camp $'+(g.cash-fee+weeks*(job[1]-275-gym.fee))+' before sponsorships.</p><small>'+esc(c.work.slice(0,weeks).map(i=>fc18.focus[i]).join(' → '))+'</small></article>'+btn('Run camp & continue · $'+fee,'commit18(false)',true)+btn('Quick camp · 1 week / no staff fee','commit18(true)')+'<p>Quick camp uses one recommended block with the gym lead. No specialist bonuses. Camp tests may cancel a bout. Another two weeks pass after competition.</p>'
+}
+function commit18(quick){
+ let g=game,z=init18(g),c=z.camp
+ if(g.phase!=='camp18'||!c||c.ready)return
+ let fee=quick?0:fee18(g)
+ if(fee>Math.max(0,g.cash))return alert('Reduce your team or use the free quick camp.')
+ if(quick){c.weeks=1;c.work=[g.life.stress>=45?8:fc18.arts[art18(g.roster[g.target].style)][5]]}
+ c.staff=quick?[]:z.team.slice();c.ready=true;c.buff=Array(10).fill(0)
+ if(fee)note8(g,'Camp and team',-fee)
+ for(let i of c.staff)z.bond[i]=Math.min(10,(z.bond[i]||0)+1)
+ for(let k of c.work.slice(0,c.weeks)){
+ pass8(g,7);let n=1+gyms[g.life.gym].tier*.1+c.staff.filter(i=>fc18.team[i][7]===k).reduce((a,i)=>a+.45+z.bond[i]*.025,0)
+ c.buff[k]=Math.min(3,c.buff[k]+n)
+ if(k===8){g.life.stress=clamp8(g.life.stress-Math.round(26*n));z.rehab++}
+ else if(g.life.stress<90){
+ g.life.stress=clamp8(g.life.stress+[5,4,7,5,6,4,8,1,0,13][k]-(c.staff.includes(4)?2:0))
+ g.xp+=Math.round(n*(k===9?4:2))
+ if(k===6)g.gas=Math.min(36,g.gas+Math.round(10*n))
+ if(k===7)g.film=Math.min(12,g.film+Math.round(4*n))
+ }else c.buff[k]=Math.max(0,c.buff[k]-n)
+ if(c.staff.includes(5))g.life.stress=clamp8(g.life.stress-4)
+ if(Math.random()<.04){tests15(g,'Camp');if(g.rest){delete z.camp;g.phase='home';g.gas=g.film=0;draw();return}}
+ }
+ g.bookFatigue13=g.life.stress;g.phase='press'
+ if(options12().auto)skipPress();else draw()
+}
+
+// impact, gas, speed, accuracy, range (0 pocket / 1 medium / 2 long), exposure, knockdown coefficient
+const types18={
+ probe:[2,1,9,90,2,1,1],hands:[5,2,7,81,1,3,5],hook:[7,3,6,76,0,5,8],power:[10,5,4,63,1,8,13],
+ kick:[8,4,5,73,2,6,7],high:[12,6,4,62,2,9,14],spin:[13,7,3,56,2,12,15],
+ leg:[6,3,6,80,2,4,2],elbow:[8,3,7,77,0,5,9],knee:[8,4,5,76,0,5,7],ground:[6,3,6,82,0,4,6],
+ throw:[4,5,5,60,0,7,0],shot:[1,4,6,61,1,5,0],trip:[2,3,7,67,0,4,0],
+ move:[0,3,6,79,0,4,0],lock:[0,4,5,79,0,6,0],choke:[0,4,6,84,0,4,0],setup:[0,2,8,90,1,1,0]}
+const basic18={jab:['Jab','H',0],body:['Body work','B',0],kick:['Low kick','L',1],cross18:['Rear straight','H',0],high18:['High kick','H',1],arm18:['Kick to guard','A',1],rear18:['Rear leg kick','L',2],knee18:['Clinch knee','B',2],elbow18:['Elbow','H',2],strike:['Ground strikes','H',4],single:['Single leg','D0',4],double:['Power double','D1',4],ankle:['Ankle pick','D0',4],duck:['Duck under','D5',4],lock:['Body lock','D2',4],mat:['Mat return','D1',4],toss:['Lateral drop','D2',6],trip:['Inside trip','D1',6],throw:['Hip toss','D2',6],drag:['Arm drag','D5',4],clinch:['Tie up','E3',2],exit:['Break away','E5',0]}
+const props18=new Map()
+function prop18(key){
+ if(props18.has(key))return props18.get(key)
+ let t=tech16[key],base=basic18[key],name=t?.name||base?.[0]||calls15[key]?.[0]||key,type=t?.type||base?.[1]||(calls15[key]?'X':'U'),i=t?.i??base?.[2]??(type==='U'?3:4),rank=t?.d||0
+ let kind=type[0]==='E'||calls17[key]||['cover','breathe'].includes(key)?'setup':type==='U'?/choke|triangle|jime|guillotine|strangle|ezekiel/i.test(name)?'choke':'lock':
+ type[0]==='D'?/trip|sweep|barai|reap|gari|pick/i.test(name)?'trip':i===6||/throw|toss|drop|suplex/i.test(name)?'throw':'shot':
+ type[0]==='R'||type==='X'?'move':key==='strike'?'ground':/elbow/i.test(name)?'elbow':/knee/i.test(name)?'knee':type==='L'?'leg':/spinning|tornado|compasso|parafuso|pulada|dupla|solta/i.test(name)?'spin':/jab/i.test(name)&&!/double|cross|kick/i.test(name)?'probe':/kick|teep|roundhouse/i.test(name)||i===5&&type==='H'&&name!=='Cruzado'?type==='H'?'high':'kick':/overhand|leaping|gazelle/i.test(name)?'power':/hook|uppercut/i.test(name)?'hook':'hands'
+ let [damage,gas,speed,acc,range,risk,kd]=types18[kind],complex=rank===2||['spin','power','high'].includes(kind)||/flying|rolling|jumping/i.test(name)
+ let profile={key,name,type,i,rank,kind,damage:damage?damage+(rank&&kind!=='probe'?1:0):0,gas:kind==='setup'?t?.gas??calls15[key]?.[1]??gas:t?Math.max(1,Math.round((gas*2+t.gas)/3)):base?gas:calls15[key]?.[1]??gas,speed,acc:acc+rank*2,range,risk:risk+(complex?2:0),kd,complex,sub:type==='U'?.079+[.018,.038,.062][rank]:0}
+ if(/can opener|são paulo choke|banana split|twister|gogoplata|buggy choke|electric chair/i.test(name))Object.assign(profile,{complex:true,acc:acc-9,sub:.052,risk:risk+3})
+ props18.set(key,profile);return profile
+}
+function label18(k){return prop18(k).name}
+function familiar18(){
+ for(let k of [...Object.keys(basic18),...Object.keys(tech16)]){
+ let p=prop18(k);if(tech16[k])tech16[k].gas=p.gas
+ if(basic18[k])calls15[k]=[p.name,p.gas]
+ }
+}
+function preferred18(i){return ['jab','kick','clinch','single','double','kick','clinch','ankle'][i]}
+function info18(k){
+ let p=prop18(k)
+ return '<div class="line18">'+p.kind.toUpperCase()+' • '+p.gas+' gas / '+p.speed+' speed<br>'+p.damage+' impact · '+p.acc+'% base precision · '+p.risk+' exposure<br>'+['Pocket','Mid','Long'][p.range]+' · '+(p.sub?Math.round(p.sub*100)+'% tap base':p.kd?'Drop index '+p.kd:'Position / utility')+(p.complex?'<br>Set up first or risk a counter.':'')+'</div>'
+}
+const states18=['S','C',...['T','B'].flatMap(v=>mat15.map((_,i)=>v+i))]
+function state18(l){return {pos:l==='S'?'Standing':l==='C'?'Clinch':'Ground',owner:+(l[0]==='B'),mat15:+(l[1]||0)}}
+function key18(x){return x.pos==='Standing'?'S':x.pos==='Clinch'?'C':(x.owner?'B':'T')+(x.mat15||0)}
+function legal18(g,l){
+ let x=state18(l)
+ return [...new Set([...standard15(x),...extraCalls17(x),...arsenal16(g,x).map(t=>t.key)])]
+}
+function links18(l,k){
+ let t=prop18(k).type,p=+(l[1]||0)
+ if(t[0]==='D')return ['T'+t[1],'C']
+ if(t[0]==='R')return ['T'+t[1]]
+ if(t==='E3'||k==='turn17')return ['C']
+ if(t==='E4'||k==='guard17')return ['B0']
+ if(t==='E5'||['stand','wall17','frame17'].includes(k))return ['S']
+ if(k==='pass')return ['T'+[1,2,3,3,4,4,1][p]]
+ if(k==='back')return ['T4','T5']
+ if(k==='legs')return [l[0]+'6']
+ if(['scramble','sweep'].includes(k))return ['T0','T1','T2']
+ return [l]
+}
+function route18(g,keys,starts=states18){
+ let a=starts
+ for(let key of keys){a=[...new Set(a.filter(l=>legal18(g,l).includes(key)).flatMap(l=>links18(l,key)))]}
+ return a
+}
+let draft18=[],title18='',token18=null
+function editor18(fresh=true){
+ let g=game;if(g.phase!=='home'||g.retired14)return
+ if(fresh){draft18=[];title18='';token18=g}
+ let states=route18(g,draft18),opts=[...new Set(states.flatMap(l=>legal18(g,l)))].filter(k=>!['breathe','pace17'].includes(k))
+ sheet13('<h2>My combinations</h2><p>Choose 2–4 actions. Each step costs its usual gas. Only reachable follow-ups are shown. A stuffed shot may lead to the clinch instead of the mat.</p><label>Name<input maxlength="30" id="recipe18" value="'+esc(title18)+'" oninput="title18=this.value"></label><p>'+esc(draft18.map(label18).join(' → ')||'Choose the opener')+'</p>'+(draft18.length<4?'<select id="next18" aria-label="Next action">'+opts.map((k,i)=>'<option value="'+i+'">'+esc(label18(k))+' · '+prop18(k).gas+' gas</option>').join('')+'</select>'+btn('Add step','append18()'):'')+btn('Undo last step','draft18.pop();editor18(false)')+btn('Save • '+fc18.recipe+' coins','saveRecipe18()',true)+'<p>Balance '+balance12()+' • usable in Interactive and paused Live.</p>'+g.fc18.recipes.map(v=>'<article>'+esc(v.name)+'<p>'+esc(v.keys.map(label18).join(' → '))+'</p></article>').join(''))
+ window.append18=()=>{let k=opts[+$('next18').value];if(k&&draft18.length<4){draft18.push(k);editor18(false)}}
+}
+function saveRecipe18(){
+ let g=game,keys=draft18.slice(),name=title18.trim().slice(0,30)
+ if(token18!==g||g.phase!=='home'||g.retired14)return
+ let a=g.fc18.recipes
+ if(!name||keys.length<2||keys.length>4)return alert('Name your combination and select 2–4 moves.')
+ if(!route18(g,keys).length)return alert('A move is locked or cannot follow the previous position.')
+ if(a.some(v=>v.name.toLowerCase()===name.toLowerCase()||v.keys.join('|')===keys.join('|')))return alert('That name or sequence is already saved.')
+ if(a.length>=24)return alert('Your 24 saved combinations fill this career.')
+ if(balance12()<fc18.recipe)return alert('Earn more coins first.')
+ if(!confirm('Save '+name+' in this career for '+fc18.recipe+' coins?'))return
+ token18=null;if(!charge12(fc18.recipe))return
+ a.push({name,keys});save();dismiss13();draw()
+}
+function combos18(g,x){
+ if(!g.fc18.recipes.length)return ''
+ let a=g.fc18.recipes.map((v,i)=>route18(g,v.keys,[key18(x)]).length?node(esc(v.name),esc(v.keys.map(label18).join(' → ')),'chain18('+i+','+x.rows.length+','+x.rows.at(-1).time+')',g.energy<prop18(v.keys[0]).gas):'').join('')
+ return '<details class="fc18"><summary>Combinations • '+pos15(x)+'</summary>'+(a||'<p>No saved opener fits this position.</p>')+'</details>'
+}
+function chain18(idx,n,time){
+ let g=game,x=g.live,v=g.fc18.recipes[idx]
+ if(!x||!v||x.break10||playing||![2,3].includes(x.mode)||x.rows.length!==n||x.rows.at(-1).time!==time||!route18(g,v.keys,[key18(x)]).length)return
+ x.started=true;x.note18=''
+ for(let k of v.keys){
+ if(!g.live||x.break10)break
+ if(!options15(x).includes(k)||g.energy<prop18(k).gas){x.note18='Sequence interrupted • position or gas changed.';break}
+ x.call15=k;tick(x.pace||0)
+ if(x.interrupted18){x.note18='Sequence broken • reset and read the next exchange.';break}
+ }
+ draw()
+}
+
+function prepare18(g,x){
+ x.parts18??=x.health.map(d=>[d[2],0,0])
+ x.tactics18??=[0,1].map(()=>({seen:{},last:'',run:0,open:0,guard:0,exposed:0,wins:{},miss:0}))
+ x.distance18??=1
+}
+function set18(x,pos,owner=0,mat=0){x.pos=pos;x.owner=owner;x.mat15=pos==='Ground'?mat:0;x.distance18=pos==='Standing'?1:0}
+function choice18(g,x,i,style){
+ let f=g.roster[g.target],k=art18(style),p=x.tactics18[i],q=x.tactics18[1-i],gas=i?g.enemy:g.energy,a=x.health[1-i],focus=i?0:x.focus||0
+ let spot={pos:x.pos,owner:x.owner===i?0:1,mat15:x.mat15},list=standard15(spot),top=!spot.owner
+ let adapt=i?fc18.adapt[g.d]:.58,mem=i?memory18(g,f):null
+ let move=arr=>pick(arr.filter(v=>list.includes(v)))||'body'
+ let special=i?byStyle16[k].filter(t=>works16(t,spot)&&t.type[0]!=='E'&&t.min<=f.rating&&t.gas<=gas):arsenal16(g,x).filter(t=>t.gas<=gas)
+ let attack=i&&x.enemyPlan==='Rally'
+ if(gas<14&&!attack&&Math.random()<.35)return 'breathe'
+ if(i&&p.miss>=2&&Math.random()<adapt*.6)return move(['body','jab','strike','stand','sweep'])
+ if(!i&&focus===8&&x.pos!=='Standing')return x.pos==='Clinch'?'exit':'stand'
+ if(x.pos==='Ground'){
+ let subs=list.filter(v=>!calls15[v]),learn=special.filter(t=>t.type==='U')
+ if((!top||x.mat15!==0||Math.random()<.16)&&(subs.length||learn.length)&&Math.random()<(focus===6?.81:focus===7?.06:([3,7].includes(k)?.53:.22))+(attack?.12:0)+(!i&&x.plan14===3?.14:0)){
+ return learn.length&&(!subs.length||Math.random()<.55)?pick(learn).key:pick(subs)}
+ if(!top)return move(k===3?['sweep','sweep','scramble','legs']:['stand','scramble','sweep','stand'])
+ if(k===7&&list.includes('legs')&&Math.random()<.29)return 'legs'
+ if(special.length&&Math.random()<.27)return pick(special).key
+ if(focus===7||k===4&&Math.random()<.69)return 'strike'
+ return move(['strike','strike','strike','back','pass'])
+ }
+ if(!i&&focus>=1&&focus<=3&&Math.random()<.78)return move(focus===1?['jab','cross18','high18','elbow18']:focus===2?['body','knee18']:['kick','rear18','body'])
+ if(i&&Math.random()<adapt*.28){
+ if(a[0]>36)return move(['cross18','high18','elbow18'])
+ if(a[1]>20||g.energy<30)return 'body'
+ if(q.run>1&&prop18(q.last).type[0]==='D'&&spot.pos==='Standing')return 'cross18'
+ if(mem?.path==='wrestling'&&mem.last<0)return spot.pos==='Standing'?'double':'trip'
+ }
+ if(x.pos==='Clinch'){
+ if(k===2||focus===4)return move(['knee18','elbow18','knee18'])
+ if(k===6||k===7||k===4||focus===5||focus===6||i&&x.enemyPlan==='Control')return move(['trip','throw','toss','lock','drag'])
+ return move(['body','knee18','exit','trip'])
+ }
+ if(focus===4)return 'clinch'
+ if(i&&x.enemyPlan==='Protect'&&Math.random()<.38)return 'jab'
+ let rate=fc18.arts[k][3]+(i&&x.enemyPlan==='Control'?.15:0)+(!i&&x.plan14===2?.15:0)
+ if(Math.random()<([5,6,7].includes(focus)?.72:focus===8?.01:rate))return move(k===6?['clinch','clinch','ankle']:k===7?['ankle','clinch','single']:['double','single','ankle','duck'])
+ if(special.length&&Math.random()<(i?.14+.13*adapt:.32))return pick(special).key
+ if(p.open&&Math.random()<.68)return k===1||k===5?'high18':'cross18'
+ return move([['jab','jab','cross18','body'],['kick','body','jab','high18'],['clinch','clinch','kick','body'],['jab','body','clinch'],['jab','clinch','cross18'],['rear18','high18','kick','jab'],['clinch','clinch','body'],['clinch','kick','cross18']][k])
+}
+// Commit the opponent to a move before obtaining the player input. A visible cue can be imperfect.
+function intent17(g,x){
+ prepare18(g,x)
+ if(x.intent17&&x.cpu18)return x.intent17
+ let f=g.roster[g.target],m=x.cpu18=choice18(g,x,1,f.style),t=prop18(m),key=t.type[0],k
+ if(x.pos==='Standing')k=key==='D'?'deny17':key==='H'?'angle17':m==='breathe'?'bait17':'body'
+ else if(x.pos==='Clinch')k=key==='D'?'frame17':m==='breathe'?'lean17':'turn17'
+ else if(x.owner)k=key==='R'||m==='pass'?'trap17':key==='U'?'wall17':'guard17'
+ else k=m==='stand'?'float17':key==='U'?'posture17':'pin17'
+ let cue={deny17:'Level change',angle17:'Loading up',body:'High guard',bait17:'Backing off',frame17:'Grip change',lean17:'Resting',turn17:'Driving in',trap17:'Passing',wall17:'Hunting a lock',guard17:'Heavy pressure',float17:'Building a base',posture17:'Attacking guard',pin17:'Turning in'}
+ let pool=extraCalls17(x).slice(0,-2)
+ if(Math.random()>.74+.025*gyms[g.life.gym].tier+(g.fc18.camp?.staff?.includes(0)?.1:0))k=pick(pool)
+ let u=x.tactics18[0],grappler=[3,4,6,7].includes(art18(g.a))
+ if(u.open||calls17[u.last]||u.miss||u.last===k){
+ k=x.pos==='Standing'?(grappler&&u.last!=='double'?'double':u.last==='jab'||u.open&&u.last!=='cross18'?'cross18':'jab'):x.pos==='Clinch'?(grappler?'trip':'knee18'):x.owner?'sweep':'strike'
+ cue[k]=u.open?'Follow up':'Change rhythm'
+ }
+ if(g.energy<calls15[k][1]){k='breathe';cue[k]='Low gas'}
+ return x.intent17=[cue[k],calls15[k][0],k]
+}
+function hurt18(g,x,j,z,amount,key){
+ let d=x.health[j],parts=x.parts18[j]
+ if(z===2){
+ let side=key==='rear18'||/rear leg|inside low/i.test(label18(key))?1:0
+ parts[side]+=amount;d[2]=Math.max(parts[0],parts[1])
+ }else if(z===3)parts[2]+=amount
+ else d[z]+=amount
+}
+function corner18(g,x){
+ prepare18(g,x)
+ let [u,v]=x.tactics18,rd=read8(x.rows),z=g.fc18.camp?.staff||[],who=fc18.team[z.find(i=>fc18.team[i][0]==='Head')]?.[1]||gyms[g.life.gym].coach
+ let advice=[]
+ if(rd.l>rd.w)advice.push(x.rows.length===x.max?'Behind on rounds. Create an opening, then hunt a finish.':'Down on rounds. Land before giving up position.')
+ if(g.energy<23)advice.push('Low gas. Recover or conserve before the next burst.')
+ if(u.run>=2)advice.push('They’ve seen '+label18(u.last)+' twice. Change target.')
+ if(v.last&&v.wins[v.last]>=2)advice.push(label18(v.last)+' keeps landing. '+(prop18(v.last).type[0]==='D'?'Sprawl on the next level change.':'Change range before you counter.'))
+ if(x.pos==='Ground')advice.push(x.owner?'Get your hips free. Sweep or stand.':z.includes(2)?'Set up the next choke before committing.':'Score short strikes before chasing a pass.')
+ if(x.health[1][1]>20||g.enemy<27)advice.push('They’re tiring. Work the body, then change levels.')
+ if(x.health[0][2]>25)advice.push('That damaged leg is slowing exits. Tie them up.')
+ if(u.open)advice.unshift('Opening now. '+(x.pos==='Standing'?'Switch to a straight or a shot.':x.pos==='Clinch'?'Trip or knee now.':'Use a different attack.'))
+ let tip=advice.length?advice[0]:z.includes(3)?'Chain a stopped shot to a body lock.':z.includes(1)?'Establish the jab, then change targets.':z.includes(6)?'Watch gas and leg damage. Reset after a burst.':'Use the read, then score. Don’t just keep resetting.'
+ return '<div class="tip18"><b>'+esc(who)+'</b> · '+esc(tip)+(advice.length>1?'<br>'+esc(advice[1]):'')+'</div>'
+}
+function damage18(x){
+ return '<small class="parts18">Lead / rear leg / arm damage<br>You '+x.parts18[0].join(' / ')+' &nbsp; · &nbsp; Rival '+x.parts18[1].join(' / ')+' · '+(x.pos==='Standing'?['Pocket','Mid','Long'][x.distance18]:pos15(x))+'</small>'
+}
+function exchange18(g,x,r,style,edge,plan,closing,risk){
+ prepare18(g,x)
+ let f=g.roster[g.target],a=g.bio,b=f.scout03,read=intent17(g,x),cpu=x.cpu18,manual=x.call15||'',call=manual||choice18(g,x,0,style)
+ delete x.call15;delete x.cpu18;x.intent17=null;x.lastCall15=manual
+ let pp=prop18(call),pc=prop18(cpu),art=art18(style),opp=art18(f.style),[u,v]=x.tactics18,sec=Math.min(duration14()-r.time,10+rand(13)),mem=memory18(g,f),camp=g.fc18.camp,staff=camp?.staff||[],buff=camp?.buff||[]
+ let family=t=>t.type[0],strike=t=>'HBLA'.includes(family(t)),gap=(p,t)=>x.pos==='Standing'?Math.abs(x.distance18-t.range):0
+ let prev=u.last,link=u.open&&prev!==call,seq=v.open&&v.last!==cpu,rep=call===prev?u.run:0,ad=fc18.adapt[g.d]
+ let skill=k=>g.skills[k].value,which=tech16[call]?pp.i:art
+ let coach=(strike(pp)&&staff.includes(1)?2:family(pp)==='D'&&staff.includes(3)?2:pp.type==='U'&&staff.includes(2)?2:0)
+ let drill=family(pp)==='D'?2:pp.type==='U'||family(pp)==='R'?4:0,deny=family(pc)==='D'?3:pc.type==='U'?5:1
+ let tax=(j,t)=>x.parts18[j][2]*.06+x.health[j][2]*(t.range===2?.08:.025)+gap(j,t)*2+(t.complex&&!x.tactics18[j].open?4:0)
+ let specialist=(k,t)=>[t.kind==='probe'||t.kind==='hands',t.range===2,x.pos==='Clinch',t.type==='U'||family(t)==='R',family(t)==='D'||t.key==='strike',t.range===2||t.complex||t.kind==='setup',x.pos==='Clinch'&&family(t)==='D',t.type==='U'||family(t)==='D'][k]?3:0
+ r.time+=sec;if(x.pos!=='Standing')r.stats[x.owner][12]+=sec
+ edge+=fc18.difficulty[g.d]+coach+1.5*((buff[drill]||0)+(buff[deny]||0))+(buff[9]||0)+campEdge15(g,x,{time:r.time-sec},call,x.focus||0)*.65
+ edge+=specialist(art,pp)-specialist(opp,pc)+.75*(pp.speed-pc.speed)+tax(1,pc)-tax(0,pp)+(link?u.open:0)-(seq?v.open:0)+(manual===read[2]?(calls17[manual]?9:2):0)
+ edge+=v.exposed-u.exposed+clip18((x.health[1][1]-x.health[0][1])*.05,-4,4)
+ if(g.b!=='Specialist'&&pp.i===art18(g.b))edge+=Math.min(4,skill(pp.i)/16)
+ if(tech16[call])edge+=clip18((skill(which)-skill(art))*.18,-9,4)
+ edge-=Math.min(20,rep*(manual?5:2)+ad*((u.seen[family(pp)]||0)*.45+(mem?.move===call?6:0)))
+ if(v.last===cpu)edge+=Math.min(8,v.run*2)
+ if(attackStyle18(f)==='patient'&&rep)edge-=2
+ if(g.energy<pp.gas)edge-=8;if(g.enemy<pc.gas)edge+=8
+ if(call==='breathe'||call==='pace17')edge-=17
+ if(cpu==='breathe')edge+=17
+ if(x.plan14===1&&family(pc)==='D')edge+=4
+ if(x.plan14===2&&family(pp)==='D')edge+=4
+ if(art===4&&family(pc)==='D')edge+=3
+ if(opp===4&&family(pp)==='D')edge-=3
+ let i=+(Math.random()>=1/(1+Math.exp(-edge/27))),j=1-i,p=x.tactics18[i],q=x.tactics18[j],t=i?pc:pp,k=t.key,idx=i?opp:art,att=i?b:a,def=i?a:b,s=r.stats[i],d=x.health[j],gas=i?g.enemy:g.energy
+ let prof=i?f.rating:skill(which),setup=i?seq:link,prevK=p.last,guard=Math.max(q.guard,i&&call==='cover'?.62:0)
+ let off=i?0:g.bio.levels[which][1],master=i?0:g.master[which][1],fin=i?0:closing+(g.art12[which][1]?.03:0)
+ let bonus=fin+risk+(att.plus.includes('Finisher')?.06:0)+off*.013+(master?.04:0)
+ let accuracy=clip18(t.acc+.17*(prof-60)+.12*(att.attr[3]-def.attr[0])+4*(setup?1:0)-gap(i,t)*4-(t.complex&&!setup?12:0)-Math.max(0,25-gas)*.6-guard*22,20,97)
+ if(family(t)==='D')accuracy+=x.pos==='Clinch'?8:0
+ if(family(t)==='D'||t.type==='U')accuracy+=idx===6&&x.pos==='Clinch'?6:idx===7&&setup?4:0
+ let success=Math.random()*100<accuracy,stop='',msg=t.name,loss=false,zone=-1
+ for(let [who,move] of [[u,pp],[v,pc]]){
+ let id=family(move);who.seen[id]=(who.seen[id]||0)*.86+1
+ who.run=move.key===who.last?who.run+1:1;who.last=move.key;who.open=who.guard=who.exposed=0
+ }
+ x.last15=call;x.same15=rep;x.window17=null;x.guard17=0
+ let drain=(move,id,attr,pace)=>Math.max(.2,1.04+(id?0:[0,.72,-.57,.1][pace]||0)+move.gas*(id===i?.64:.28)+x.health[id][1]/102-(attr.attr[2]-60)*.009-(id?0:.14*mod12(g,18)+(g.spec13[art][2]===2?.25:0))+(id?0:x.push?.65:0)+(id===0&&art===0&&move.range<2?-.14:0))
+ g.energy=Math.max(0,g.energy-drain(pp,0,a,plan));g.enemy=Math.max(0,g.enemy-drain(pc,1,b,0))
+ if(call==='breathe')g.energy=Math.min(140,g.energy+6)
+ if(cpu==='breathe')g.enemy=Math.min(140,g.enemy+6)
+ if(family(t)==='D'){
+ s[9]++;success=Math.random()*100<clip18(accuracy+(i?0:4.5*mod12(g,12))+(setup?7:0),22,92)
+ if(success){s[8]++;set18(x,'Ground',i,+t.type[1]);hurt18(g,x,j,1,Math.round(t.damage*(1-guard)),k);p.open=idx===7?10:5;msg+=' into '+mat15[x.mat15]}
+ else if(Math.random()<.51){set18(x,'Clinch',j);p.open=idx===4?12:5;msg+=' stuffed • chain from clinch'}
+ else{msg+=' denied';loss=true}
+ }else if(t.type==='U'){
+ let mat=x.pos==='Ground'?x.mat15:-1,high=t.kind==='lock'||t.complex
+ if(success){
+ s[10]++;s[13]=(s[13]||0)+1
+ let rate=t.sub+bonus+(mat===4?.07:mat===3?.04:0)+(setup?.046:0)+(idx===3?.017:0)-(i?.027*mod12(g,14):0)+clip18((prof-def.attr[3])/650,-.04,.05)-guard*.05
+ if(Math.random()<clip18(rate,.025,.58)){stop='Submission · '+msg;msg+=' draws the tap'}
+ else{success=false;msg+=' attempt defended'}
+ }else msg+=' • grip stripped'
+ if(!stop){
+ let z=Math.random()
+ if(z<(idx===3?.38:.23)){p.open=13;msg+=' • chain available'}
+ else if(z<(high?.55:.42)){set18(x,'Ground',j,1);msg+=' • loses position';loss=true}
+ else if(z<(high?.73:.54)){set18(x,'Standing');msg+=' • escape to feet';loss=true}
+ else{msg+=' • position held';p.exposed=high?5:2}
+ }
+ }else if(family(t)==='R'||t.kind==='move'){
+ if(success){
+ if(tech16[k]){if(x.owner!==i)s[11]++;set18(x,'Ground',i,+t.type[1]);msg+=' into '+mat15[x.mat15]}
+ else msg=matMove15(x,i,k,s)||msg
+ p.open=9
+ }else{msg+=' blocked';loss=true}
+ }else if(t.kind==='setup'){
+ success=true
+ if(k==='clinch'||k==='exit'){set18(x,k==='clinch'?'Clinch':'Standing',i);p.open=7}
+ else if(k==='breathe'||k==='cover'){p.guard=k==='cover'?.32:0;msg=k==='cover'?'Shell and reset':'Recovers gas'}
+ else if(!i){
+ if(calls17[k])msg=utility17(k,x,r,g,s)
+ else [msg]=tactic17(tech16[k],x,r,g)
+ p.open=x.window17?.bonus||0;p.guard=x.window17?.guard||0
+ if(art===5&&p.open)p.open+=3
+ }
+ }else{
+ zone='HBLA'.indexOf(family(t));let tries=1+(t.speed>=7&&Math.random()<.5?1:0)
+ s[2]+=tries;s[4]+=tries
+ if(success){
+ let hits=tries===2&&Math.random()<.56?2:1;s[1]+=hits;s[3]+=hits;if(zone<3)s[5+zone]+=hits
+ let ratio=1+(att.attr[1]-def.attr[5])*.004+(prof-60)*.002+(setup?.12:0)+.22*(hits-1)
+ let defend=i?(g.master[art][2]?.88:1)*(g.art12[art][2]?.9:1)*(g.spec13[art][2]===1&&g.energy<35?.88:1):1
+ let amount=Math.max(1,Math.round(t.damage*ratio*defend*(1-guard)*(.78+Math.random()*.40)))
+ hurt18(g,x,j,zone,amount,k)
+ msg+=' · '+hits+' landed · '+['head','body','leg','arm'][zone]+' · '+amount+' damage'
+ if(t.kind==='probe'||zone===1||zone===2)p.open=idx===0&&t.kind==='probe'?12:7
+ if(x.pos==='Standing')x.distance18=t.range
+ if(zone===0){
+ if(Math.random()<(t.kind==='elbow'?.13:.032)-(i?.025*mod12(g,13):0))x.cuts[j]++
+ let drop=(t.kd/100+d[0]*.0009)*(amount/Math.max(4,t.damage))*(setup?1.24:1)-(i?.018*mod12(g,15):0)
+ if(Math.random()<drop){
+ s[0]++;msg+=' · KNOCKDOWN';q.exposed=8
+ if(Math.random()<.17+bonus+d[0]/620)stop=x.pos==='Ground'?'TKO · Ground and pound':pick(['KO','TKO'])
+ else if(x.pos!=='Ground'){set18(x,'Ground',i,0);p.open=7}
+ }
+ if(x.cuts[j]>=3)stop='TKO · Doctor stoppage'
+ }
+ if(x.pos==='Clinch'&&Math.random()<(idx===2?.15:.42))set18(x,'Standing')
+ }else{msg+=' misses';loss=true}
+ }
+ if(x.pos!=='Ground')x.mat15=0
+ if(Math.max(...d)>=100)stop='TKO · '+(d[0]>=100?'Referee stoppage':'Injury')
+ if(loss){p.exposed=t.risk;q.open=6;msg+=' • counter window'}
+ if(i&&pp.risk>=8)u.exposed=Math.max(u.exposed,4)
+ if(success){p.wins[k]=(p.wins[k]||0)+1;p.miss=0}else p.miss++
+ if(!i&&setup&&success)msg+=' • linked'
+ if(!i&&call===read[2])msg+=' • read'
+ if(u.open||u.guard)x.window17={bonus:u.open,guard:u.guard}
+ x.interrupted18=!!i||loss||(!success&&!p.open)
+ if(!manual)x.note18=''
+ return {i,msg,stop}
+}
+function attackStyle18(f){return ['Technician','Quiet','Respectful'].includes(personality(f))?'patient':'aggressive'}
+
+function tape18(f,w,method){
+ if(f){f.tape18??=[];f.tape18.unshift({w,method:String(method).split(' · ')[0]});f.tape18.length=Math.min(4,f.tape18.length)}
+}
+function record18(g,f,x,w,stop){
+ let z=init18(g),a=g.archive[0],m=memory18(g,f),v=totals(x.rows),lead=Object.entries(x.tactics18[0].wins).sort((a,b)=>b[1]-a[1])[0]?.[0]||'jab'
+ let path=v[1][8]>=2?'wrestling':v[1][10]?'submissions':'striking',key=f.uid?'u'+f.uid:'n'+f.name
+ let move=w>0&&stop?x.tactics18[0].last:lead
+ let item={key,n:(m?.n||0)+1,last:w,path,move,text:(w===1?'You won':w<0?'They won':'Draw')+' • '+(stop||'cards')+'. Your threat: '+label18(move)+'. Their route: '+path+'.'}
+ z.memory=[item,...z.memory.filter(o=>o.key!==key)].slice(0,60)
+ tape18(f,-w,stop||'Decision')
+ a.rating18=f.rating;a.parts18=x.parts18;a.odds18=z.camp?.line??50;a.upset18=w>0&&a.odds18<=35
+ z.activity++;z.strain+=x.health[0][0]/145+x.parts18[0][2]/150+Number(a.injury?.level===2)+Number(/Concussion/.test(g.wear14))
+ if(g.stage&&a.pay14>0){
+ let fee=Math.round(a.pay14*[0,.04,.08,.14][g.stage])
+ note8(g,'Team and travel',-fee);a.net18=a.pay14-fee
+ }
+ if(form18(g)>=3&&!g.retired14){g.xp+=4;a.earned.XP+=4;z.rebuild=true}else z.rebuild=false
+ z.focusUsed=false;delete z.camp
+}
+const lines18={
+ upset:['The desk owes that corner an apology.','Everyone picked the other side. Who watched camp?','Somebody save the opening line.','That was a very quiet walk back for the favorite.'],
+ title:['Nobody wanted to give that belt back.','That changes the next title picture.','The contenders are all watching this replay.','Watch who calls for the belt tomorrow.'],
+ sub:['My elbow hurts just watching that.','The hand fight was the whole fight.','That grip battle deserves a replay.','Half my gym just sent the same clip.'],
+ ko:['That last exchange changed the building.','I was still trying to read the clock.','My friends heard me through the wall.','Can we get the corner audio on that one?'],
+ split:['My group chat has three different scorecards.','Everyone agrees until you ask which round.','I want a rematch before I see another poll.','Put the judges in the press room.'],
+ cards:['I kept a scorecard on a napkin.','Some rounds look very different on replay.','That last minute took forever.','I need to hear both corners between rounds.'],
+ skid:['New camp or more time off?','Let the team rebuild before another callout.','One clean round at a time.','Time for a different matchup.'],
+ run:['How many more before the rankings catch up?','Every camp looks a little sharper.','Now everyone wants that matchup.','I remember watching the debut.']}
+function social18(g,p){
+ let a=g.archive[0],main=a.result.includes('Split')?'split':/Submission/.test(a.stop)?'sub':a.stop?'ko':'cards'
+ let types=[main];if(a.upset18)types.push('upset');if(a.title17)types.push('title')
+ if(form18(g)>=3)types.push('skid');if(g.ind.run>=3)types.push('run')
+ for(let t of types)p.replies.push([line16(g,'voices'),cycle16(g,'talk18'+t,lines18[t])])
+ p.replies.push([line16(g,'voices'),pick(['Would you change camps after that '+g.a+' performance?','I need the '+g.a+' coaches to explain round one.',g.last+' against that '+g.a+' style again. Who wins?'])])
+ p.debate18=true
+}
+function react18(id,i){
+ let g=game,p=g.social.posts.find(o=>o.id===id)
+ if(!p?.debate18||p.answered18||g.retired14)return
+ p.answered18=true;p.replies.push([g.n,['Run it back.','Show me a fresh matchup.','I’ll be watching tape.'][i]])
+ p.replies.push([line16(g,'voices'),pick([['Name a date then.','Give them five rounds next time.'],['Who’s next on your list?','I want to see a different style.'],['Start with the last exchange.','Invite us to the film room.']][i])])
+ p.likes+=3;redraw()
+}
+function canRebuild18(g){return g.stage>1&&g.rank>0&&form18(g)>=3&&g.phase==='home'&&!g.rest&&!g.retired14}
+function rebuild18(){
+ let g=game
+ if(canRebuild18(g)&&confirm('Leave your contract and restart one tier lower at #18? Your record and training stay intact.'))signUp(g,g.stage-2,true)
+}
+
+familiar18()
 try{if(key==='fc4-0'&&db11.getItem(key)===null){if(db11.getItem('full-contact-v3')!==null)game=JSON.parse(db11.getItem('full-contact-v3'));else if(db11.getItem('full-contact-v2')!==null)game=JSON.parse(db11.getItem('full-contact-v2'))
 else{game=JSON.parse(db11.getItem('full-contact-v1'));if(game)init()}}}catch{}
 apply12();title12()
