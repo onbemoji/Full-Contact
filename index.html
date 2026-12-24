@@ -77,7 +77,7 @@ header #badge11{max-width:82px;overflow:hidden;text-overflow:ellipsis;padding:8p
 .reply16{width:100%;margin:0 0 10px;padding:9px 11px;background:#ffffff06;border:0;border-left:2px solid #69747e;border-radius:0 9px 9px 0;text-align:left;color:#d3dcdf;font-weight:450;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
 .reply16 strong{color:var(--accent);font-weight:740;margin-right:4px}
 
-/* Career 1.8 */
+/* Career 1.9 */
 body{font-variant-numeric:tabular-nums}
 main{padding-bottom:calc(98px + env(safe-area-inset-bottom))}
 button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -176,8 +176,8 @@ section.actions15{margin:7px 0;border:none;padding:0;background:none}.actions15 
 .skill17>.row button.laneIndex17{width:auto;flex:1;min-width:0;font:700 11px monospace;text-transform:uppercase;letter-spacing:.15px;color:#ced7de;background:transparent;border-color:#ffffff15}
 @media(min-height:800px){.skill17 .wheel17{max-width:clamp(286px,34svh,360px)}}
 
-.fc18,.tip18,.line18,.parts18{display:block;padding:12px 14px;border-radius:14px;background:#192328;color:#e9efed;margin:9px 0;overflow-wrap:anywhere;font-size:14px;line-height:1.42}.fc18{border:1px solid #354346}.fc18 summary{font-weight:800;color:#dcff56;padding:7px 0}.line18{background:#243025;color:#dbff56;font-weight:800}.line18 small,.parts18{font-size:12px;letter-spacing:.25px}.tip18{border-left:3px solid #dbff56}.tip18 b{color:#dbff56}.fc18 p{font-size:15px}.fc18 select{max-width:100%}</style>
-<main><header><button id=menu12 aria-label="Open menu" onclick="mode12==='title'?settings12():menu()">☰</button><i>FULL <b>COMBAT</b></i><button id=badge11 onclick="accounts11()">Account</button><button id=cash12 onclick="if(game&&game.phase==='home')go(10)"></button></header><dialog id=sheet13></dialog><dialog id=rest12></dialog><dialog id=account11></dialog><small hidden>Career / 1.8</small><dialog id=drawer><div class=row><i>FULL <b>COMBAT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
+.fc18,.tip18,.line18,.parts18{display:block;padding:12px 14px;border-radius:14px;background:#192328;color:#e9efed;margin:9px 0;overflow-wrap:anywhere;font-size:14px;line-height:1.42}.fc18{border:1px solid #354346}.fc18 summary{font-weight:800;color:#dcff56;padding:7px 0}.line18{background:#243025;color:#dbff56;font-weight:800}.line18 small,.parts18{font-size:12px;letter-spacing:.25px}.tip18{border-left:3px solid #dbff56}.tip18 b{color:#dbff56}.fc18 p{font-size:15px}.fc18 select{max-width:100%}.outL{overflow-wrap:anywhere}.outL summary{padding:12px 0;font-weight:800}.outL progress{width:100%;accent-color:var(--accent)}.outL button{min-height:48px;white-space:normal}.outL small{line-height:1.5}</style>
+<main><header><button id=menu12 aria-label="Open menu" onclick="mode12==='title'?settings12():menu()">☰</button><i>FULL <b>COMBAT</b></i><button id=badge11 onclick="accounts11()">Account</button><button id=cash12 onclick="if(game&&game.phase==='home')go(10)"></button></header><dialog id=sheet13></dialog><dialog id=rest12></dialog><dialog id=account11></dialog><small hidden>Career / 1.9</small><dialog id=drawer><div class=row><i>FULL <b>COMBAT</b></i><button style="width:45px" aria-label="Close menu" onclick="closeMenu()">✕</button></div><hr><div id=links></div><div id=updates></div><hr><small>Soundtrack</small><select id=song aria-label="Track" onchange="setSong(this.selectedIndex)"></select><div class=row><button style="width:46px" aria-label="Previous" onclick="setSong(trackNo-1)">◀</button><button id=music onclick="music()">▶ Play music</button><button style="width:46px" aria-label="Next" onclick="setSong(trackNo+1)">▶</button></div><select aria-label="Playback" onchange="order=this.value"><option value=cycle>Cycle all tracks</option><option value=shuffle>Shuffle</option><option value=repeat>Repeat one</option></select><label>Volume<input type=range min=0 max=100 value=32 oninput="volume=this.value/100;if(gain)gain.gain.value=volume"></label><small id=credit></small></dialog><dialog id=guide></dialog><div id="warning"></div><div id="app"></div><footer><button onclick="menu()">☰ Menu · Saves · Music</button></footer></main>
 <script>
 const styles=['Boxing','Kickboxing','Muay Thai','Jiu-Jitsu','Wrestling','Capoeira','Judo','Sambo']
 const stock={promotion:'Motor City Combat',fighters:['Ivo Park','Dante Brooks','Andre Vega','Kenji Mori','Rafael Luz','Malik Reed','Nico Serra','Mauro Rosa','Zeke Hayes','Emil Novak','Jun Hattori','Tomas Silva'].map((name,i)=>({name,style:styles[i%styles.length],rating:38+i*3}))}
@@ -251,7 +251,7 @@ function randomName14(){
 $('fighter').value=pick('Adrian Mateo Max Curtis Tomas Kaito Jalen Dante Niko Zeke Ellis Jay Sasha Riley Quinn Leon Marco Dae Kai Jules Alex Cass Finn'.split(' '))+' '+pick('Ishida Rossi Volkov Lima Porter Bell Kim Navarro Park Mensah Khan Soto Cruz Costa Novak Brooks Vega Ren King Stone Lewis Walsh Silva'.split(' '))
 previewFace12()
 }
-function cost14(v){return 3+Math.max(0,Math.floor((v-35)/8))}
+function cost14(v){return 3+Number(v>=([75,90,67,62,58][game?.d]??90))+Number(game?.d===4&&v>=78)+Math.max(0,Math.floor((v-35)/8))}
 function rec14(g){let d=g.stage?(g.draws||0)-(g.ad14||0):g.draws||0;return (g.stage?g.w-g.aw:g.w)+'–'+(g.stage?g.l-g.al:g.l)+(d?'–'+d:'')}
 function count14(g){return g.aw+g.al+(g.ad14||0)}
 function limit14(g){return count14(g)>=5&&(count14(g)>=20||ovr12(g)>=70)}
@@ -452,7 +452,7 @@ return '<div class=grid>'+btn('My fighter · '+rec14(g),'go(3)')+btn('Ringside �
 }
 function after14(g,x,w,stop,inj){
 afterSocial15(g,w,stop);let kd=totals(x.rows)[1][0],ko=w<0&&/KO/.test(stop),con=(ko||kd)&&Math.random()<(ko?.65:.28),major=inj?.level===2
-let drain=1+kd*.32+Number(ko)*.7+Number(con)*.6+Number(major)*.65+(g.ped14?.5:0)
+let drain=1+Math.max(0,(x.entryFatigueL??g.life.stress)-55)*.001*pressureL[g.d]+kd*.32+Number(ko)*.7+Number(con)*.6+Number(major)*.65+(g.ped14?.5:0)
 g.miles14=Math.min(60,g.miles14+Math.min(2.15,drain+(x.parts18?.[0]?.[2]||0)/300+(ground(g.a)?kd*.03:x.health[0][0]/700)-(g.fc18?.camp?.staff?.includes(6)?.09:0)));g.retired14=age17(g)>=56||g.miles14>=60
 g.wear14=[kd?kd+' knockdowns taken':'',ko?'KO/TKO loss':'',con?'Concussion':'',major?'Major injury':'',g.ped14?'PED penalty':''].filter(Boolean).join(' · ')||'Routine wear'
 if(con){g.rest=Math.max(g.rest,6);g.inj13.unshift({name:'Concussion',weeks:6,week:g.week,end:g.week+6,fatigue:inj?.fatigue??g.life.stress,chance:ko?65:28})}
@@ -613,7 +613,7 @@ return Math.min(100,Math.round(.42*s+.2*t+.28*a+.1*g.skills.reduce((x,y)=>x+y.va
 }
 function title12(){
 mode12='title';apply12();clearTimeout(timer);playing=false;closeMenu();paint(game?.look||0);head12()
-$('app').innerHTML='<div class="cover12 cover15"><small>CAREER SIMULATOR &nbsp; / &nbsp; 1.8</small><div class=cage12></div><div class=badge15>FC<br>18</div><h1>FULL<br><b>COMBAT</b></h1><div class=player12>'+esc(profile11?'Signed in · '+profile11:'Guest · This browser')+'</div></div><div class=eyebrow12>Choose a mode</div><button class="tile12 start12" onclick="enter12()"><small>01 &nbsp; / &nbsp; '+(game?'CONTINUE':'PLAY')+'</small><h2>MMA Career Mode <span>↗</span></h2>'+(game?esc(game.n)+' · '+rec14(game):'Start your amateur career')+'</button><button class=tile12 disabled><small>02 &nbsp; / &nbsp; 🔒 LOCKED</small><h2>Promoter Mode</h2>In development</button><div class=grid>'+btn('Careers · 5 slots','slots()')+btn('Settings','settings12()')+'</div>'+(profile11?btn('Account · '+esc(profile11),'accounts11()'):'<div class=grid>'+btn('Google login',"accounts11()",true)+btn('Local profiles',"accounts11('local')")+'</div>')+btn('Open playbook','guide(0)')
+$('app').innerHTML='<div class="cover12 cover15"><small>CAREER SIMULATOR &nbsp; / &nbsp; 1.9 · LIFE OUTSIDE THE CAGE</small><div class=cage12></div><div class=badge15>FC<br>19</div><h1>FULL<br><b>COMBAT</b></h1><div class=player12>'+esc(profile11?'Signed in · '+profile11:'Guest · This browser')+'</div></div><div class=eyebrow12>Choose a mode</div><button class="tile12 start12" onclick="enter12()"><small>01 &nbsp; / &nbsp; '+(game?'CONTINUE':'PLAY')+'</small><h2>MMA Career Mode <span>↗</span></h2>'+(game?esc(game.n)+' · '+rec14(game):'Start your amateur career')+'</button><button class=tile12 disabled><small>02 &nbsp; / &nbsp; 🔒 LOCKED</small><h2>Promoter Mode</h2>In development</button><div class=grid>'+btn('Careers · 5 slots','slots()')+btn('Settings','settings12()')+'</div>'+(profile11?btn('Account · '+esc(profile11),'accounts11()'):'<div class=grid>'+btn('Google login',"accounts11()",true)+btn('Local profiles',"accounts11('local')")+'</div>')+btn('Open playbook','guide(0)')
 scrollTo(0,0)
 }
 function enter12(){unpack17(game);mode12='career';tab=0;draw()}
@@ -672,7 +672,7 @@ const minus12=['Sluggish start','Late slowdown','Debut nerves','Less technical X
 function random12(d){
 let order=perks.map((_,i)=>i)
 function take(n){return Array.from({length:n},()=>order.splice(rand(order.length),1)[0])}
-let p=take(d===3?1:d===1?3:1+rand(3));if(p.includes(2))order=order.filter(i=>i!==1);let m=take(d===3?3:d===1?0:rand(d===2?4:3))
+let p=take(d>=3?1:d===1?3:1+rand(3));if(p.includes(2))order=order.filter(i=>i!==1);let m=take(d>=3?3:d===1?0:rand(d===2?4:3))
 return {plus:p.map(i=>perks[i]),minus:m.map(i=>flaws[i])}
 }
 function draftKey12(){return 'draft12-'+key}
@@ -692,7 +692,7 @@ keep12();genes12()
 }
 function genes12(){
 let easy=$('level').selectedIndex===1
-$('genes').innerHTML=($('level').selectedIndex===3?'<article class=legend17><small>Legend difficulty</small><h2>No easy rounds</h2>One perk and three flaws. Lower potential, quicker counters, more fatigue. Opponents read repeated calls.</article>':'')+'<article><div class=row><b>Genetic potential</b><small>◉ '+balance12()+'</small></div>'+stats.map((s,i)=>'<div class=line12>'+s+(easy?'<input type=number min=1 max=100 value="'+draft.attr[i]+'" onchange="draft.attr['+i+']=Math.min(100,Math.max(1,Math.round(+this.value)));keep12();genes12()">':'<b>'+draft.attr[i]+' / '+draft.ceil[i]+'</b>')+'</div>').join('')+node('Reroll genetics · 40 coins','Replaces stats and potential only','reroll12(1)',balance12()<40||easy)+'</article><article><h2>Traits</h2>'+[perks,flaws].map((pool,k)=>pool.map((s,i)=>{
+$('genes').innerHTML=($('level').selectedIndex===4?'<article class=legend17><small>Extreme difficulty</small><h2>Life outside the cage</h2>An unforgiving simulation of professional combat sports. Talent alone will not save you. Every decision matters, every opponent is dangerous, and greatness is never guaranteed.<p>One perk, three flaws. Strong reads, tighter budgets, demanding title defenses. Earn the Extreme GOAT distinction.</p></article>':$('level').selectedIndex===3?'<article class=legend17><small>Legend difficulty</small><h2>No easy rounds</h2>One perk and three flaws. Lower potential, quicker counters, more fatigue. Opponents read repeated calls.</article>':'')+'<article><div class=row><b>Genetic potential</b><small>◉ '+balance12()+'</small></div>'+stats.map((s,i)=>'<div class=line12>'+s+(easy?'<input type=number min=1 max=100 value="'+draft.attr[i]+'" onchange="draft.attr['+i+']=Math.min(100,Math.max(1,Math.round(+this.value)));keep12();genes12()">':'<b>'+draft.attr[i]+' / '+draft.ceil[i]+'</b>')+'</div>').join('')+node('Reroll genetics · 40 coins','Replaces stats and potential only','reroll12(1)',balance12()<40||easy)+'</article><article><h2>Traits</h2>'+[perks,flaws].map((pool,k)=>pool.map((s,i)=>{
 let checked=draft[k?'minus':'plus'].includes(s)
 return !checked&&!easy?'':'<div class="trait12 t'+k+'">'+(easy?'<input type=checkbox '+(checked?'checked':'')+' onchange="flip12('+k+','+i+',this.checked)">':'')+(k?'− ':'+ ')+s+'<small>'+(k?minus12:plus12)[i]+'</small></div>'
 }).join('')).join('')+node('Reroll traits · 25 coins','Replaces perks and drawbacks only','reroll12(0)',balance12()<25||easy)+(easy?'<p>Casual mode lets you edit stats and traits directly.</p>':'')+'</article>'
@@ -727,7 +727,7 @@ if(!g.social.ready13){g.social.ready13=true;if(g.social.posts.some(p=>p.poll&&p.
 postFeed(g,x.right.name,'Everyone keeps asking about the favorite. Give me one round to change your mind.',x.right.uid)
 let p=postFeed(g,c.league,'Next stop, '+c.city+'. Who are you picking?',0,false,[x.left.uid,x.right.uid]);p.poll=[x.left.name,x.right.name];p.tally=[32+rand(50),30+rand(40)];p.city=c.city;comment16(g,p,'poll')}}
 }
-function risk13(v){return Math.max(1,Math.round(4+46*(v/100)**2)-(game?.bio?3*mod12(game,16):0))}
+function risk13(v){return Math.max(1,Math.round(4+(46+(pressureL[game?.d]||0))*(v/100)**2)-(game?.bio?3*mod12(game,16):0))}
 function injury13(g,fatigue,x){
 let damage=Math.max(...x.health[0]),zone=x.health[0].indexOf(damage),chance=Math.min(75,risk13(fatigue)+Math.floor(damage/5))
 if(Math.random()*100>=chance)return
@@ -780,7 +780,7 @@ function fighter13(id){
 let g=game,x=all9(g).find(o=>o.f.uid===id)
 if(!x)return
 let f=x.f
-sheet13('<div class=prof13>'+face13(f.name)+'<h2>'+esc(f.name)+'</h2><small>'+org(x.k)+'</small><p>'+f.w+'–'+f.l+' · '+f.style+' · '+f.rating+' OVR</p>'+btn(g.world.watch.includes(id)?'✓ Following · Unfollow':'+ Follow fighter','star13('+id+')',!g.world.watch.includes(id))+'</div>'+scout(f)+'<h3>Recent activity</h3>'+g.social.posts.filter(p=>p.uid===id||p.ids.includes(id)).slice(0,4).map(p=>'<article>'+esc(p.body)+'</article>').join('')+g.world.events.flatMap(e=>e.results.filter(r=>r.ids.includes(id)).map(r=>'<p>W'+e.at+' · '+esc(r.text)+'</p>')).slice(0,4).join(''))
+sheet13('<div class=prof13>'+face13(f.name)+'<h2>'+esc(f.name)+'</h2><small>'+org(x.k)+'</small><p>'+f.w+'–'+f.l+' · '+f.style+' · '+f.rating+' OVR</p>'+btn(g.world.watch.includes(id)?'✓ Following · Unfollow':'+ Follow fighter','star13('+id+')',!g.world.watch.includes(id))+'</div>'+about19(g,f)+scout(f)+'<h3>Recent activity</h3>'+g.social.posts.filter(p=>p.uid===id||p.ids.includes(id)).slice(0,4).map(p=>'<article>'+esc(p.body)+'</article>').join('')+g.world.events.flatMap(e=>e.results.filter(r=>r.ids.includes(id)).map(r=>'<p>W'+e.at+' · '+esc(r.text)+'</p>')).slice(0,4).join(''))
 }
 function person13(id){
 let p=game.social.posts.find(v=>v.id===id)
@@ -852,11 +852,11 @@ function results13(g,list,byPlace=false){
 return list.length?list.slice(0,40).map(({f,k,i},j)=>rankRow13(g,f.uid?f:null,byPlace?j+1:i,k)).join(''):'<p>No fighters here. Tap a name in Rankings to follow them.</p>'
 }
 function winners13(g){return g.ind.awards.map(a=>'<article><small>Season '+a.year+'</small>'+a.prizes.map(([n,v])=>'<p>'+n+'<br><b>'+esc(v)+'</b></p>').join('')+'</article>').join('')}
-function history13(k){sheet13('<h2>'+org(k)+'</h2>'+game.world.boards[k].line.map(x=>'<article>W'+x.at+' · '+esc(x.name)+'</article>').join(''))}
+function history13(k){sheet13('<h2>'+org(k)+'</h2>'+game.world.boards[k].line.map(x=>'<article>W'+x.at+' · '+esc(x.name)+' • '+(x.d19||0)+' tracked defenses</article>').join(''))}
 function drawer13(g){
 let h=btn('Main menu','title12()')
 if(g?.retired14&&g.phase==='home'){h+=btn('Career recap','go(0)')+btn('Accomplishments','go(13)')+btn('My fighter','go(3)')+btn('Fight history','go(5)')}else if(g?.phase==='home'){
-for(let [name,ids] of [['Fighter',[0,1,8,12,10,3]],['Competition',[14,2,6,5,13,11]],['Community',[9,4,7]]])h+='<small>'+name+'</small><div class=grid>'+ids.map(i=>btn(pages[i],'go('+i+')',tab===i)).join('')+'</div>'
+for(let [name,ids] of [['Fighter',[0,1,8,12,10,15,3]],['Competition',[14,2,6,5,13,11]],['Community',[9,4,7]]])h+='<small>'+name+'</small><div class=grid>'+ids.map(i=>btn(pages[i],'go('+i+')',tab===i)).join('')+'</div>'
 h+=btn('Health & recovery','rest12()')
 }else h+=btn(g?'Resume event':'Back','closeMenu()')
 return h+'<small>Game</small><div class=grid>'+btn('Settings','settings12()')+btn('Guide','closeMenu();guide(0)')+btn('Account','accounts11()')+btn('Save slots','closeMenu();slots();scrollTo(0,0)')+'</div>'+btn('Check for updates','updates(true)')
@@ -1091,7 +1091,7 @@ const stats=['Speed','Power','Cardio','Fight IQ','Composure','Durability']
 const perks=['Fast starter','Finisher','Second wind','Quick learner','Deep tank','Crowd favorite','Workhorse','Analyst','Cool head','Steady hands'], flaws=['Slow starter','Fades late','Nerves','Late bloomer','Small tank','Camera shy','Burnout','Poor preparation','Restless','Stage fright']
 const rand=n=>Math.floor(Math.random()*n)
 function genetics(d){
-return {...random12(d),attr:stats.map(()=>d===3?44+rand(23):d===1?80:48+rand(33)),ceil:stats.map(()=>d===3?70+rand(18):d===1?100:80+rand(21))}
+return {...random12(d),attr:stats.map(()=>d>=3?44+rand(23):d===1?80:48+rand(33)),ceil:stats.map(()=>d>=3?70+rand(18):d===1?100:80+rand(21))}
 }
 let draft
 function traits(x){return '<details open><summary>Traits</summary>'+[x.plus,x.minus].map((a,k)=>a.map(t=>'<div class="trait12 t'+k+'">'+esc(t)+'<small>'+esc((k?minus12:plus12)[(k?flaws:perks).indexOf(t)]||'')+'</small></div>').join('')).join('')+'</details>'}
@@ -1151,7 +1151,7 @@ function switch10(i){
 let g=game,l=g.life,c=fee10(i),v=gyms[i]
 if(l.gym===i||c>Math.max(g.cash,0))return
 if(!confirm('Move to '+(i===HOME10?g.bio.homeGym:v.v)+' for $'+c+' and $'+v.fee+'/week? Team bond resets. Used sessions still count.'))return
-note8(g,'Gym change',-c);l.gym=i;l.club=0;g.coach14=0;draw()
+if(l.club>=75&&l.gym!==HOME10)arc19(g,0,'Leaving home',g.n+' leaves '+gyms[l.gym].v+' for '+gyms[i].v,g.week,true);note8(g,'Gym change',-c);l.gym=i;l.club=0;g.coach14=0;draw()
 }
 function directory10(g){
 let l=g.life,v=gyms[l.gym]
@@ -1220,7 +1220,8 @@ g.life??={day:0,job:1,gym:0,rep:clamp8(28+g.respect*.3),buzz:clamp8(8+Math.sqrt(
 g.elite??=styles.map(()=>[false,false,false])
 }
 function trend8(g,reason,rep,hype){
-let l=g.life,b=l.buzz,r=l.rep;l.buzz=clamp8(b+hype);l.rep=clamp8(r+rep)
+let l=g.life,b=l.buzz,r=l.rep;
+ if(rep>0&&g.d>=2){l.repCarryL=(l.repCarryL||0)+rep*(g.d-1);rep-=Math.floor(l.repCarryL/20);l.repCarryL%=20}l.buzz=clamp8(b+hype);l.rep=clamp8(r+rep)
 l.story.unshift({reason,week:g.week,rep:l.rep-r,buzz:l.buzz-b});l.story.length=Math.min(16,l.story.length)
 }
 const signed8=v=>v>0?'+'+v:String(v)
@@ -1229,11 +1230,11 @@ function pass8(g,days,act='normal'){
 let l=g.life;l.day+=days
 while(l.day>=7){
 l.day-=7;g.week++;if(g.bio)yearly18(g);l.used10=0;g.rest=Math.max(0,(g.rest||0)-1);l.weeks++;week15(g);onWeek17(g)
-let job=jobs[l.job],gym=gyms[l.gym],paid=act==='rest'?Math.round(job[1]*.5):job[1],fee=275+gym.fee
+let job=jobs[l.job],gym=gyms[l.gym],paid=act==='rest'?Math.round(job[1]*.5):job[1],fee=billsL(g)
 if(act==='rest'&&g.fc18)g.fc18.rehab++;let bonus=act==='work'&&l.job?140:0
 note8(g,job[0]+' $'+(paid+bonus)+' / costs $'+fee,paid+bonus-fee)
-l.stress=clamp8(l.stress+(g.d===3&&act!=='rest'?3:0)+job[2]+(act==='rest'?-28-4*mod12(g,17):act==='work'&&l.job?10:act==='media'?6:-2))
-if(act==='media'){g.fans+=20;trend8(g,'Media appearance',1,5)}
+l.stress=clamp8(l.stress+(act!=='rest'?[1,0,2,3,4][g.d]:0)+job[2]+(act==='rest'?-28-4*mod12(g,17):act==='work'&&l.job?10:act==='media'?6:-2))
+weeklyL(g,act,paid+bonus);if(act==='media'){g.fans+=20;trend8(g,'Media appearance',1,5)}
 if(l.deal){
 let d=l.deal
 if(act==='media'||g.social.boost===g.week-1){d.done=true}
@@ -1274,7 +1275,7 @@ return '<h2>Public image</h2>'+repCard15(g)+meter8(g)+'<p>Reputation reflects ca
 }
 function life8(g){
 let l=g.life,j=jobs[l.job],a=gyms[l.gym],d=l.deal
-return '<h2>'+date8(g)+'</h2>'+meter8(g)+event8(g)+'<article><small>Projected weekly balance</small><h2>$'+g.cash.toLocaleString()+' · '+signed8(j[1]-275-a.fee)+'/wk</h2><p>$200 housing · $75 food · $'+a.fee+' gym</p><label>Employment<select onchange="game.life.job=+this.value;draw()">'+jobs.map(([s,v,f],i)=>'<option value="'+i+'" '+(i===l.job?'selected':'')+'>'+s+' · $'+v+' / '+signed8(f-2)+' fatigue</option>').join('')+'</select></label><small>Weekly pay / normal fatigue change</small></article><p>Fight window in '+Math.max(0,42-l.weeks*7-l.day)+' days. Accept early to fast-forward the balance. Waiting longer can change available opponents.</p><div class=grid>'+btn('Next day','skip8(1)')+btn('Normal week','skip8(7)')+btn('Rest · ½ pay',"skip8(7,'rest')")+btn('Media week',"skip8(7,'media')")+(l.job?btn('Overtime +$140',"skip8(7,'work')"):'')+btn('To fight window','skip8(Math.max(0,42-game.life.weeks*7-game.life.day))')+'</div>'+btn('My gym · '+esc(label10(g)),'go(12)')+'<h2>Sponsorship</h2><p>One media week or Ringside post every four weeks for 12 weeks. Missing a cycle costs reputation and that payout.</p>'+(d?'<article>'+sponsors[d.i]+' · $'+d.rate+' per cycle<p>'+d.left+' weeks left · '+(d.done?'Covered':((d.left-1)%4+1)+' weeks to deliver')+'</p></article>':sponsors.map((s,i)=>node(s+' · $'+175*(i+1)**2,'Sign · '+(20+i*15)+' rep / '+(5+i*20)+' hype','sign8('+i+')',l.rep<20+i*15||l.buzz<5+i*20)).join(''))+'<details><summary>Account history</summary>'+l.ledger.map(x=>'<p>'+esc(x)+'</p>').join('')+'</details>'
+return '<h2>'+date8(g)+'</h2>'+meter8(g)+event8(g)+'<article><small>Projected weekly balance</small><h2>$'+g.cash.toLocaleString()+' · '+signed8(j[1]-billsL(g))+'/wk</h2><p>$'+billsL(g)+' weekly costs · See Life for details</p><label>Employment<select onchange="game.life.job=+this.value;draw()">'+jobs.map(([s,v,f],i)=>'<option value="'+i+'" '+(i===l.job?'selected':'')+'>'+s+' · $'+v+' / '+signed8(f-2)+' fatigue</option>').join('')+'</select></label><small>Weekly pay / normal fatigue change</small></article><p>Fight window in '+Math.max(0,42-l.weeks*7-l.day)+' days. Accept early to fast-forward the balance. Waiting longer can change available opponents.</p><div class=grid>'+btn('Next day','skip8(1)')+btn('Normal week','skip8(7)')+btn('Rest · ½ pay',"skip8(7,'rest')")+btn('Media week',"skip8(7,'media')")+(l.job?btn('Overtime +$140',"skip8(7,'work')"):'')+btn('To fight window','skip8(Math.max(0,42-game.life.weeks*7-game.life.day))')+'</div>'+btn('My gym · '+esc(label10(g)),'go(12)')+'<h2>Sponsorship</h2><p>One media week or Ringside post every four weeks for 12 weeks. Missing a cycle costs reputation and that payout.</p>'+(d?'<article>'+sponsors[d.i]+' · $'+d.rate+' per cycle<p>'+d.left+' weeks left · '+(d.done?'Covered':((d.left-1)%4+1)+' weeks to deliver')+'</p></article>':sponsors.map((s,i)=>node(s+' · $'+175*(i+1)**2,'Sign · '+(20+i*15)+' rep / '+(5+i*20)+' hype','sign8('+i+')',l.rep<20+i*15||l.buzz<5+i*20)).join(''))+'<details><summary>Account history</summary>'+l.ledger.map(x=>'<p>'+esc(x)+'</p>').join('')+'</details>'
 }
 let view8=0,round8=-1,crowdCtx,crowdOn=false
 async function toggleCrowd8(){
@@ -1357,7 +1358,7 @@ if(f)comment16(g,postFeed(g,f.name,'Camp is wrapping up. I hear '+g.n+' wants a 
 }
 for(let e of [...g.world.events].reverse())if(e.at>a.week){
 let t=e.results.find(y=>y.ids.some(z=>g.world.watch.includes(z)))||e.results[0]
-let bulletin=postFeed(g,'Fight Desk',e.city+' / '+e.league+' — '+t.text,0,false,t.ids);bulletin.week=e.at;comment16(g,bulletin,t.text.includes("belt")?"title":"arena")
+if(!t)continue;let bulletin=postFeed(g,'Fight Desk',e.city+' / '+e.league+' — '+t.text,0,false,t.ids);bulletin.week=e.at;comment16(g,bulletin,t.text.includes("belt")?"title":"arena")
 let fighter=roster(g,t.idx).find(f=>f?.uid===t.ids[0])
 if(fighter){let update=postFeed(g,fighter.name,line16(g,'winner')+' '+fighter.w+'–'+fighter.l+'.',fighter.uid);update.week=e.at;let other=roster(g,t.idx).find(f=>f?.uid===t.ids[1]);if(other)comment16(g,update,'rival',other.name);if(g.world.watch.includes(fighter.uid))comment16(g,update)}
 }
@@ -1475,8 +1476,8 @@ if(!res.ok)throw Error()
 let version=(await res.text()).match(/Career \/ (\d+\.\d+)/)
 if(!version)throw Error()
 let [major,minor]=version[1].split('.').map(Number)
-if(major>1||(major===1&&minor>8)){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
-if(manual)box.textContent=major===1&&minor===8?'Up to date · 1.8':'Site still serves '+version[1]
+if(major>1||(major===1&&minor>9)){$('warning').innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';box.innerHTML='<a style="color:#dbff56" href="'+esc(u.href)+'">Load v'+version[1]+' →</a>';return}
+if(manual)box.textContent=major===1&&minor===9?'Up to date · 1.9':'Site still serves '+version[1]
 }catch{if(manual)box.textContent='Update check unavailable. Your game still works.'}
 }
 
@@ -1562,54 +1563,15 @@ let b=g.world.boards[k],name=champ(g,k)
 if(b.line[0]?.name!==name)b.line.unshift({name,at})
 }
 
-function simulateCard(g,at){
-let w=g.world,c=schedule(g,at),results=[]
-for(let {idx,p,left,right} of c.bouts){
-let list=roster(g,idx),up=Math.random()<1/(1+Math.exp((left.rating-right.rating+2)/9)),winner=up?right:left,loser=up?left:right
-winner.w++;loser.l++;winner.streak=(winner.streak||0)+1;loser.streak=0
-let how=pick(['Decision','Decision','TKO','KO','Submission']),title=!p
-honors(g,winner.name,how,tier17(idx),title,winner.rating+5<=loser.rating)
-tape18(winner,1,how);tape18(loser,-1,how);if(up)[list[p],list[p+1]]=[right,left]
-if(title)reign(g,idx,at)
-for(let f of [winner,loser]){
-let change=f.scout03.age<26&&rand(3)===0?1:f.scout03.age>34&&rand(3)===0?-1:0
-f.rating=Math.max(35,Math.min(99,f.rating+change))
-f.scout03.attr=f.scout03.attr.map(v=>Math.min(99,Math.max(1,v+change)))
-}
-results.push({idx,ids:[winner.uid,loser.uid],text:winner.name+(title?(up?' takes the belt from ':' defends against '):' beats ')+loser.name+' · '+how+(winner.streak>=3?' · '+winner.streak+' straight':'')})
-}
-if(g.social)eventPosts17(g,c,results);w.events.unshift({at,city:c.city,league:c.league,results});w.events.length=Math.min(w.events.length,40)
-if(at%52===0)awards9(g,at)
-if((at-w.start)%52===0){
-w.boards.forEach((b,k)=>{
-let a=roster(g,k)
-for(let i=a.length-1;i>=0;i--){
-let f=a[i];if(!f)continue
-let age=++f.scout03.age
-if(age>=41||age>=36&&rand(4)===0){
-a.splice(i,1);let rookie=recruit(g,k,18,true);a.push(rookie)
-w.retired.unshift({at,text:f.name+' ('+f.w+'–'+f.l+') retires at '+age+'. '+rookie.name+' joins '+org(k)+'.'})
-if(k===active(g))g.rank=a.indexOf(null)
-if(i===0){
-if(!a[0]){[a[0],a[1]]=[a[1],a[0]];g.rank=1}
-reign(g,k,at)
-}
-}
-}
-})
-w.retired.length=Math.min(w.retired.length,50)
-}
-}
-function syncWorld(g){if(g.fc18?.camp)return
-worldInit(g)
+function syncWorld(g,force=false){worldInit(g);start19(g);if(g.fc18?.camp&&!force)return
 let w=g.world
 if(active(g)>=0&&w.time===g.week)reign(g,active(g),w.time)
 while(w.time<g.week){
 w.time++
 if(active(g)>=0)reign(g,active(g),w.time)
-simulateCard(g,w.time)
+card19(g,w.time)
 }
-if(w.events.length)g.news=w.events.slice(0,8).map(e=>e.city+' · '+e.results[0].text)
+if(w.events.length)g.news=w.events.slice(0,8).map(e=>e.city+' · '+(e.results[0]?.text||"Card postponed"))
 }
 function follow(id){
 let a=game.world.watch,j=a.indexOf(id),pos=scrollY
@@ -1719,7 +1681,7 @@ h+='<div class=row><h2>Fight packs</h2><b>'+g.kit.coins+' coins</b></div><p>Bann
 if(storeTab===2)return h+identity(g)+'<label>Nickname<input id=alias9 maxlength=22 value="'+esc(b.alias)+'"></label>'+btn('Save nickname',"game.brand.alias=document.getElementById('alias9').value.trim().replace(/[<>]/g,'');draw()")+btn('Download story card ↓','export9()',true)
 return h+packs.map((p,i)=>'<article><div class=row><b>'+p[0]+'</b><small>'+p[1]+'</small></div>'+identity(g,i)+(b.skin===i?btn('Equipped · My card →','storeTab=2;draw()'):b.items.includes(i)?btn('Equip','style9('+i+')'):preview===i?btn('Confirm · '+p[3]+' coins','style9('+i+')',true)+btn('Cancel','preview=-1;redraw()'):node('Unlock · '+p[3]+' coins',g.kit.coins<p[3]?'Need '+(p[3]-g.kit.coins)+' more':'Preview above','preview='+i+';redraw()',g.kit.coins<p[3]))+'</article>').join('')
 }
-function personality(f){return ['Showman','Technician','Respectful','Trash talker','Quiet','Joker'][((f.uid||0)+f.name.length)%6]}
+function personality(f){if(f.c19)return ['Respectful','Showman','Quiet','Trash talker','Technician','Showman','Joker','Respectful'][f.c19.p];return ['Showman','Technician','Respectful','Trash talker','Quiet','Joker'][((f.uid||0)+f.name.length)%6]}
 function all9(g){
 return g.world.boards.flatMap((b,k)=>roster(g,k).map((f,i)=>({k,i,f:f||{name:g.n,w:g.w-g.aw,l:g.l-g.al,rating:g.skills.find(t=>t.s===g.a).value,streak:g.ind.run,style:g.a}})))
 }
@@ -1749,7 +1711,7 @@ return '<h2>Choose a contract</h2><p>Hype and reputation set your offers. Renego
 }
 function pay9(g,win){
 if(!g.stage)return 0
-let d=g.ind.deal||terms9(g,2);g.ind.deal=d;d.left=Math.max(0,d.left-1)
+let d=g.ind.deal||terms9(g,2);g.ind.deal=d;d.left=Math.max(0,d.left-1);if(d.extend&&win&&(!g.rank||!g.target)){d.left++;delete d.extend}
 return (d.show+(win?d.bonus:0))*(!g.rank||!g.target?2:1)+Math.floor(g.fans/10)
 }
 
@@ -1773,7 +1735,7 @@ const manual11=[
 ['Career health','Check My fighter for longevity. Expect 30 to 60 fights. Knockdowns, serious injuries and failed tests have consequences. Recovery services remove fatigue, never a medical hold.',3],
 ['Representation','Use Team & work to hire a publicist for offers or a purse agent to increase pro pay. Jobs vary in weekly fatigue. The home screen shows new invitations.',10],
 ['Menu & settings','MMA Career resumes your selected slot. Careers opens the other four. Settings changes text, motion, coaching and the default fight mode. Promoter Mode is in development.',0],
-['Coins & creation','Normal, Hard and Legend rolls cost 25 coins for traits or 40 for genetics. Casual is freely editable. Drafts hold their rolls until you sign. Coins are shared by your careers. Cash belongs to one fighter.',7],
+['Coins & creation','Normal, Hard, Legend and Extreme rolls cost 25 coins for traits or 40 for genetics. Casual is freely editable. Drafts hold their rolls until you sign. Coins are shared by your careers. Cash belongs to one fighter.',7],
 ['Recovery','Tap Rest & recovery on Home to reduce fatigue or clear a medical hold. Rest weeks include bills and half pay. Your OVR is an estimate based on skills, styles and physical and mental ratings.',0],
 ['Skill wheel','Pick a style. Tap the dots from the center out. Arrows change branches. Tap Find to search by technique or position. Learned calls appear in Interactive and paused Live, and can trigger in simulations. Development holds your ranks, advanced skills and perks. No camp sessions needed.',8],
 ['Injuries','The recovery bar on Home shows your fatigue-based chance at booking. Damage adds up to 20 points after the fight. A new injury can extend the medical hold. Review history in Profile or Recovery. Rest weeks cost bills and pay half wages.',3],
@@ -1979,6 +1941,11 @@ q=pool[n%pool.length]
 }
 if(!post&&g.mic===1&&g.tone!==1&&n%2)q=['If the judges are watching closely, what will they see?','Two athletes who belong here.','I’m calling a finish.','Who controls the pace.','Hopefully they brought glasses.']
 if(post&&!g.promise04&&g.rival)q=['Is the rivalry settled now?','We’re even as far as I’m concerned.','I’d do it again tomorrow.','I learned something both times.','We should probably split the gate.']
+let f=g.roster[g.target],t=start19(g).ties[f?.uid]
+if(!post&&!g.mic&&t&&(t.n||t.mate)){
+ let prompt=t.mate?'You shared a gym with '+name+'. Does that change things?':name+' has faced you '+t.n+' time(s). What changes tonight?'
+ return {q:[prompt,'We both know what the other brings.','I know exactly where the holes are.','We changed the entries in camp.','I stopped sharing my film.','We’ll see tonight.','They wanted this matchup.'],name,post}
+}
 return {q:freshQ11(g,q,name,post),name,post}
 }
 function interview(g){
@@ -1992,7 +1959,7 @@ if(g.phase==='interview'){g.phase='home';tab=0;draw()}else{g.phase='bout';g.ener
 function answer(i,own){
 let g=game,{q,name,post}=question(g),x=g.feuds.find(v=>v.name===name)
 if(!x){x={name,heat:0};g.feuds.push(x)}
-let replyText=own||q[i+1],fans=[10,45,15,35,4,38][i]*(g.stage+1),rep=[6,-2,3,1,2,2][i]
+tie19(g,g.roster.find(f=>f?.name===name),i===1?-1:i===0?1:0);let replyText=own||q[i+1],fans=[10,45,15,35,4,38][i]*(g.stage+1),rep=[6,-2,3,1,2,2][i]
 reaction15(g,i,post?'Post-fight interview':'Press answer');trend8(g,post?'Post-fight interview':'Media day',rep,[1,6,2,4,0,5][i]);x.heat=Math.max(0,x.heat+[-8,20,0,2,-2,1][i]);g.heat=x.heat;g.respect+=rep;g.fans+=fans
 if(i<4)g.reaction=pick([['Respect goes both ways.','I’ll shake hands after.'],['Keep that same energy tonight.','You’ve been rehearsing that one.'],['We watched the tape too.','I’ve changed since that footage.'],['Save one for the ride home.','Okay, that was pretty good.']][i])
 let quote15=postFeed(g,'Fight Desk',g.n+' on '+name+' — “'+replyText+'”',0,true)
@@ -2006,7 +1973,7 @@ g.reaction=({Quiet:['I’ll answer on fight night.','I heard you.'],Joker:['They
 if(!post&&i<4){g.reaction=pick([g.reaction,...[['Fair enough. I feel the same.','I appreciate that.'],['Keep a clip of that answer.','That is a lot to promise.'],['I watched the same footage.','Let’s see who adapts.'],['You’re funnier online.','I almost laughed.']][i]])}
 if(i===4)g.reaction=pick(['I can respect that.','No more questions then?','Quiet until the bell.'])
 if(i===5)g.reaction=pick(['They came to see both of us.','Listen to that crowd.','Let’s give them their money’s worth.'])
-if(!post)g.reaction=response16(g,i,name)
+if(!post){let s=g.roster[g.target]?.c19;g.reaction=s&&g.mic===0?mic19(g,g.roster[g.target]):response16(g,i,name)}
 if(!own&&g.mic===1&&i===1&&!post)g.promise04=true
 g.tone=i
 if(!post)quote15.replies.push([name,g.reaction]);if(post||++g.mic===3)skipPress();else draw()
@@ -2023,7 +1990,7 @@ $('app').innerHTML=`<div class=form12><div class=row><button class=mini9 onclick
 <details><summary>Personal details · height, weight and reach</summary><label>Walk-around weight in lb<input type=number id=weight14 min=90 max=450 placeholder="Default to division limit"></label><label>Nationality<input id=nation value=USA maxlength=32></label><div class=row><label style="min-width:0">Height cm<input id=cm type=number value=183></label><label style="min-width:0">Reach cm<input id=reach type=number value=185></label></div></details>
 ${select("division","Division",["Welterweight","Lightweight","Middleweight","Heavyweight","Light heavyweight","Featherweight","Bantamweight","Flyweight"])}${select("origin","Background",["Track athlete · more stamina","Gym regular · extra XP","Local celebrity · more fans"])}
 ${select('mainStyle','Primary style',styles)}${select('second','Secondary style',['Specialist',...styles])}
-</div><div class=page12>${select('level','Difficulty',['Normal','Casual','Hard','Legend'])}
+</div><div class=page12>${select('level','Difficulty',['Normal','Casual','Hard','Legend','Extreme'])}
 <div id=genes></div>${select('world' ,'Universe',['Default','Randomized','Custom database'])}
 <label><input type=checkbox checked id=teach style="width:auto"> Show guided first career</label><button class="primary" onclick="start()">Sign amateur contract →</button>
 <details id="editor"><summary>Edit or share world database</summary><p>Choose Custom database above to use your changes. Copy this JSON to share it or paste another roster here. Use 2–50 fighters, listed from first opponent to champion. Ratings run from 1 to 100.</p><textarea spellcheck=false id="db"></textarea><button onclick="$('db').select()">Select all for copying</button></details></div><div id=next12></div></div>`
@@ -2045,7 +2012,7 @@ if(!valid(db.promotion)||!Array.isArray(db.fighters)||db.fighters.length<2||db.f
 }catch{return alert('Check promotion, fighter names, styles and integer ratings in your JSON.')}
 let a=$('mainStyle').value,b=$('second').value,n=$('fighter').value.trim(),d=$('level').selectedIndex
 if(!n||a===b)return alert('Enter a name and choose different styles or Specialist.')
-let cap=()=>d===3?66+rand(20):d===1?100:(d===2?65:78)+Math.floor(Math.random()*(d===2?31:23))
+let cap=()=>d>=3?66+rand(20):d===1?100:(d===2?65:78)+Math.floor(Math.random()*(d===2?31:23))
 branch=-1;tab16=0;game={n,db,a,b,d,skills:styles.map(s=>({s,value:s===a?(b==='Specialist'?60:50):s===b?40:20,cap:cap(),cost:s===a?(b==='Specialist'?2:3):s===b?4:5})),w:0,l:0,xp:10,fans:0,respect:0,heat:0,history:[],phase:'camp'}
 init($('origin').selectedIndex,$('division').value);game.bio={...bio(),...draft,age,cm,reach,nation,weight14:$('weight14').value?Math.round(Math.max(90,Math.min(450,+$('weight14').value))):0};prepare9(game);setup8(game);game.life.job=$('job10').selectedIndex;game.life.gym=HOME10;game.life.used10=0;game.local10=$('world').selectedIndex!==2;set10(game);game.face12=lookValue12();db11.setItem(draftKey12(),'{}');let teach=$('teach').checked;tab=0;draw();if(teach)guide(0)
 }
@@ -2070,9 +2037,13 @@ else if(i===-1&&g.gas<36)g.gas+=12
 else if(i===-2&&g.film<12)g.film=Math.min(12,g.film+3+mod12(g,7))
 else if(i===-3&&g.cash>=500){g.cash-=500;g.xp+=8}
 else return
-g.life.stress=clamp8(g.life.stress+8-mod12(g,6)*2);g.life.used10++;g.slots--;let pos=scrollY,opened=[...document.querySelectorAll('details')].map(x=>x.open);draw();document.querySelectorAll('details').forEach((x,i)=>x.open=!!opened[i]);scrollTo(0,pos)
+if(g.life.gym!==HOME10&&g.stage&&g.life.used10===0){
+ let mates=g.roster.filter(f=>f?.uid&&stat19(g,f).gym===g.life.gym)
+ if(mates.length)tie19(g,mates[g.week%mates.length],1).mate=true
 }
-function book(i){if(!game.roster[i]||!matches(game).includes(i)||game.retired14||(!game.stage&&limit14(game))||game.phase!=='home')return;if(game.stage&&!game.ind.deal?.left)return alert('Choose a contract first.');if(game.rest)return alert("Complete recovery before booking.")
+g.life.stress=clamp8(g.life.stress+8+Math.floor(pressureL[g.d]/2)-mod12(g,6)*2);g.life.used10++;g.slots--;let pos=scrollY,opened=[...document.querySelectorAll('details')].map(x=>x.open);draw();document.querySelectorAll('details').forEach((x,i)=>x.open=!!opened[i]);scrollTo(0,pos)
+}
+function book(i){if(!game.roster[i]||!field19(game).includes(i)||game.retired14||(!game.stage&&limit14(game))||game.phase!=='home')return;if(game.stage&&!game.ind.deal?.left)return alert('Choose a contract first.');if(game.rest)return alert("Complete recovery before booking.")
 let g=game;if(g.life.stress>=60&&!confirm('High fatigue. Base injury risk is '+risk13(g.life.stress)+'% before fight damage. Accept anyway?'))return;g.offers17=null;tab=0;g.bookFatigue13=g.life.stress;g.promise04=false;g.verdict='';g.mic=0;g.heat=g.feuds.find(v=>v.name===g.roster[i].name)?.heat||0;g.target=i;g.rival=g.roster[i].name===g.last;book18(g,g.roster[i])
 }
 function media(i){
@@ -2188,7 +2159,7 @@ g.roster[g.rank]=f;g.rank=g.target;g.roster[g.rank]=null
 if(!g.rank&&win&&!g.belts.includes(league()))g.belts.push(league())
 
 }
-after14(g,x,w,stop,wound13);record18(g,f,x,w,stop);postFight17(g);g.film=g.gas=0;g.phase='result'
+x.entryFatigueL=fatigue13;after14(g,x,w,stop,wound13);result19(g,f,w,stop);record18(g,f,x,w,stop);postFight17(g);g.film=g.gas=0;g.phase='result'
 }
 function run(plan){
 let x=game.live,n=x.rows.length
@@ -2235,7 +2206,7 @@ async function restore(input,i){
 try{let s=await input.files[0].text(),a=JSON.parse(s,(k,v)=>{if(typeof v==='string'&&/[<>]/.test(v))throw Error();return v})
 if(a.social&&(!Array.isArray(a.social.posts)||a.social.posts.some(p=>!Number.isSafeInteger(p.id))))throw Error()
 if(a.brand&&(!Number.isInteger(a.brand.skin)||!packs[a.brand.skin]))throw Error()
-if(!a.bio||!Array.isArray(a.archive)||a.skills?.length!==8||!a.roster||!a.history||!['home','bout','press','result','interview'].includes(a.phase))throw Error()
+if(!a.bio||!Array.isArray(a.archive)||a.skills?.length!==8||!a.roster||!a.history||!['home','bout','press','result','interview','camp18','week19'].includes(a.phase))throw Error()
 db11.setItem('fc4-'+i,s);if(key==='fc4-'+i)game=a;slots()}catch{alert('Choose a valid career backup.')}}
 
 function round(plan){launch();game.live.mode=0;return run(plan)}
@@ -2244,28 +2215,28 @@ function reply(i){let g=game;g.fans+=[40,180,85][i]*(1+g.stage);g.respect+=[10,-
 function draw(){
 unpack17(game);if(game?.bio)init18(game);
 mode12='career';apply12();head12();let g=game;if(!g)return setup()
-prepare9(g);pressData(g);populate(g);syncWorld(g);setup8(g);refresh10(g);upgrade(g);init13(g);init14(g);init17(g);if(g.live&&[2,3].includes(g.live.mode)&&!g.live.break10)intent17(g,g.live);g.kit.coins=balance12();g.art12??=styles.map(()=>[false,false,false]);head12();paint(g.look);g.archive??=[];save()
+prepare9(g);pressData(g);populate(g);syncWorld(g);setup8(g);refresh10(g);upgrade(g);init13(g);init14(g);init17(g);if(g.live&&[2,3].includes(g.live.mode)&&!g.live.break10)intent17(g,g.live);g.kit.coins=balance12();g.art12??=styles.map(()=>[false,false,false]);head12();paint(g.look);g.archive??=[];lifeL(g);if(g.retired14){checkL(g);archive19(g,null,active(g),g.week)}save()
 let f=g.roster[g.target],title=g.rank?'#'+g.rank:'Champion'
 let h=g.phase==='home'?'':identity(g)+'<div class=row><small>'+date8(g)+'</small><small>'+(g.stage?'Pro · '+title:g.rank?g.rank+' wins to belt':'Amateur champ')+'</small></div>'
 if(g.phase==='home'){
-if(g.retired14&&tab===0){h=identity(g)+legacy14(g)+btn("Accomplishments","go(13)",true)}else{
+if(g.retired14&&tab===0){h=identity(g)+btn('Legacy & world archive','hall19()',true)+legacy19(g)+recapL(g)+btn('Personal history','go(15)')+legacy14(g)+btn("Accomplishments","go(13)",true)}else{
 if(tab&&![6,8,9].includes(tab))h='<div class=row><button style="width:auto" onclick="go(0)">‹ Home</button><small>'+pages[tab]+'</small></div>'
-if(tab===6||tab===9)h='';if(tab===10)h+=office14(g)+life8(g);if(tab===11)h+=rep8(g);if(tab===6)h+=board9(g);if(tab===7)h+=store9(g);if(tab===8)h=btn('Combination studio','editor18()')+skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
+if(tab===6||tab===9)h='';if(tab===15)h+=outsideL(g);if(tab===10)h+=btn('Life • Budget & people','go(15)')+office14(g)+life8(g);if(tab===11)h+=rep8(g);if(tab===6)h+=btn('World archive · Records & Hall of Fame','hall19()',true)+board9(g);if(tab===7)h+=store9(g);if(tab===8)h=btn('Combination studio','editor18()')+skillsPage(g);if(tab===9)h+=network(g);if(tab===4)h+=newsroom(g)
 if(!tab)h=(g.fc18.rebuild?'<p class=tip18>Rebuild • +4 XP after the skid. Look for a recovery matchup in Offers.</p>':'')+home17(g)
-if(tab===13)h+=honours17(g)
+if(tab===13)h+=btn('World records & career stories','hall19()')+honours17(g)
 if(tab===14)h+=fightList17(g)
  
-if(tab===1)h+=btn('Combination studio','editor18()')+team18(g)+camp10(g)+camp15(g)+coach14(g);if(tab===12)h+=coach14(g)+directory10(g)
+if(tab===1)h+=mentor19(g)+corner19(g)+btn('Combination studio','editor18()')+team18(g)+camp10(g)+camp15(g)+coach14(g);if(tab===12)h+=coach14(g)+directory10(g)
 if(tab===2)h+='<h2>'+esc(league())+'</h2>'+btn('All leagues →','go(6)')+ranks13(g,active(g))
 if(tab===5)h+=career(g)+'<h2>Fight history</h2>'+g.history.map((s,i)=>'<details><summary>'+esc(s)+'</summary>'+(g.archive[i]?report(g.archive[i])+'<p>'+esc(g.archive[i].med)+'</p>':g.bio.reports.find(z=>z.result===s)?.lines.map(esc).join('<br>')||'Only the result was recorded in this version.')+'</details>').join('')
-if(tab===3){h+='<article>Age '+age17(g)+' · Retirement at 56 or when longevity runs out.<p>'+esc(g.fc18.year||'No new birthday review yet.')+'</p></article>'+identity(g)+btn('Accomplishments · GOAT '+score17(g)+'%','go(13)',true)+btn(identity15(g.public15)+' · Reputation →','go(11)')+profile14(g)+known16(g)+medical13(g)+'<div class=two17>'+btn('Edit appearance','changeLook12()')+btn('Fitting room','tryOn17(game.brand.gear)')+'</div>'+'<article><b>'+ovr12(g)+' OVR</b><p>Primary 42% · Secondary 20% · Attributes 28% · All styles 10%. Learned skills add bonuses. A specialist uses the primary rating twice.</p></article>'+badges11(g)+btn('Export fighter card ↓','export9()')+summary03(g)
+if(tab===3){if(g.awards17.extremeGOAT)h+='<div class=notice17>★ EXTREME GOAT</div>';h+='<article>Age '+age17(g)+' · Retirement at 56 or when longevity runs out.<p>'+esc(g.fc18.year||'No new birthday review yet.')+'</p></article>'+identity(g)+btn('Accomplishments · GOAT '+score17(g)+'%','go(13)',true)+btn(identity15(g.public15)+' · Reputation →','go(11)')+profile14(g)+known16(g)+medical13(g)+'<div class=two17>'+btn('Edit appearance','changeLook12()')+btn('Fitting room','tryOn17(game.brand.gear)')+'</div>'+'<article><b>'+ovr12(g)+' OVR</b><p>Primary 42% · Secondary 20% · Attributes 28% · All styles 10%. Learned skills add bonuses. A specialist uses the primary rating twice.</p></article>'+badges11(g)+btn('Export fighter card ↓','export9()')+summary03(g)
 h+='<details><summary>Edit personal details</summary>'+identity10(g.bio,g.brand.alias)+'<label>Nationality<input id="homeCountry" maxlength="32" value="'+esc(g.bio.nation)+'"></label><label>Starting age<input readonly id="newAge" type=number value="'+g.bio.age+'"></label><label>Height in cm<input id="newHeight" type=number value="'+g.bio.cm+'"></label><label>Reach in cm<input id="newReach" type=number value="'+g.bio.reach+'"></label>'+btn('Save details','editBio()')+'</details>'
 h+='<h2>'+g.a+' / '+g.b+'</h2><p>'+['Track athlete · +12 stamina','Gym regular · +3 XP per fight','Local celebrity · +90 fans per fight'][g.bg]+'<br>Respect '+g.respect+' · Heat '+g.heat+'<br>Amateur '+g.aw+'–'+g.al+' · Pro '+(g.w-g.aw)+'–'+(g.l-g.al)+'</p><h2>Trophy room</h2>'+g.belts.map(s=>'<article>★ '+esc(s)+'</article>').join('')+'Pro title defenses · '+g.def+(g.retired14?btn('Back to career recap','go(0)'):btn('Retire this fighter','retire14()'))
 }
- }}else if(g.phase==='camp18'){h=camp18(g,f)}else if(['press','interview'].includes(g.phase)){h=(g.phase==='press'&&g.fc18.camp?odds18(g.fc18.camp.line):'')+interview(g)
-}else if(g.live){h='<div class=broadcast9 style="--ink:'+packs[g.brand.skin][4]+';--shade:'+packs[g.brand.skin][5]+'">'+esc(g.brand.alias||packs[g.brand.skin][0])+' / '+(g.live.max===5?'CHAMPIONSHIP':'FIGHT NIGHT')+'</div>'+arena(g,f)
+ }}else if(g.phase==='week19'){h=show19(g,f)}else if(g.phase==='camp18'){h=camp18(g,f)}else if(['press','interview'].includes(g.phase)){h='<p>'+esc((g.phase==='press'?g.fc18.camp?.context:g.archive[0]?.context19)||'')+'</p>'+(g.phase==='press'&&g.fc18.camp?odds18(g.fc18.camp.line):'')+interview(g)
+}else if(g.live){h='<div class=broadcast9 style="--ink:'+packs[g.brand.skin][4]+';--shade:'+packs[g.brand.skin][5]+'">'+esc(g.brand.alias||packs[g.brand.skin][0])+' / '+(g.live.max===5?'CHAMPIONSHIP':'FIGHT NIGHT')+'</div><small>'+esc(cornerStory19(g,f))+'</small>'+arena(g,f)
 }else if(g.phase==='result'&&g.archive[0]?.result===g.result){
-h=(g.archive[0].upset18?'<h2>UPSET • '+money18(g.archive[0].odds18)+'</h2>':'')+(g.archive[0].net18!=null?'<p>After team & travel • $'+g.archive[0].net18+'</p>':'')+recap8(g.archive[0])+won17(g)+rewards11(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +'+(g.archive[0].earned?.Coins??6)+' shop coins · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':g.retired14?'Career recap →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
+h='<p>Sunday medical • '+esc(g.archive[0].injury?.name||'No new injury')+' · '+g.rest+' weeks on hold</p>'+(g.archive[0].upset18?'<h2>UPSET • '+money18(g.archive[0].odds18)+'</h2>':'')+(g.archive[0].net18!=null?'<p>After team & travel • $'+g.archive[0].net18+'</p>':'')+recap8(g.archive[0])+won17(g)+rewards11(g.archive[0])+(g.verdict?'<article>'+esc(g.verdict)+'</article>':'')+'<h2>'+esc(g.result)+'</h2><p>Pay $'+g.pay+' · +'+(g.archive[0].earned?.Coins??6)+' shop coins · '+esc(g.archive[0].med)+'</p>'+btn(g.won?'Take the mic →':g.retired14?'Career recap →':'Return to camp →',g.won?"game.phase='interview';draw()":"game.phase='home';draw()",true)+report(g.archive[0])
 }else{
 let done=g.phase==='result'
 h+='<h2>'+(done?esc(g.result):'Round '+(g.rounds.length+1)+' vs '+esc(f.name))+'</h2>'
@@ -2277,6 +2248,10 @@ h+=btn('Simulate remaining rounds','while(game.phase===\'bout\')round(0)')
 g.rounds.forEach((x,i)=>h+='<article><small>Round '+(i+1)+'</small><br>'+esc(x.line)+'</article>')
 }
 
+if(g.phase==='home'&&tab===0&&!g.retired14){
+ let z=start19(g),a=z.arcs.find(x=>!x.end)
+ h+=btn(a?'Story • '+esc(a.title):'Fight World • Records & news','hall19()')
+}
 if(g.phase==='home'&&tab===0&&!g.retired14)h+='<div class=grid>'+btn('Guide · '+(g.read11?.length||0)+'/'+manual11.length,'guide(0)')+btn('Save slots','slots()')+'</div>'
 if((g.ind.help||options12().tips)&&((g.phase==='home'&&[0,1,8].includes(tab))||g.phase==='press'||g.phase==='bout'))h=hints9(g)+h
 if(g.phase==='home'&&!g.retired14)h+=dock17(g)
@@ -3075,7 +3050,7 @@ function schedule(g,at){
   if(!list[p]||!list[p+1])p=list.findIndex((x,i)=>i>0&&x&&list[i+1])
   if(p>=0)bouts.push({idx,p,left:list[p],right:list[p+1]})
  }
- return {at,city:tour.cities[(seq+id)%tour.cities.length],league:leagueName17(id),bouts}
+ return extra19(g,{at,city:tour.cities[(seq+id)%tour.cities.length],league:leagueName17(id),bouts})
 }
 function eligible17(g,id){
  const c=orgs17[id]
@@ -3083,16 +3058,16 @@ function eligible17(g,id){
 }
 function pro14(i){let id=i-1,g=game;if(g.stage||!eligible17(g,id)||!confirm('Turn pro with '+leagueName17(id)+'? Your amateur record will stay on your profile.'))return
  g.ad14=g.draws||0;signUp(g,id)}
-function signUp(g,next,down=false){
+function signUp(g,next,down=false,peer=false){
  let id=next??(g.stage?g.stage:(g.entry14||0)-1)
- if(!eligible17(g,id)&&!(down&&canRebuild18(g)&&id===g.stage-2))return
+ if(!peer&&!eligible17(g,id)&&!(down&&canRebuild18(g)&&id===g.stage-2))return
  let w=g.world,old=active(g)
  if(old>=0){
-  let b=w.boards[old];b.list=g.roster.filter(Boolean);b.list.push(recruit(g,old,18,true));reignAfterVacancy(b,w.time)
+  let b=w.boards[old];b.list=g.roster.filter(Boolean);if(b.list.length<19)b.list.push(recruit(g,old,18,true));if(b.line[0]?.name!==b.list[0].name)reignAfterVacancy(b,w.time)
  }
- g.msg14=null;g.offers17=null;g.ind.deal=null;g.ind.run=0;g.ind.counter=false;g.stage=orgs17[id].tier;g.promo17=id;delete g.entry14
+ g.msg14=null;g.offers17=null;g.ind.deal=null;g.ind.extend19=false;g.ind.run=0;g.ind.counter=false;g.stage=orgs17[id].tier;g.promo17=id;delete g.entry14
  let k=active(g),b=w.boards[k]
- g.rank=18;focusBoard=-1;g.roster=b.list.slice(0,18);g.roster.push(null);b.list=[]
+ g.rank=18;focusBoard=-1;g.roster=b.list.slice();g.roster.splice(18,0,null);b.list=[]
  g.lastOffer17=null;g.ind.spoken=-1
  comment16(g,postFeed(g,leagueName17(id),g.n+' has signed. First stop, the '+g.division.toLowerCase()+' rankings.',0,true),'sign')
  tab=0;draw();scrollTo(0,0)
@@ -3113,7 +3088,7 @@ function matches(g){
  let path=g.roster.map((f,i)=>({f,i})).filter(v=>v.i&&v.f&&Math.abs(g.rank-v.i)<=5).sort((a,b)=>a.f.rating-b.f.rating)
  return [...new Set([g.rank-1,path[0]?.i,path[1]?.i,path[2]?.i])].filter(i=>g.roster[i]).slice(0,3)
  }
- const jump=g.ind.run>=2||g.life.buzz>=50?5:3
+ const jump=g.ind.run>=2||g.life.buzz>=50?(g.d>=3?4:5):(g.d>=2?2:3)
  let rival=g.roster.findIndex((f,i)=>i>0&&i<g.rank&&g.rank-i<=jump&&f&&g.feuds.some(q=>q.name===f.name&&q.heat>=20))
  let flex=g.week%2===0?[g.rank+1,g.rank-2,g.rank+2]:[g.rank-2,g.rank+1,g.rank+2]
  return [...new Set([g.rank-1,Math.max(1,g.rank-jump),rival,...flex])].filter(i=>i>0&&g.roster[i]).slice(0,3)
@@ -3121,7 +3096,7 @@ function matches(g){
 function offersNow17(g){
  let key=[g.week,g.history.length,g.stage,g.rank].join('.')
  if(g.offers17?.key===key)return g.offers17
- let rows=matches(g).map(i=>({i,f:g.roster[i]})).filter(q=>q.f)
+ let rows=field19(g).map(i=>({i,f:g.roster[i]})).filter(q=>q.f)
  if(!g.stage){
   let i=matches(g)[0],base=g.roster[i]
   for(let j=0;j<2;j++){
@@ -3151,7 +3126,7 @@ function decline17(k){
 function accept17(k){
  let g=game,r=offersNow17(g).rows[k]
  if(!r||r.no||g.rest||g.phase!=='home'||g.retired14||g.stage&&!g.ind.deal?.left)return
- if(g.stage&&g.roster[r.i]?.uid!==r.f.uid){g.offers17=null;draw();return}
+ if(g.stage&&(g.roster[r.i]?.uid!==r.f.uid||!field19(g).includes(r.i))){g.offers17=null;draw();return}
  let old=g.roster[r.i];if(!g.stage)g.roster[r.i]=r.f
  book(r.i);if(g.phase==='camp18'){
  let p=postFeed(g,'Fight Desk',g.n+' vs '+r.f.name+' • '+r.f.style+' • opening line '+money18(g.fc18.camp.line)+' for '+g.n,0,true);p.debate18=true;p.replies.push([line16(g,'voices'),pick(['How do you prepare for '+r.f.style+'?','Who controls the first round?','That rating doesn’t tell the whole story.'])]);save()}
@@ -3166,12 +3141,12 @@ function fightList17(g){
  if(!g.stage&&limit14(g))return h
  if(g.stage&&!g.rank&&g.stage<3)h+='<article class=moveup17><small>Title secured</small><h2>Move up or defend</h2>'+orgs17.map((t,i)=>eligible17(g,i)?node(leagueName17(i),tierName17(t.tier)+' · $'+t.pay.toLocaleString()+' base · Vacate your belt','promote17('+i+')'):'').join('')+'</article>'
  if(g.rest)return h+'<p>'+g.rest+' week hold. You can book again once cleared.</p>'+btn('Recovery →','rest12()',true)
- if(canRebuild18(g))h+=btn('Rebuild one tier down','rebuild18()');if(g.stage){h+=deal9(g);if(!g.ind.deal?.left)return h+'<p>Sign a contract to receive offers. A win can also earn a performance bonus.</p>'}
+ if(canRebuild18(g))h+=btn('Rebuild one tier down','rebuild18()');if(g.stage){h+=deals19(g);if(!g.ind.deal?.left)return h+'<p>Sign a contract to receive offers. A win can also earn a performance bonus.</p>'}
  let box=offersNow17(g)
  h+='<p class=fine17>Pick one opponent. Passing can leak. More passes this week increase the risk.</p>'
  if(g.lastOffer17)h+='<div role=status class="notice17 askNote17">'+esc(g.lastOffer17)+'</div>'
  if(!g.stage&&g.rematch14&&!box.passes)h+=btn('Request rematch · '+esc(g.rematch14.name),'game.offers17=null;swap14()')
- h+=box.rows.map(({i,f,no},k)=>no?'<div class=passed17>Passed · '+esc(f.name)+'</div>':'<article class=ask17><small>'+(!g.rank||!i?'TITLE BOUT':g.stage?'Rank #'+i:'Amateur')+' · '+(g.stage&&(!g.rank||!i)?5:3)+' × '+(g.stage?5:3)+' MIN</small><div class=faceRow17>'+face13(f.name)+'<div><h2>'+esc(f.name)+'</h2>'+esc(f.style)+' · '+f.rating+' OVR'+(g.stage?' · '+f.w+'–'+f.l:'')+'</div></div>'+scout(f)+odds18(line18(g,f,!i||!g.rank))+report18(g,f)+'<div class=two17>'+btn('Accept fight','accept17('+k+')',true)+btn('Decline','decline17('+k+')')+'</div></article>').join('')
+ if(g.stage&&!g.rank)h+='<p>Defense slate • #1 takes priority when cleared. Former champions, rivals and streaks shape the other offers.</p>';h+=box.rows.map(({i,f,no},k)=>no?'<div class=passed17>Passed · '+esc(f.name)+'</div>':'<article class=ask17><small>'+(!g.rank||!i?'TITLE BOUT':g.stage?'Rank #'+i:'Amateur')+' · '+(g.stage&&(!g.rank||!i)?5:3)+' × '+(g.stage?5:3)+' MIN</small><div class=faceRow17>'+face13(f.name)+'<div><h2>'+esc(f.name)+'</h2>'+esc(f.style)+' · '+f.rating+' OVR'+(g.stage?' · '+f.w+'–'+f.l:'')+'</div></div>'+scout(f)+odds18(line18(g,f,!i||!g.rank))+report18(g,f)+'<p>'+esc(context19(g,f))+'</p><div class=two17>'+btn('Accept fight','accept17('+k+')',true)+btn('Decline','decline17('+k+')')+'</div></article>').join('')
  return h+btn('Refresh offers · Rest 1 week','newOffers17()')+'<p class=fine17>Weekly expenses apply. Some opponents may be offered again.</p>'
 }
 
@@ -3252,6 +3227,8 @@ function saveData17(g){
  let boards=g.world.boards.map(b=>({...b,list:b.list.map(f=>{
   if(!f?.scout03)return f
   let {uid,name,style,rating,w,l,streak,scout03:q,...more}=f
+  if(more.c19)more.c19=pack19(more.c19)
+  if(more.tape18)more.tape18=more.tape18.map(t=>[t.w,t.method])
   const {reach,age,attr,plus,minus,...extra}=q
   return [uid,name,style,rating,w,l,streak,reach,age,attr,plus,minus,more,extra]
  })}))
@@ -3262,6 +3239,8 @@ function unpack17(g){
  for(let b of g.world.boards)b.list=b.list.map(f=>{
   if(!Array.isArray(f))return f
   let [uid,name,style,rating,w,l,streak,reach,age,attr,plus,minus,more,extra]=f
+  if(more?.c19)more.c19=expand19(more.c19)
+  if(more?.tape18)more.tape18=more.tape18.map(t=>Array.isArray(t)?{w:t[0],method:t[1]}:t)
   return {uid,name,style,rating,w,l,streak,scout03:{reach,age,attr,plus,minus,...extra},...more}
  })
  delete g.world.packed17
@@ -3281,8 +3260,8 @@ function paths17(g){
  for(let f of p){run=f.w===1?run+1:0;best=Math.max(best,run)}
  let finishes=wins.filter(x=>x.stop).length,subs=wins.filter(x=>/Submission/.test(x.stop)).length
  let feats=[
- ['pro','Pro victories',g.w-g.aw,fc18.goals[0]],['fin','Pro finishes',finishes,fc18.goals[1]],['run','Best pro win streak',Math.max(best,g.stage?g.ind.run:0),fc18.goals[2]],
- ['world','Global Fight League champion',+g.belts.includes(leagues[3]),1],['holds','Pro title defenses',g.def||0,fc18.goals[3]]]
+ ['pro','Pro victories',g.w-g.aw,goalsL[g.d][0]],['fin','Pro finishes',finishes,goalsL[g.d][1]],['run','Best pro win streak',Math.max(best,g.stage?g.ind.run:0),goalsL[g.d][2]],
+ ['world','Global Fight League champion',+g.belts.includes(leagues[3]),1],['holds','Pro title defenses',g.def||0,goalsL[g.d][3]]]
  let other=[
  ['first','Answer the bell','Complete a fight',g.history.length,1],['win','Hand raised','Win your first fight',g.w,1],
  ['local','On the radar','Complete five amateur bouts',count14(g),5],['ink','Signed','Turn professional',+!!g.stage,1],
@@ -3297,6 +3276,7 @@ function paths17(g){
  ['arts','Cross-trained','Learn a move in each style',new Set(g.library16.map(k=>tech16[k]?.i).filter(Number.isInteger)).size,8],
  ['fans','Main attraction','Build a following',g.fans,5000],['rep','Class act','Reach 80 reputation',g.life.rep,80],
  ['pick','Called it','Predict five Ringside winners',g.picks17?.right||0,5]]
+ if(g.d===4)other.push(['extremeGOAT','Extreme GOAT','Complete the GOAT chase on Extreme',+!!g.awards17?.goat,1])
  return {feats,other}
 }
 function init17(g){
@@ -3308,7 +3288,7 @@ function init17(g){
   if(n>=goal&&!g.awards17[id]){g.awards17[id]=old?-1:g.week;newly.push(title)}
  }
  if(feats.every(([key])=>g.awards17[key])&&!g.awards17.goat){
-  g.awards17.goat=g.week;newly.unshift('GOAT')
+  g.awards17.goat=g.week;if(g.d===4){g.awards17.extremeGOAT=g.week;newly.push("Extreme GOAT")};newly.unshift('GOAT')
   comment16(g,postFeed(g,'Fight Desk',g.n+' has completed the GOAT chase. The debate starts now.',0,true),'title')
  }
  if(newly.length&&!old){
@@ -3398,7 +3378,7 @@ function eventPosts17(g,c,results){
   if(!r.ids.some(id=>g.world.watch.includes(id)))continue
   let [a,b]=r.ids.map(id=>roster(g,r.idx).find(f=>f?.uid===id))
   if(!a||!b)continue
-  let q=postFeed(g,a.name,c.city+' was loud. '+(a.streak>1?a.streak+' in a row. ':'')+'Respect to '+b.name+' and the whole team.',a.uid,false,r.ids)
+  let q=postFeed(g,a.name,voice19[stat19(g,a).p]+' '+(a.streak>1?a.streak+' in a row. ':'')+'Respect to '+b.name+' and the whole team.',a.uid,false,r.ids)
   q.week=c.at;comment16(g,q,'grace',b.name)
   q.replies.push([line16(g,'voices'),a.w+'–'+a.l+' now. Where does that put '+a.name+' at '+divisions[div17(r.idx)].toLowerCase()+'?'])
  }
@@ -3420,6 +3400,7 @@ function respond17(g,p,msg,own=false){
  p.likes+=1+rand(6)
 }
 function quick17(g,p){
+ if(p.discuss19&&!p.said19&&!g.retired14)return '<div class=two17>'+btn('Fresh opponent','discuss19('+p.id+',0)')+btn('Rematch','discuss19('+p.id+',1)')+'</div>'
  if(p.debate18&&!p.answered18&&!g.retired14)return '<div class=two17>'+['Run it back','Fresh matchup','Study tape'].map((s,i)=>btn(s,'react18('+p.id+','+i+')')).join('')+'</div>'
  if(p.mine||!p.uid)return ''
  if(p.quick17)return '<small>✓ '+esc(p.quick17)+'</small>'
@@ -3429,7 +3410,7 @@ function quick17(g,p){
 function reply17(id,i){
  let g=game,p=g.social.posts.find(t=>t.id===id)
  if(!p?.uid||p.mine||p.quick17||g.response17===g.week||g.retired14)return
- g.response17=g.week;p.quick17=i?'Rivalry +8 · Hype +4 · Reputation −2':'Reputation +2 · Rivalry −3'
+ tie19(g,{uid:p.uid,name:p.author},i?-2:1);g.response17=g.week;p.quick17=i?'Rivalry +8 · Hype +4 · Reputation −2':'Reputation +2 · Rivalry −3'
  p.replies.push([g.n,pick(i?['I’d take that spot off you in a round.','All that noise for one fight?','We both know who sells that matchup.']:['Good work. Respect to the whole team.','Always a fan of your camp.','Respect from '+g.bio.town+'.'])])
  friction(g,p.author,i?8:-3);trend8(g,'Ringside exchange',i?-2:2,i?4:1)
  cred15(g,'Ringside exchange',i?-1:1,i?2:0,i?-1:2)
@@ -3497,7 +3478,7 @@ function actions15(g){
  return '<section class=actions15><div class=strip>'+groups.map(([title,a])=>btn(title+' '+(title==='Core'?'':a.length),"game.live.group17='"+title+"';redraw()",active[0]===title)).join('')+'</div><div class=buttons15>'+quick.map(action).join('')+'</div><details><summary>How to read the corner</summary><p>Damage goes up for head, body and legs. Your corner highlights an answer to their next move in Core. It improves your odds. Use Tactics to set up a different attack on the next exchange. A repeated call loses its edge. Moves lists your unlocked techniques in this position.</p></details></section>'
 }
 
-pages.push('Accomplishments','Fight offers')
+pages.push('Accomplishments','Fight offers','Life')
 const signs17={
  0:'M3 10L12 3L21 10V21H15V13H9V21H3Z',
  1:'M3 8V16M6 5V19M18 5V19M21 8V16M6 12H18',
@@ -3518,13 +3499,13 @@ function home17(g){
  let next=blocked?(g.banUntil14>g.week?'Suspended':inj?.name||'Medical hold')+' · '+g.rest+' wk':!pro?n>=5?'Pro offers available':n+' / 5 amateur bouts to turn pro':!g.rank&&g.stage<3?'Move up or defend your belt':g.ind.deal?.left?g.ind.deal.left+' fights on contract':'Contract available'
  let action=blocked?'Open recovery':!pro&&limit14(g)?'Choose a promotion':pro&&!g.ind.deal?.left?'View contracts & offers':'View fight offers'
  let health=100-Math.floor(g.miles14*100/60)
- return '<div class=row><small>'+date8(g)+' · W'+g.week+'</small><small>'+['Normal','Casual','Hard','Legend'][g.d]+' · Age '+age17(g)+'</small></div>'+identity(g)+
+ return '<div class=row><small>'+date8(g)+' · W'+g.week+'</small><small>'+['Normal','Casual','Hard','Legend','Extreme'][g.d]+' · Age '+age17(g)+'</small></div>'+identity(g)+
  '<div class=stats17>'+[[ovr12(g),'OVR',3],[g.slots+'/'+cap10(g),'Camp',1],[g.xp,'XP',8],[l.stress+'%','Fatigue',-1]].map(([m,title,i])=>'<button onclick="'+(i<0?'rest12()':'go('+i+')')+'"><b class="'+(i<0&&l.stress>=60?'high17':'')+'">'+m+'</b>'+title+'</button>').join('')+'</div>'+
  (g.week-g.birthday17<6?'<div class=notice17>Happy birthday · Age '+age17(g)+' this season</div>':'')+won17(g)+
  '<button class="primary book17" onclick="'+(blocked?'rest12()':'go(14)')+'"><span><small>'+esc(next)+'</small>'+action+'</span><span>→</span></button>'+
  '<div class=two17>'+btn('Rest & recovery','rest12()')+btn('My fighter','go(3)')+'</div>'+
  '<div class=row><small>Injury risk '+risk13(l.stress)+'%</small><small>Longevity '+health+'%</small></div>'+
- (g.msg14?btn('New invitation →','inbox14()',true):'')+(l.event?btn('Calendar opportunity →','go(10)'):'')+
+ btn(lifeL(g).pending?'Life • '+esc(g.outside.pending.title):'Life • Home, people & money','go(15)',!!g.outside.pending)+(g.msg14?btn('New invitation →','inbox14()',true):'')+(l.event?btn('Calendar opportunity →','go(10)'):'')+
  '<button class=track17 onclick="go(13)">'+icon17(13)+'<div><div class=row>GOAT chase <b>'+pr+'%</b></div><progress max=100 value="'+pr+'"></progress><small>'+Object.keys(g.awards17).length+' accomplishments</small></div>›</button>'+
  '<button class=rep17 onclick="go(11)"><span>Fans <b>'+g.fans.toLocaleString()+'</b></span><span>Rep <b>'+l.rep+'</b></span><span>Hype <b>'+l.buzz+'</b></span></button>'+
  '<div class=two17>'+[6,2,12,10,4,7,5,13].map(i=>btn(i===10?'Jobs & team':i===4?'Press room'+(g.ind.spoken!==g.week?' •':''):pages[i],'go('+i+')')).join('')+'</div>'
@@ -3583,7 +3564,7 @@ function dress17(i){
 
 // 1.8 • one save extension per fighter. Existing wallets, profiles and technique keys remain authoritative.
 const fc18={
- coins:5,recipe:12,goals:[22,13,9,4],difficulty:[0,5,-2,-4],adapt:[.53,.28,.72,.91],
+ coins:5,recipe:12,goals:[22,13,9,4],difficulty:[0,5,-2,-4,-4],adapt:[.64,.36,.81,.94,.99],
  camps:[[1,0,'Short notice'],[3,95,'Standard'],[6,320,'Extended']],
  plans:['Balanced','Stay outside','Chain wrestling','Play guard','Counter rush','Empty the tank'],
  focus:['Strike timing','Defensive striking','Entries','Sprawl defense','Grappling','Submission defense','Conditioning','Film','Recovery','Sparring'],
@@ -3669,7 +3650,7 @@ function camp18(g,f){
  return '<section class="fc18"><small>Booked / '+(c.title?'Championship':g.stage?'Pro':'Amateur')+' · '+date+'</small><h2>'+esc(f.name)+'</h2>'+odds18(c.line)+'<p>'+f.style+' · '+f.rating+' OVR · Fatigue '+g.life.stress+'%<br>'+v[1]+' • Prepare '+fc18.focus[v[5]].toLowerCase()+'.</p></section>'+report18(g,f)+
  select18('Fight date • weeks from today',fc18.camps.map(([w,p,n])=>[w,n+' · '+w+' wk · $'+p]),weeks,'weeks')+select18('Opening game plan',fc18.plans.map((n,i)=>[i,n]),c.plan,'plan')+
  '<details class="fc18"><summary>Weekly plan • edit '+weeks+' blocks</summary>'+c.work.slice(0,weeks).map((u,i)=>select18('Week '+(i+1),fc18.focus.map((a,j)=>[j,a]),u,i)).join('')+'<p>One focused block per week. Recovery replaces a block. Repeated drills cap at three. Technical XP stays after the fight.</p></details>'+team18(g)+
- '<article>Cash $'+g.cash+' · Camp + staff $'+fee+'<p>Weekly pay $'+job[1]+' / bills $'+(275+gym.fee)+'. Estimated cash after camp $'+(g.cash-fee+weeks*(job[1]-275-gym.fee))+' before sponsorships.</p><small>'+esc(c.work.slice(0,weeks).map(i=>fc18.focus[i]).join(' → '))+'</small></article>'+btn('Run camp & continue · $'+fee,'commit18(false)',true)+btn('Quick camp · 1 week / no staff fee','commit18(true)')+'<p>Quick camp uses one recommended block with the gym lead. No specialist bonuses. Camp tests may cancel a bout. Another two weeks pass after competition.</p>'
+ '<article>Cash $'+g.cash+' · Camp + staff $'+fee+'<p>Weekly pay $'+job[1]+' / bills $'+billsL(g)+'. Estimated cash after camp $'+(g.cash-fee+weeks*(job[1]-billsL(g)))+' before sponsorships.</p><small>'+esc(c.work.slice(0,weeks).map(i=>fc18.focus[i]).join(' → '))+'</small></article>'+btn('Run camp & continue · $'+fee,'commit18(false)',true)+btn('Quick camp · 1 week / no staff fee','commit18(true)')+'<p>Quick camp uses one recommended block with the gym lead. No specialist bonuses. Camp tests may cancel a bout. Another two weeks pass after competition.</p>'
 }
 function commit18(quick){
  let g=game,z=init18(g),c=z.camp
@@ -3686,15 +3667,14 @@ function commit18(quick){
  if(k===8){g.life.stress=clamp8(g.life.stress-Math.round(26*n));z.rehab++}
  else if(g.life.stress<90){
  g.life.stress=clamp8(g.life.stress+[5,4,7,5,6,4,8,1,0,13][k]-(c.staff.includes(4)?2:0))
- g.xp+=Math.round(n*(k===9?4:2))
+ g.xp+=Math.max(1,Math.round(n*(k===9?4:2)*(1-.024*pressureL[g.d])+start19(g).mind[0]*.2))
  if(k===6)g.gas=Math.min(36,g.gas+Math.round(10*n))
- if(k===7)g.film=Math.min(12,g.film+Math.round(4*n))
+ if(k===7)g.film=Math.min(12,g.film+Math.round(4*n+start19(g).mind[1]*.3))
  }else c.buff[k]=Math.max(0,c.buff[k]-n)
  if(c.staff.includes(5))g.life.stress=clamp8(g.life.stress-4)
  if(Math.random()<.04){tests15(g,'Camp');if(g.rest){delete z.camp;g.phase='home';g.gas=g.film=0;draw();return}}
  }
- g.bookFatigue13=g.life.stress;g.phase='press'
- if(options12().auto)skipPress();else draw()
+ conflictL(g,c);bond19(g,c);syncWorld(g,true);week19(g)
 }
 
 // impact, gas, speed, accuracy, range (0 pocket / 1 medium / 2 long), exposure, knockdown coefficient
@@ -3805,7 +3785,11 @@ function choice18(g,x,i,style){
  let adapt=i?fc18.adapt[g.d]:.58,mem=i?memory18(g,f):null
  let move=arr=>pick(arr.filter(v=>list.includes(v)))||'body'
  let special=i?byStyle16[k].filter(t=>works16(t,spot)&&t.type[0]!=='E'&&t.min<=f.rating&&t.gas<=gas):arsenal16(g,x).filter(t=>t.gas<=gas)
- let attack=i&&x.enemyPlan==='Rally'
+ let attack=i&&(x.enemyPlan==='Rally'||(f.c19?.p===5&&gas>50&&p.miss<2));if(i&&f.c19?.caution&&gas<26&&Math.random()<.05*f.c19.caution)return 'breathe'
+ if(i&&g.d===4&&gas>=20&&p.open&&spot.pos==='Standing'){
+ if(a[1]>24||g.energy<27)return 'body'
+ return p.last==='cross18'?'jab':'cross18'
+ }
  if(gas<14&&!attack&&Math.random()<.35)return 'breathe'
  if(i&&p.miss>=2&&Math.random()<adapt*.6)return move(['body','jab','strike','stand','sweep'])
  if(!i&&focus===8&&x.pos!=='Standing')return x.pos==='Clinch'?'exit':'stand'
@@ -3820,7 +3804,13 @@ function choice18(g,x,i,style){
  return move(['strike','strike','strike','back','pass'])
  }
  if(!i&&focus>=1&&focus<=3&&Math.random()<.78)return move(focus===1?['jab','cross18','high18','elbow18']:focus===2?['body','knee18']:['kick','rear18','body'])
- if(i&&Math.random()<adapt*.28){
+ if(i&&x.pos==='Standing'&&gas>23&&Math.random()<adapt*(.09+.052*pressureL[g.d])){
+ if(q.run>=2&&q.last){let kind=prop18(q.last).type[0];return kind==='D'?move(['jab','cross18']):move(ground(f.style)?['double','double','jab']:['jab','body','kick'])}
+ if(mem?.path==='wrestling'&&ground(f.style))return move(['double','clinch'])
+ if(g.energy<38||a[1]>25)return move(['body','body','jab'])
+ if(g.d===4&&ground(f.style)&&!ground(g.a))return move(['double','clinch'])
+ }
+ if(i&&Math.random()<adapt*.33){
  if(a[0]>36)return move(['cross18','high18','elbow18'])
  if(a[1]>20||g.energy<30)return 'body'
  if(q.run>1&&prop18(q.last).type[0]==='D'&&spot.pos==='Standing')return 'cross18'
@@ -3871,6 +3861,7 @@ function corner18(g,x){
  prepare18(g,x)
  let [u,v]=x.tactics18,rd=read8(x.rows),z=g.fc18.camp?.staff||[],who=fc18.team[z.find(i=>fc18.team[i][0]==='Head')]?.[1]||gyms[g.life.gym].coach
  let advice=[]
+ if(x.anticipatedL)advice.push('They are reading the same attack family. Switch targets or change levels.')
  if(rd.l>rd.w)advice.push(x.rows.length===x.max?'Behind on rounds. Create an opening, then hunt a finish.':'Down on rounds. Land before giving up position.')
  if(g.energy<23)advice.push('Low gas. Recover or conserve before the next burst.')
  if(u.run>=2)advice.push('They’ve seen '+label18(u.last)+' twice. Change target.')
@@ -3903,7 +3894,15 @@ function exchange18(g,x,r,style,edge,plan,closing,risk){
  edge+=v.exposed-u.exposed+clip18((x.health[1][1]-x.health[0][1])*.05,-4,4)
  if(g.b!=='Specialist'&&pp.i===art18(g.b))edge+=Math.min(4,skill(pp.i)/16)
  if(tech16[call])edge+=clip18((skill(which)-skill(art))*.18,-9,4)
- edge-=Math.min(20,rep*(manual?5:2)+ad*((u.seen[family(pp)]||0)*.45+(mem?.move===call?6:0)))
+ edge-=Math.min(20,rep*((manual?5:2)+pressureL[g.d]*.56)+ad*((u.seen[family(pp)]||0)*.45+(mem?.move===call?6:0)))
+ if(g.d===4&&g.fc18.camp?.weeks===1&&g.life.stress>50)edge-=Math.min(3,(g.life.stress-50)/12)
+ let sample=x.historyL??=[],pattern=sample.find(a=>sample.filter(b=>b===a).length>=3),scouted=pattern&&sample.length>=3
+ let readL=scouted&&pattern===family(pp)
+ if(scouted){edge+=readL?-[4,2,6,8,13][g.d]:1;x.anticipatedL=pattern}
+ else delete x.anticipatedL
+ sample.push(family(pp));if(sample.length>5)sample.shift()
+ if(g.d===4&&v.open&&seq)edge-=3
+ if(g.d===4&&u.exposed>0&&g.enemy>=25)edge-=Math.min(5,u.exposed*.55)
  if(v.last===cpu)edge+=Math.min(8,v.run*2)
  if(attackStyle18(f)==='patient'&&rep)edge-=2
  if(g.energy<pp.gas)edge-=8;if(g.enemy<pc.gas)edge+=8
@@ -3914,7 +3913,7 @@ function exchange18(g,x,r,style,edge,plan,closing,risk){
  if(art===4&&family(pc)==='D')edge+=3
  if(opp===4&&family(pp)==='D')edge-=3
  let i=+(Math.random()>=1/(1+Math.exp(-edge/27))),j=1-i,p=x.tactics18[i],q=x.tactics18[j],t=i?pc:pp,k=t.key,idx=i?opp:art,att=i?b:a,def=i?a:b,s=r.stats[i],d=x.health[j],gas=i?g.enemy:g.energy
- let prof=i?f.rating:skill(which),setup=i?seq:link,prevK=p.last,guard=Math.max(q.guard,i&&call==='cover'?.62:0)
+ let prof=i?f.rating:skill(which),setup=i?seq:link,prevK=p.last,guard=Math.max(!i&&readL?[.16,.08,.23,.28,.43][g.d]:0,q.guard,i&&call==='cover'?.62:0)
  let off=i?0:g.bio.levels[which][1],master=i?0:g.master[which][1],fin=i?0:closing+(g.art12[which][1]?.03:0)
  let bonus=fin+risk+(att.plus.includes('Finisher')?.06:0)+off*.013+(master?.04:0)
  let accuracy=clip18(t.acc+.17*(prof-60)+.12*(att.attr[3]-def.attr[0])+4*(setup?1:0)-gap(i,t)*4-(t.complex&&!setup?12:0)-Math.max(0,25-gas)*.6-guard*22,20,97)
@@ -4052,6 +4051,646 @@ function canRebuild18(g){return g.stage>1&&g.rank>0&&form18(g)>=3&&g.phase==='ho
 function rebuild18(){
  let g=game
  if(canRebuild18(g)&&confirm('Leave your contract and restart one tier lower at #18? Your record and training stay intact.'))signUp(g,g.stage-2,true)
+}
+
+// Career-local history. uid 0 reserved for the human career. No cloud schema changes.
+const temper19=['Professional','Showboat','Veteran','Provocateur','Technician','Pressure fighter','Fan favorite','Loyalist']
+const voice19=['Credit to the other camp.','Make sure you spell my name right.','Another lesson for the gym.','Say it to my face next time.','I want the tape before I talk.','Send the next contract.','That crowd carried me.','Everything goes back to my team.']
+const cap19=n=>Math.max(-5,Math.min(5,n))
+function start19(g){
+ let w=g.world
+ return w.living??={start:w.time,hero:{},mind:[0,0],ties:{},pairs:{},gyms:{},past:{},news:[],arcs:[],years:[],staff:{},hall:[],best:{},era:1}
+}
+function stat19(g,f){
+ if(!f)return start19(g).hero
+ return f.c19??={p:(f.uid+g.world.seed)%8,gym:(f.uid*13+g.world.seed)%HOME10}
+}
+function rng19(g,t){
+ let a=(g.world.seed*9871+t*7919+1)>>>0
+ return n=>{a=(Math.imul(a,1664525)+1013904223)>>>0;return Math.floor(a/4294967296*n)}
+}
+function dispatch19(g,at,kind,text,f,local=false){
+ let z=start19(g),id=f?.uid||0
+ z.news.unshift({at,kind,text,id});z.news.length=Math.min(42,z.news.length)
+ if(!g.social||(!local&&z.last===at&&!g.world.watch.includes(id)))return
+ z.last=at
+ let p=postFeed(g,kind,text,0,local,id?[id]:[]);p.week=at
+ if(f){
+ let s=stat19(g,f)
+ p.replies.push([f.name,voice19[s.p]],['Roundtable FM',s.def?'Who breaks that run of '+s.def+' defenses?':f.streak>=3?f.streak+' straight. Time for a bigger fight?':'Where would you rank '+f.name+' now?'])
+ if(s.p===3&&local)p.replies.push([f.name,'Send me the rematch contract.'])
+ }
+}
+function arc19(g,id,title,what,at=g.week,done=false){
+ let z=start19(g),a=z.arcs.find(x=>x.id===id&&x.title===title&&!x.end)
+ if(!a){a={id,title,at,steps:[]};z.arcs.unshift(a)}
+ if(a.steps.at(-1)?.[1]!==what)a.steps.push([at,what])
+ if(done)a.end=at
+ if(id!==-1)dispatch19(g,at,'Fight Wire',title+' • '+what,null,true)
+}
+function close19(g,title,reason,id){
+ for(let a of start19(g).arcs)if(!a.end&&a.title===title&&(id==null||a.id===id))arc19(g,a.id,title,reason,g.week,true)
+}
+function tie19(g,f,n){
+ if(!f?.uid)return
+ let t=start19(g).ties[f.uid]??={name:f.name,v:0}
+ t.v=cap19(t.v+n);return t
+}
+function stats19(g,f,other,won,how,at,k,champion,defense,sec,earn,underdog){
+ let z=start19(g),s=stat19(g,f),name=f?.name||g.n,id=f?.uid||0,o=other?.uid||0
+ s.last=at;s.cash=(s.cash||0)+earn
+ s.form=[[o,won,how,at],...(s.form||[])].slice(0,3)
+ s.conf=cap19((s.conf||0)+won)
+ if(won===1){
+ s.w=(s.w||0)+1;s.run=(s.run||0)+1;s.best=Math.max(s.best||0,s.run)
+ let gym=f?s.gym:g.life.gym;z.gyms[gym]=(z.gyms[gym]||0)+1;if(z.mentors?.[gym])z.mentors[gym].wins++
+ if(champion){
+ if(defense)s.def=(s.def||0)+1
+ else s.titles=(s.titles||0)+1
+ if(f&&f.scout03.age>=36&&!s.dance){s.dance=at;dispatch19(g,at,'Last dance',name+' wins at '+f.scout03.age+' • '+org(k),f)}
+ }
+ let finish=/KO|knock/i.test(how)?'ko':/sub|choke|lock|bar|tap/i.test(how)?'sub':''
+ if(finish){s[finish]=(s[finish]||0)+1;if(sec>0&&sec<(s.fast||99999))s.fast=sec}
+ if(underdog<=35)s.up=Math.min(underdog,s.up??100)
+ for(let field of ['best','def','ko','sub','w','fast','up']){
+ let v=s[field],old=z.best[field]
+ if(v&&(!old||(['fast','up'].includes(field)?v<old.v:v>old.v))){
+ z.best[field]={name,v,at}
+ if(old&&old.name!==name&&(v>=4||field==='fast'))dispatch19(g,at,'Record desk',name+' sets a new '+fields19[field]+' mark • '+v,f,!id)
+ }
+ }
+ }else{
+ s.run=0
+ if(f&&won<0&&/KO/i.test(how)){s.caution=Math.min(3,(s.caution||0)+1);s.out=at+10;s.harm=(s.harm||0)+1}
+ }
+ if(!f||!other)return
+ if(won>0){
+ let key=[id,o].sort((a,b)=>a-b).join('-'),p=z.pairs[key]??=[0,0,at]
+ p[id<o?0:1]++;p[2]=at
+ if(p[0]+p[1]>=2){s.rival=o;stat19(g,other).rival=id}
+ }
+}
+const fields19={w:'Wins',best:'Win streak',def:'Defenses',ko:'Knockouts',sub:'Submissions',fast:'Fastest finish (seconds)',up:'Upset (win %)',cash:'Fight earnings'}
+function merit19(s){return (s.w||0)+3*(s.titles||0)+4*(s.def||0)+(s.ko||0)+(s.sub||0)}
+function archive19(g,f,k,at){
+ let z=start19(g),id=f?.uid||0,s=stat19(g,f),name=f?.name||g.n
+ if(z.past[id])return
+ z.past[id]={name,k,at,s,record:f?f.w+'–'+f.l:g.w+'–'+g.l+'–'+(g.draws||0),style:f?.style||g.a,age:f?.scout03.age||age17(g)}
+ let hall=merit19(s)>=25&&((s.def||0)>=2||(s.titles||0)>=2)
+ if(hall)z.hall.push(id)
+ if(id&&hall&&[0,2,4,7].includes(s.p)){
+ let staff=z.mentors??={}
+ staff[s.gym]={id,wins:0,at}
+ dispatch19(g,at,'Gym wire',name+' joins the staff at '+gyms[s.gym].v)
+ }
+ if(hall||!id||g.world.watch.includes(id)||z.ties[id])dispatch19(g,at,hall?'Hall of Fame':'Retirement',name+' retires • '+z.past[id].record+(hall?' • inducted today':''),null,true)
+ for(let a of z.arcs)if((!id||a.id===id)&&!a.end){a.end=at;a.steps.push([at,name+' retired'])}
+}
+function annual19(g,at,r){
+ let w=g.world,z=start19(g),locked=active(g),moved=new Set(),usedNames=new Set(entries19(g).map(x=>x.name))
+ w.boards.forEach((b,k)=>{
+ let a=roster(g,k)
+ for(let i=a.length-1;i>=0;i--){
+ let f=a[i];if(!f||moved.has(f.uid))continue
+ let s=stat19(g,f),age=++f.scout03.age
+ if(k===locked&&g.fc18?.camp)continue
+ if(age>=43||age>=36&&r(12)<age-35+(s.harm||0)){
+ archive19(g,f,k,at)
+ let rookie=recruit(g,k,18,true);rookie.w=rookie.l=0
+ if(usedNames.has(rookie.name))rookie.name+=' #'+rookie.uid
+ usedNames.add(rookie.name)
+ a.splice(i,1);a.push(rookie)
+ w.retired.unshift({at,text:f.name+' retires at '+age+' • '+rookie.name+' debuts.'})
+ if(i===0){if(!a[0])[a[0],a[1]]=[a[1],a[0]];reign(g,k,at)}
+ if(k===locked)g.rank=a.indexOf(null)
+ continue
+ }
+ if(s.p!==7&&r(16)===0){s.old=s.gym;s.gym=(s.gym+1+r(HOME10-1))%HOME10}
+ if(!i||i===1||s.out>at)continue
+ let dest=-1,d=div17(k)
+ if(i<7&&tier17(k)<3&&f.streak>=2&&r(4)<([1,3,5].includes(s.p)?3:2))dest=idx17(d,tier17(k)===1?(r(2)?1:5):2)
+ else if(r(55)===0)dest=idx17(d===7?6:d===0?1:d+(r(2)?1:-1),code17(k))
+ if(dest<0||dest===locked&&g.fc18?.camp)continue
+ let b2=roster(g,dest),j=b2.findLastIndex(t=>t&&!moved.has(t.uid)&&!(t.c19?.out>at)&&t.streak<2)
+ if(j<8)continue
+ let h=b2[j];moved.add(f.uid);moved.add(h.uid)
+ a.splice(i,1);a.push(h);b2[j]=f
+ if(k===locked)g.rank=a.indexOf(null)
+ s.from=k;stat19(g,h).from=dest
+ dispatch19(g,at,'Transfer wire',f.name+' joins '+org(dest)+' • '+h.name+' moves to '+org(k),f)
+ }
+ })
+ w.retired.length=Math.min(50,w.retired.length)
+ for(let [key,p] of Object.entries(z.pairs))if(p[0]+p[1]===1&&at-p[2]>156)delete z.pairs[key]
+ let top=entries19(g).filter(v=>!v.old).sort((a,b)=>merit19(b.s)-merit19(a.s)).slice(0,10)
+ z.years.unshift([at,top.map(x=>x.name)])
+}
+function extra19(g,c){
+ let z=start19(g),r=rng19(g,c.at),out=[]
+ for(let b of c.bouts){
+ let list=roster(g,b.idx),used=new Set()
+ let ok=i=>list[i]&&!(list[i].c19?.out>c.at)&&!used.has(i)&&!(b.idx===active(g)&&g.fc18?.camp&&i===g.target)
+ for(let j=0;j<4;j++){
+ let p=j?1+r(list.length-2):b.p
+ if(!ok(p)||!ok(p+1))p=list.findIndex((f,i)=>i&&ok(i)&&ok(i+1))
+ if(p<0)break
+ used.add(p);used.add(p+1)
+ out.push({...b,p,left:list[p],right:list[p+1]})
+ }
+ }
+ c.bouts=out;return c
+}
+function card19(g,at){
+ let c=schedule(g,at),r=rng19(g,at+5000),results=[],w=g.world
+ for(let {idx,p,left,right} of c.bouts){
+ let a=roster(g,idx),edge=f=>f.rating+(f.c19?.conf||0)*.45
+ let prob=Math.round(100/(1+Math.exp((edge(right)-edge(left)-2)/9))),up=r(100)>=prob
+ let [x,y]=up?[right,left]:[left,right],s=stat19(g,x)
+ x.w++;y.l++;x.streak=(x.streak||0)+1;y.streak=0
+ let how=r(100)<(s.p===5?65:46)?(r(100)<(ground(x.style)?70:18)?'Submission':'TKO'):'Decision'
+ let sec=how==='Decision'?0:8+r(p?891:1491)
+ stats19(g,x,y,1,how,at,idx,!p,!p&&!up,sec,2*orgs17[code17(idx)].pay,up?100-prob:prob)
+ stats19(g,y,x,-1,how,at,idx,false,false,sec,orgs17[code17(idx)].pay,100)
+ honors(g,x.name,how,tier17(idx),!p,x.rating+5<=y.rating)
+ tape18(x,1,how);tape18(y,-1,how)
+ if(up)[a[p],a[p+1]]=[x,y]
+ if(!results.length)segment19(g,x,y,how,at,!p);if(!p){reign(g,idx,at);if(!up){let l=w.boards[idx].line[0];l.d19=(l.d19||0)+1}}
+ for(let f of [x,y]){
+ let d=f.scout03.age<29&&r(100)<50+pressureL[g.d]*2?1:f.scout03.age>33&&r(3)===0?-1:0
+ f.rating=Math.min(99,Math.max(35,f.rating+d));f.scout03.attr=f.scout03.attr.map(v=>Math.min(99,Math.max(1,v+d)))
+ }
+ let text=x.name+(!p?(up?' dethrones ':' defends against '):' beats ')+y.name+' • '+how
+ results.push({idx,ids:[x.uid,y.uid],text})
+ if(!p||g.world.watch.includes(x.uid)||g.world.watch.includes(y.uid))dispatch19(g,at,'Result • '+org(idx),text,x)
+ else if(s.rival===y.uid&&r(6)===0)dispatch19(g,at,'Tape Room • opinion',text+'. A rubber match or a fresh contender?',x)
+ }
+ if(results.length&&g.social)eventPosts17(g,c,results.slice(0,4))
+ w.events.unshift({at,city:c.city,league:c.league,results});w.events.length=Math.min(16,w.events.length)
+ if(at%52===0)awards9(g,at)
+ if((at-w.start)%52===0)annual19(g,at,r)
+}
+// Compact repeated objects without changing the live roster. Preserve unrecognized fields.
+const keys19='p gym last cash conf w run best def titles ko sub fast up form harm caution out old rival from dance'.split(' ')
+function pack19(s){
+ if(!s)return s
+ let a=[],other={},flags=0
+ keys19.forEach((key,i)=>{if(s[key]!=null){flags|=1<<i;a.push(s[key])}})
+ for(let key in s)if(!keys19.includes(key))other[key]=s[key]
+ return [flags,...a,other]
+}
+function expand19(a){
+ if(!Array.isArray(a))return a
+ let s=a.at(-1),i=1
+ keys19.forEach((key,j)=>{if(a[0]&(1<<j))s[key]=a[i++]})
+ return s
+}
+function segment19(g,f,y,how,at,title){
+ let s=f.c19,z=start19(g)
+ if(!g.social||at%3!==0)return
+ let angle=how==='Submission'?'Mat Notes • analysis':how==='Decision'?'Split Desk • debate':'Inside Distance • opinion'
+ let prompt=how==='Submission'?'Who in this division can stop that ground game?':how==='Decision'?'Book them again or move on?':'Is that power enough against the next contender?'
+ let p=postFeed(g,angle,f.name+' over '+y.name+' by '+how+'. '+prompt,0,false,[f.uid,y.uid])
+ p.week=at;p.discuss19=true
+ p.replies.push(['Tape Room',f.style+' against '+y.style+'. I’m watching that again.'],[y.name,voice19[y.c19.p]],[f.name,s.rival===y.uid?'We know each other too well.':voice19[s.p]])
+ if(title)p.replies.push(['Title Watch',f.name+' has the belt. Who gets the next shot?'])
+}
+function discuss19(id,i){
+ let g=game,p=g.social.posts.find(x=>x.id===id)
+ if(!p?.discuss19||p.said19||g.retired14)return
+ p.said19=true
+ let f=all9(g).find(x=>x.f.uid===p.ids[0])?.f
+ p.replies.push([g.n,i?'Give the other corner a rematch.':'That win deserves a fresh opponent.'])
+ if(f){
+ let t=tie19(g,f,i?-1:1)
+ p.replies.push([f.name,t.v<0?'Easy to say from the sidelines. You want in?':voice19[stat19(g,f).p]])
+ }
+ redraw()
+}
+
+function entries19(g){
+ let z=start19(g),list=Object.entries(z.past).map(([id,x])=>({...x,id:+id,old:true}))
+ for(let {f,k} of all9(g))if(f.uid)list.push({id:f.uid,k,name:f.name,s:f.c19||{}})
+ if(!z.past[0])list.push({id:0,name:g.n,k:active(g),s:z.hero})
+ return list
+}
+function panel19(title,body){return '<details><summary>'+esc(title)+'</summary>'+body+'</details>'}
+function hall19(k=active(game)){
+ let g=game,z=start19(g),list=entries19(g),names=new Map(list.map(x=>[x.id,x.name])),name=i=>esc(names.get(+i)||'Unlisted')
+ let h='<h2>World archive</h2>'+panel19('Championship lineages',g.world.boards.map((b,i)=>btn(esc(org(i)),'history13('+i+')')).join(''))+'<p>Tracked from W'+z.start+' • Baseline records and inherited belts predate tracking. Career milestones below count new results only.</p>'
+ let lines=g.world.boards.flatMap((b,i)=>b.line.map((a,j)=>({...a,i,weeks:(b.line[j-1]?.at??g.world.time)-a.at}))).sort((a,b)=>b.weeks-a.weeks)
+ let top=(a,fn)=>a.slice().sort((x,y)=>fn(y)-fn(x)).slice(0,5)
+ h+=panel19('Records • player & circuit',Object.entries(fields19).map(([f,t])=>{
+ let a=top(list.filter(v=>v.s[f]),x=>x.s[f]*(['fast','up'].includes(f)?-1:1))[0]
+ return '<p>'+t+' • '+(a?esc(a.name)+' '+a.s[f]:'—')+' / You '+(z.hero[f]||'—')+'</p>'
+ }).join('')+'<h3>Longest reigns</h3>'+lines.slice(0,5).map(x=>'<p>'+esc(x.name)+' • '+org(x.i)+' • '+x.weeks+' wk</p>').join('')+'<h3>Gym wins</h3>'+top(Object.keys(z.gyms),i=>z.gyms[i]).map(i=>esc(gyms[i].v)+' '+z.gyms[i]).join('<br>'))
+ h+=panel19('Division leaders',divisions.map((d,i)=>'<p>'+d+' • '+top(list.filter(x=>x.k>=0&&div17(x.k)===i&&merit19(x.s)),x=>merit19(x.s)).map(x=>esc(x.name)+' '+merit19(x.s)).join(' / ')+'</p>').join(''))
+ h+=panel19('Yearly P4P • legacy points',z.years.map(([at,a])=>'<p>W'+at+' • '+a.map(esc).join(' › ')+'</p>').join('')||'First snapshot at the next world anniversary.')
+ h+=panel19('Rivalries',top(Object.entries(z.pairs).filter(([,a])=>a[0]+a[1]>1),x=>x[1][0]+x[1][1]).map(([key,a])=>'<p>'+key.split('-').map(name).join(' vs ')+' • '+a[0]+'–'+a[1]+'</p>').join('')+Object.values(z.ties).map(t=>'<p>'+esc(t.name)+' • affinity '+t.v+' • meetings '+(t.n||0)+'</p>').join(''))
+ h+=panel19('Hall of Fame • '+z.hall.length,'At retirement, 25 points and either two defenses or two title wins. Each win and finish scores one each, belt wins three and defenses four.<p>'+z.hall.map(name).join(' • ')+'</p>')
+ let old=list.filter(x=>x.old).reverse()
+ h+=panel19('Retired • '+old.length,old.slice(0,30).map(x=>'<p>'+name(x.id)+' · '+x.style+' · '+x.record+' · W'+x.at+' · '+merit19(x.s)+' pts</p>').join('')+'<input id=lookup19 placeholder="Search retired fighters" oninput="search19(this.value)"><div id=found19></div>')
+ h+=panel19('Career stories • '+z.arcs.length,z.arcs.map(a=>'<article>'+esc(a.title)+' · '+(a.end?'Closed':'Active')+a.steps.map(([t,m])=>'<p>W'+t+' '+esc(m)+'</p>').join('')+'</article>').join('')||'Fight to start your history.')
+ sheet13(h+'<h3>World wire</h3>'+z.news.map(x=>'<p>W'+x.at+' · '+esc(x.kind)+'<br>'+esc(x.text)+'</p>').join(''))
+}
+function search19(v){
+ $('found19').innerHTML=Object.values(start19(game).past).filter(x=>x.name.toLowerCase().includes(v.toLowerCase())).slice(0,25).map(x=>'<p>'+esc(x.name)+' · '+x.record+' · Age '+x.age+' · '+(x.s.titles||0)+' titles · $'+(x.s.cash||0)+'</p>').join('')
+}
+function about19(g,f){
+ if(!f?.uid)return ''
+ let z=start19(g),s=stat19(g,f),t=z.ties[f.uid],a=s.form||[]
+ let who=id=>id?(z.past[id]?.name||all9(g).find(x=>x.f.uid===id)?.f.name||'Opponent'):g.n
+ return '<article><b>'+temper19[s.p]+'</b> · '+esc(gyms[s.gym].v)+'<p>Confidence '+(s.conf||0)+' • '+(s.def||0)+' defenses • '+(s.harm||0)+' KO holds'+(s.out>g.week?' • Out until W'+s.out:'')+'</p>'+(s.from!=null?'From '+org(s.from):'')+(s.rival?' • Rival '+esc(who(s.rival)):'')+(t?'<p>Affinity '+t.v+' • '+(t.n||0)+' meetings</p>':'')+a.map(([id,w,h,at])=>'<p>W'+at+' • '+['L','D','W'][w+1]+' vs '+esc(who(id))+' • '+esc(h)+'</p>').join('')+'</article>'
+}
+function context19(g,f){
+ let z=start19(g),t=z.ties[f?.uid],m=memory18(g,f),a=z.arcs.find(x=>!x.end&&(!x.id||x.id===f.uid))
+ return [t?.mate?'Shared camp • former training partners':'',m?'Meeting '+(m.n+1)+' • '+m.text:'',a?a.title+' • '+a.steps.at(-1)[1]:'',f.uid?temper19[stat19(g,f).p]+' • '+voice19[f.c19.p]:''].filter(Boolean).join(' / ')
+}
+function week19(g){
+ let c=g.fc18.camp,f=g.roster[g.target],big=g.stage&&(c.title||g.stage===3)
+ c.days19=big?[0,1,2,3,4]:g.stage?[1,3,4]:[4]
+ c.context=context19(g,f);c.at=g.week
+ g.phase='week19'
+ if(options12().auto)day19(-1,true);else draw()
+}
+const days19=[
+ ['Mon • Media day','Visit sponsor • fulfill appearance, +20 fans','Keep it quiet • +1 composure'],
+ ['Tue • Open workout','Show combinations • +3 buzz, +2 fatigue','Light drills • −3 fatigue'],
+ ['Wed • Interview','Predict a finish • +5 buzz, −1 affinity','Credit their camp • +2 rep, +1 affinity'],
+ ['Thu • Faceoff','Stare down • +6 heat, +1 confidence','Touch gloves • +2 rep, +1 affinity'],
+ ['Fri • Official weigh-in','Meet fans • +25 fans','Head backstage • −2 fatigue']]
+function show19(g,f){
+ let c=g.fc18.camp,d=days19[c.days19[0]]
+ return '<h2>Fight week</h2><article>Saturday • '+esc(f.name)+' / '+esc(f.style)+odds18(c.line)+'<p>'+esc(c.context)+'</p>Fatigue '+g.life.stress+' • '+c.days19.length+' stops left</article><h3>'+d[0]+'</h3>'+btn(d[1],'day19('+c.days19[0]+',0)',true)+btn(d[2],'day19('+c.days19[0]+',1)')+btn('Auto • skip remaining appearances','day19(-1,true)')+report18(g,f)
+}
+function day19(id,i){
+ let g=game,c=g.fc18.camp,z=start19(g),f=g.roster[g.target]
+ if(g.phase!=='week19'||id!==-1&&c.days19[0]!==id)return
+ let m=z.mind,l=g.life
+ if(id===0){if(i)m[1]=cap19(m[1]+1);else{if(l.deal)l.deal.done=true;g.fans+=20}}
+ if(id===1){l.stress=clamp8(l.stress+(i?-3:2));if(!i)trend8(g,'Workout',0,3)}
+ if(id===2||id===3){
+ tie19(g,f,i?1:-1);if(i)trend8(g,'Respect',2,0)
+ else if(id===2)trend8(g,'Prediction',0,5)
+ else{g.heat+=6;m[0]=cap19(m[0]+1);friction(g,f.name,6)}
+ dispatch19(g,g.week,'Weigh-in Radio • preview',g.n+(i?' praises '+f.name:id===2?' predicts a finish against '+f.name:' stares down '+f.name),f,true)
+ }
+ if(id===4){if(i)l.stress=clamp8(l.stress-2);else g.fans+=25}
+ c.days19.shift()
+ if(id!==-1&&c.days19.length)return draw()
+ g.bookFatigue13=l.stress;g.phase='press'
+ if(options12().auto)skipPress();else draw()
+}
+function result19(g,f,w,stop){
+ let a=g.archive[0],z=start19(g),k=active(g),c=g.fc18.camp,t=tie19(g,f,w===0?1:0),m=z.mind,at=c?.at??g.week,how=stop||'Decision'
+ a.uid19=f.uid;a.context19=c?.context||'';a.week19=at
+ stats19(g,null,f,w,how,at,k,a.title17,a.def17,a.seconds,a.pay14||a.basePay,c?.line??50)
+ if(g.stage){
+ stats19(g,f,null,-w,how,at,k,a.title17,!a.def17,a.seconds,orgs17[g.promo17].pay,100-(c?.line??50))
+ if(a.title17){
+ reign(g,k,at)
+ if(w>0&&a.def17||w<0&&!a.def17){let l=g.world.boards[k].line[0];l.d19=(l.d19||0)+1}
+ }
+ }
+ m[0]=cap19(m[0]+w*(w<0&&/KO/i.test(how)?2:1))
+ if(w>0&&m[0]<1)m[1]=cap19(m[1]+1)
+ if(t){
+ t.n=(t.n||0)+1;t.loss=(t.loss||0)+Number(w<0)
+ if(t.loss>=2&&w<0)arc19(g,f.uid,'Career nemesis',f.name+' has beaten you '+t.loss+' times.')
+ if(w>0)close19(g,'Career nemesis','Finally beat '+f.name,f.uid)
+ if(t.mate)arc19(g,f.uid,'From teammates to opponents',g.result,g.week,true)
+ }
+ if(a.def17&&w<0)arc19(g,0,'Reclaim the belt',g.result)
+ if(a.title17&&w>0){
+ close19(g,'Reclaim the belt',g.result)
+ if(age17(g)>=36)arc19(g,0,'Last dance',g.result,g.week,true)
+ if(c?.line<=35)arc19(g,0,'Cinderella champion',g.result,g.week,true)
+ }
+ if(g.ind.run===5)arc19(g,0,'Protect the streak',g.result)
+ if(!g.ind.run)close19(g,'Protect the streak',g.result)
+ if(w>0)close19(g,'The comeback',g.result)
+ if(form18(g)>=3||a.injury?.level===2)arc19(g,0,'The comeback',a.injury?.name||g.result)
+ for(let id of c?.staff||[]){
+ let b=z.staff[id]??={wins:0,titles:0}
+ b.wins+=Number(w===1);b.titles+=Number(w===1&&a.title17)
+ if(w<0&&g.life.stress>65)g.fc18.bond[id]=Math.max(0,g.fc18.bond[id]-1)
+ }
+ afterL(g,w);storyUpdate19(g,f,w,a,t);if(t&&w<0&&f.c19?.p===3)postFeed(g,f.name,'Another round, '+g.n+'? I liked the first result.',f.uid,true)
+}
+function corner19(g){
+ let z=start19(g)
+ return '<article><b>Mindset</b> • confidence '+z.mind[0]+' / composure '+z.mind[1]+'<p>Confidence affects camp XP. Composure helps with film. Both range from −5 to +5.</p>'+Object.entries(z.staff).map(([i,b])=>'<p>'+esc(fc18.team[i][1])+' • '+b.wins+' wins / '+b.titles+' title wins • bond '+g.fc18.bond[i]+'/10</p>').join('')+'</article>'
+}
+function leverage19(g){
+ return Math.min(100,Math.round(Math.max(0,15-[2,0,4,6,9][g.d]+Math.min(16,(g.w-g.aw)-(g.l-g.al))+Math.max(0,12-g.rank)+(!g.rank?21:0)+Math.min(10,g.fans/1500)+g.life.rep*.12+g.life.buzz*.09+(g.agent14?7:0)+Math.min(10,g.ind.run*3)-form18(g)*2)))
+}
+function contract19(g,i){
+ let d=terms9(g,i),v=leverage19(g)
+ d.show=Math.round(d.show*(1+v/600));d.bonus=Math.round(d.bonus*(1+v/500))
+ if(g.ind.extend19){d.extend=true;d.show=Math.round(d.show*1.08)}
+ return d
+}
+function deals19(g){
+ let d=g.ind.deal
+ if(d?.left)return deal9(g)+(d.extend?'<p>One fight extension on first title win.</p>':'')
+ let h='<h2>Free agency • '+leverage19(g)+'/100 leverage</h2><p>Rank, form, fans, representation and reputation set your price. Title pay doubles.</p>'
+ h+=btn(g.ind.counter?'Undo longer deal':'+15% guaranteed for one extra fight','game.ind.counter=!game.ind.counter;draw()')+btn(g.ind.extend19?'Remove champion clause':'+8% guaranteed • first title win adds one fight','game.ind.extend19=!game.ind.extend19;draw()')
+ h+=dealTypes.map((n,i)=>{let a=contract19(g,i);return node(n+' · '+a.left+' bouts','$'+a.show+' to show / $'+a.bonus+' win','sign19('+i+')')}).join('')
+ let peer=orgs17.findIndex((o,i)=>i!==g.promo17&&o.tier===g.stage)
+ if(peer>=0&&g.rank&&leverage19(g)>=30)h+=btn('Switch to '+leagueName17(peer)+' • restart at #18','transfer19('+peer+')')
+ return h+btn('Decline • rest a week, expenses apply','newOffers17()')
+}
+function sign19(i){
+ let g=game;if(g.ind.deal?.left||g.retired14||g.phase!=='home')return
+ g.ind.deal=contract19(g,i);g.ind.counter=g.ind.extend19=false;draw()
+}
+function transfer19(id){
+ let g=game
+ if(g.rank&&g.stage&&g.phase==='home'&&!g.retired14&&!g.ind.deal?.left&&leverage19(g)>=30&&id!==g.promo17&&orgs17[id]?.tier===g.stage&&confirm('Leave and restart the rankings?'))signUp(g,id,false,true)
+}
+function field19(g){
+ let base=matches(g)
+ if(!g.stage)return base
+ let ok=i=>g.roster[i]&&!(g.roster[i].c19?.out>g.week)
+ if(!g.rank){
+ let choices=g.roster.map((f,i)=>i).filter(i=>i<=7&&ok(i))
+ let priority=i=>{let f=g.roster[i];return f.rating*.06*pressureL[g.d]+ (i===1?50:0)+(memory18(g,f)?4:0)+Math.min(6,f.streak||0)+(f.c19?.titles?3:0)-i+((g.week+i)%3)}
+ return choices.sort((a,b)=>priority(b)-priority(a)).slice(0,g.d===4&&g.def%3===2?1:g.d>=3?2:3)
+ }
+ let pool=[...new Set([...base,...g.roster.map((_,i)=>i).filter(i=>i>0&&Math.abs(i-g.rank)<=4)])].filter(ok)
+ if(g.d>=2&&form18(g)<3){
+ let hard=pool.slice().sort((a,b)=>g.roster[b].rating-g.roster[a].rating)
+ let best=pool.find(i=>i<g.rank)
+ if(best!=null)pool=[...new Set([best,...hard])]
+ }
+ return pool.slice(0,g.d===4&&form18(g)<3?2:3)
+}
+function bond19(g,c){
+ let z=start19(g)
+ let mentor=z.mentors?.[g.life.gym];if(mentor&&c.weeks>=3&&z.past[mentor.id].style===g.a)g.xp++
+ if(g.life.gym!==HOME10){
+ let f=g.roster.find(x=>x?.uid&&stat19(g,x).gym===g.life.gym&&x!==g.roster[g.target])
+ if(f)tie19(g,f,1).mate=true
+ }
+ for(let i of c.staff)if(g.fc18.bond[i]>=6&&z.mind[1]<4)z.mind[1]++
+}
+function legacy19(g){
+ let z=start19(g),s=z.hero
+ return '<article><small>W'+g.week+' • LEGACY</small><h2>'+ (z.hall.includes(0)?'Hall of Fame':'Career sealed')+'</h2><p>'+merit19(s)+' points · '+(s.titles||0)+' belts won · '+(s.def||0)+' defenses · $'+(s.cash||0)+' in purses since W'+z.start+'</p>'+z.arcs.slice(0,3).map(a=>'<p>'+esc(a.title)+' • '+esc(a.steps.at(-1)[1])+'</p>').join('')+'</article>'
+}
+function mentor19(g){
+ let z=start19(g),v=z.mentors?.[g.life.gym]
+ return v?'<article>Guest coach • '+esc(z.past[v.id].name)+'<p>Retired '+esc(z.past[v.id].style)+' specialist · '+v.wins+' gym wins since joining. Matching primary style earns one extra XP in a full camp.</p></article>':''
+}
+function storyUpdate19(g,f,w,a,t){
+ let z=start19(g)
+ for(let arc of z.arcs.filter(x=>!x.end)){
+ let last=arc.steps.at(-1)
+ if(last[0]===g.week)continue
+ if(g.week-last[0]>156){arc.end=g.week;arc.steps.push([g.week,'Pursuit lapsed after three seasons.']);continue}
+ if(arc.title==='Protect the streak'&&g.ind.run%3===0||arc.title==='Reclaim the belt'&&w>0||arc.title==='The comeback'&&w<0&&arc.steps.length<4)arc.steps.push([g.week,g.result])
+ }
+ if(a.title17&&a.def17&&w>0&&t?.n>=2)arc19(g,f.uid,'Settled at the top',g.result,g.week,true)
+ if(w>0&&g.stage&&age17(g)>=34&&f.scout03.age<=25){
+ z.gate=(z.gate||0)+1
+ if(z.gate===3)arc19(g,0,'Veteran gatekeeper','Third prospect beaten • '+g.result,g.week,true)
+ }
+ if(t&&t.v<=-2&&t.n>1)dispatch19(g,g.week,'Matchroom • rumor','Would a third camp settle it? '+g.n+' and '+f.name+' have met '+t.n+' times. No booking confirmed.',f,true)
+}
+function mic19(g,f){
+ let z=start19(g),a=z.arcs.find(x=>!x.end&&(!x.id||x.id===f.uid)),t=z.ties[f.uid],s=f.c19
+ if(t?.mate)return 'We used to drill together. Tonight we find out whose adjustments held up.'
+ if(t?.loss>=2)return 'They have my last two tapes. I’m expecting a different look.'
+ if(t?.v<=-2)return 'I kept the receipts. See you Saturday.'
+ if(a?.title==='Reclaim the belt')return 'Their comeback has to go through me.'
+ if(s?.p===4&&memory18(g,f))return 'I studied that '+memory18(g,f).path+' exchange again.'
+ return voice19[s.p]
+}
+function cornerStory19(g,f){
+ let z=start19(g),t=z.ties[f.uid],m=memory18(g,f)
+ if(m)return 'Tape • '+f.name+' used '+m.path+' last time. They have seen your '+label18(m.move)+'.'
+ if(t?.mate)return 'Shared gym • Both corners know the old entries.'
+ let a=z.arcs.find(x=>!x.end&&(!x.id||x.id===f.uid))
+ if(a)return 'Fight Desk • '+a.title+' — '+a.steps.at(-1)[1]
+ if(f.c19?.def)return 'Title Watch • '+f.name+' has '+f.c19.def+' tracked defenses.'
+ return g.fc18.camp?.context||''
+}
+
+
+// difficulty indexed by the original creation selector (Normal precedes Casual)
+const pressureL=[2,1,3,4,5],goalsL=[[23,13,9,4],[22,13,9,4],[24,14,10,4],[25,14,10,5],[26,15,11,6]]
+const homesL=[['Family home',0,95,0,0],['Shared apartment',0,200,1,0],['Studio',0,310,1,1],['City apartment',0,465,2,2],['Modest house',118000,175,2,2],['Luxury apartment',0,930,3,2],['Large house',360000,460,3,3],['Estate',1200000,1690,3,3]]
+const ridesL=[['Walking',0,0],['Bus pass',0,19],['Bicycle',180,3],['Used car',3500,65],['Daily driver',17500,86],['Sports car',72000,230],['Luxury car',160000,390]]
+const dollarsL=n=>n<0?'−$'+(-n).toLocaleString('en-US'):'$'+n.toLocaleString('en-US')
+function lifeL(g){
+ if(g.outside)return g.outside
+ let r=rng19(g,909),people=['Parent','Sibling','Friend'].map((role,i)=>({role,name:[['Robin','Dee','Lee'],['Casey','Drew','Noel'],['Micah','Sky','Rae']][i][r(3)],type:['Practical','Outgoing','Quiet'][r(3)],bond:[67,54,59][i],log:[]}))
+ return g.outside={version:1,home:1,ride:0,sat:65,people,log:[],cool:{},marks:{},hobbies:0,good:0,help:0,next:g.week+3,last:g.week,auto:false,pay:0,lean:g.cash<500,goal:0,seq:0}
+}
+function billsL(g){
+ let o=lifeL(g)
+ return homesL[o.home][2]+ridesL[o.ride][2]+75+gyms[g.life.gym].fee+(o.people[4]?95:0)+[5,0,10,18,30][g.d]
+}
+function saleL(i,a){return Math.floor(a[i][1]*(a===homesL?.92:.65))}
+function worthL(g){let o=lifeL(g);return g.cash+saleL(o.home,homesL)+saleL(o.ride,ridesL)}
+function journalL(g,s,p){
+ let o=lifeL(g),line='W'+g.week+' · '+s
+ o.log.unshift(line);o.log.length=Math.min(32,o.log.length)
+ if(p){p.log.unshift(line);p.log.length=Math.min(4,p.log.length)}
+}
+function markL(g,title,text,pub=false){
+ let o=lifeL(g);if(o.marks[title])return
+ o.marks[title]=g.week;journalL(g,title+' • '+text)
+ arc19(g,pub?0:-1,title,text,g.week,true)
+}
+function checkL(g){
+ let o=lifeL(g),z=start19(g)
+ if(g.cash<0)o.lean=true
+ if(o.lean&&g.stage&&g.w>g.aw&&g.cash>=26*billsL(g))markL(g,'From Nothing to Something','A pro win and six months of bills in reserve.')
+ if(o.help>=3||o.people[4])markL(g,'Fighting for Family','A new responsibility outside the gym.')
+ if(o.hobbies>=6&&o.sat>=75)markL(g,'More Than a Fighter','Made room for a life away from the cage.')
+ if(o.good>=5&&g.fans>=1000)markL(g,'The People’s Champion',g.n+' has made five community appearances.',true)
+ if(o.fall&&g.archive[0]?.w===1&&o.sat>=65&&g.cash>4*billsL(g))markL(g,'A Second Chance','Back in the win column with savings and time for yourself.')
+ if(g.retired14&&g.cash>=52*billsL(g))markL(g,'Comfortable retirement','A year of expenses in cash.')
+ let hit=[o.sat>=90,g.cash>=52*billsL(g),o.people.some(p=>p.bond>=95),o.good>=5][o.goal]
+ if(hit&&o.goal!=null)markL(g,['Peace of mind','One year ahead','Inner circle','Local hero'][o.goal],'Personal ambition reached.')
+}
+function changeL(g,sat,fat,person,delta,text){
+ let o=lifeL(g),p=o.people[person],m=start19(g).mind
+ if(p)p.bond=clamp8(p.bond+delta)
+ let prev=o.sat;o.sat=clamp8(o.sat+sat)
+ if(prev<65&&o.sat>=65&&m[0]<0)m[0]++
+ g.life.stress=clamp8(g.life.stress+fat)
+ journalL(g,text,p)
+}
+function ownL(k,i,from){
+ let g=game,o=lifeL(g),key=k?'ride':'home',a=k?ridesL:homesL
+ if(g.retired14||g.phase!=='home'||o[key]!==from||!a[i]||from===i)return
+ let net=a[i][1]-saleL(from,a)
+ if(net>Math.max(0,g.cash))return alert('Not enough cash after resale.')
+ if(!confirm(a[i][0]+' • '+(net>0?'Pay ':'Receive ')+dollarsL(Math.abs(net))+' now. '+dollarsL(a[i][2])+' per week. Replace '+a[from][0]+'?'))return
+ if(net)note8(g,a[i][0],-net)
+ o[key]=i;journalL(g,(k?'Transport • ':'Moved to ')+a[i][0])
+ if(k&&i>=3)markL(g,'First set of keys',a[i][0])
+ if(!k&&a[i][1])markL(g,'Homeowner',a[i][0])
+ checkL(g);draw()
+}
+// label, cost (negative is income), days, satisfaction, fatigue, reputation, fans, cooldown weeks
+const actsL=[
+ ['Movie night at home',0,1,4,-5,0,0,2],['Dinner out',45,1,6,-3,0,0,2],['Play video games',0,1,3,-3,0,0,1],['Practice a hobby',15,2,7,-5,0,0,2],['Catch a local fight',65,1,6,2,0,0,3],['Concert',95,1,9,4,0,0,4],['Night out',75,1,8,8,0,0,3],['Take a vacation',750,7,20,-24,0,0,12],['Volunteer at the rec center',0,2,5,3,3,12,3],['Sign autographs',-120,1,2,4,1,35,5],['Guest on a podcast',-450,2,3,6,1,85,7],['Brand shoot',-1300,3,1,10,0,130,9],['Road trip',155,3,12,-9,0,0,6]]
+function openL(g,i){return i===12?lifeL(g).ride>=3:g.fans>=({9:500,10:2500,11:10000}[i]||0)}
+function actionL(i,seq){
+ let g=game,o=lifeL(g),a=actsL[i]
+ if(!a||g.retired14||g.phase!=='home'||seq!==o.seq||o.cool[i]>g.week||!openL(g,i))return
+ let [title,c,d,s,f,r,n,w]=a
+ if(c>Math.max(0,g.cash))return alert('Choose a free activity or save up.')
+ o.seq++;o.cool[i]=g.week+w
+ if(c)note8(g,title,-c)
+ if(i===8)o.good++
+ if([2,3,4,5].includes(i))o.hobbies++
+ if(n){g.fans+=n;trend8(g,title,r,2);postFeed(g,'City Sports',g.n+' • '+title+' this week.',0,true)}
+ if(i===11&&g.life.deal)g.life.deal.done=true
+ pass8(g,d,i===7?'rest':'normal')
+ changeL(g,s,f,null,0,title);if(i===7)start19(g).mind[1]=cap19(start19(g).mind[1]+1)
+ checkL(g);draw()
+}
+function socialL(i,k,seq){
+ let g=game,o=lifeL(g),p=o.people[i]
+ if(g.phase!=='home'||g.retired14||seq!==o.seq||o.social>g.week||k===6&&(i!==3||age17(g)<18)||k===1&&i>1)return
+ if(k===3){
+ if(i!==3||p||age17(g)<18||!confirm('Start a relationship with Alex, age 25?'))return
+ p={name:'Alex',role:'Partner',type:'Outgoing',bond:50,log:[],start:g.week};o.people.push(p)
+ }
+ if(!p)return
+ if(k===4&&(i!==3||p.role!=='Partner'||p.bond<80||age17(g)<18||g.week-p.start<12||!confirm('Get married? The ceremony costs $600.')))return
+ if(k===5&&(i!==3||p.role!=='Spouse'||p.bond<85||o.people[4]||age17(g)<18||!confirm('Start a family? Adds $95 every week.')))return
+ let [label,c,d,b]=[['Day together',0,2,7],['Help with bills',150,1,9],['Call home',0,1,4],['First date',0,1,2],['Wedding',600,3,12],['Welcome a child',0,3,8],['Dinner date',55,1,9],['Talk things through',0,1,7]][k]
+ if(c>Math.max(0,g.cash))return alert('Insufficient cash.')
+ o.seq++;o.social=g.week+1
+ if(c)note8(g,label,-c)
+ if(k===1)o.help++
+ if(k===4)p.role='Spouse'
+ if(k===5)o.people.push({role:'Child',name:'Jamie',type:'Quiet',bond:75,log:[],start:g.week})
+ if(k===0&&o.ride>=2)d--
+ pass8(g,d);changeL(g,5,-4,i,b+Number(({Quiet:2,Outgoing:0,Practical:1})[p.type]===k)*3,label+' • '+p.name)
+ checkL(g);draw()
+}
+// event choices share a single consequence resolver
+function eventL(g,key,title,who,a,b,publicity=false){
+ let o=lifeL(g)
+ if(o.auto||o.pending||o.cool[key]>g.week||g.retired14)return
+ o.pending={key,title,who,opts:[a,b],publicity,id:++o.seq,until:g.week+6}
+ o.cool[key]=g.week+24;o.next=g.week+8
+}
+function weeklyL(g,act,paid){
+ let o=lifeL(g),l=g.life,t=pressureL[g.d],p=o.people,m=start19(g).mind
+ o.pay=paid
+ if(o.pending&&(g.week>o.pending.until||o.pending.key==='shoot'&&(!l.deal||l.deal.done))){journalL(g,'Passed • '+o.pending.title);delete o.pending}
+ if(act==='rest'||l.stress<40&&g.week%4===0){
+ l.stress=clamp8(l.stress-homesL[o.home][3])
+ o.sat=clamp8(o.sat+(o.sat<65?3:0))
+ if(act==='rest'&&m[0]<0)m[0]++
+ }
+ if((l.stress>=80||g.cash<0)&&o.sat>25)o.sat=Math.max(25,o.sat-2)
+ if(o.sat<38&&l.stress>65)l.stress=clamp8(l.stress+2)
+ if(o.sat<45&&g.week%5===0&&p.some(x=>x.bond>=65))o.sat+=5
+ if(g.week%6===0&&m[0]<0)m[0]++
+ if(!o.auto&&!o.pending&&o.next<=g.week&&g.phase==='home'){
+ let pool=[
+ ['visit',p[1].name+' is coming to town. Take a day away from training?',1,['Clear the day',0,1,7,-4,6],['Keep training',0,0,0,0,-2]],
+ ['friend',p[2].name+' found cheap tickets for a weekend away.',2,['Go along',110,3,12,-8,7],['Catch up by phone',0,1,3,-1,2]],
+ ['local','A youth team needs a guest coach.',2,['Run the session',0,2,5,4,3,3],['Donate gear',100,0,3,0,1,1],true]]
+ if(g.cash<0)pool.unshift(['money','Money is tight. Your family offers a quiet weekend at home.',0,['Take a breather',0,2,9,-10,5],['Pick up a shift',-95,1,0,6,0]])
+ if(g.cash>3000)pool.push(['support','Your sibling needs help with a repair.',1,['Cover it',280,0,5,0,9],['Help in person',0,2,3,2,6]])
+ if(p[3])pool.push(['time','Alex asks for time without the gym phone.',3,['Take a day off',0,1,7,-4,8],['Stick to the schedule',0,0,-1,0,-4]])
+ if(p[4])pool.push(['kid','Jamie has a family day at the park.',4,['Be there',20,1,9,-4,9],['Make a video call',0,0,1,0,1]])
+ if(g.stage===1&&g.life.rep>=35)pool.push(['gymday','A local gym wants you to speak to its amateurs.',null,['Share your story',0,1,5,2,0,3],['Send a signed shirt',30,0,2,0,0,1],true])
+ if(g.stage===3&&g.fans>=3000)pool.push(['press','A national podcast wants a live interview before your next fight.',null,['Go live',-800,2,4,9,0,2],['Send a recorded clip',0,0,1,1,0,1],true])
+ if(g.life.deal&&!g.life.deal.done)pool.push(['shoot','Your sponsor needs footage before the next payout.',null,['Film an ad',0,1,1,5,0,1],['Keep the day free',0,0,2,-3,0]])
+ if(p[2].type==='Quiet')pool.push(['quiet',p[2].name+' is asking for a quiet night in.',2,['Cook together',25,1,7,-4,8],['Schedule a call',0,0,1,0,1]])
+ if(g.life.club>=50&&g.fc18.team.length)pool.push(['coach','Your coach wants help running a session for new teammates.',null,['Help coach',0,1,5,4,0,2],['Rest instead',0,0,1,-3,0]])
+ if(g.fans>=1000&&homesL[o.home][3]<2)pool.push(['privacy','Fans have gathered outside your building.',null,['Meet them',0,1,-1,4,0,3],['Protect your privacy',0,0,3,-2,0]])
+ if(g.fans>=5000)pool.push(['vip','A sponsor offers a paid appearance at a title event.',null,['Take the booking',-650,2,3,8,0,2],['Stay home',0,0,3,-4,0],true])
+ if(age17(g)>=34)pool.push(['old','An old teammate wants to reconnect.',2,['Visit the old gym',30,2,7,-3,6],['Send a message',0,0,1,0,1]])
+ if(o.home===0)pool.push(['noise','The family house is packed this weekend.',0,['Join dinner',0,1,6,2,6],['Find a quiet room',50,0,1,-6,0]])
+ let valid=pool.filter(a=>!(o.cool[a[0]]>g.week))
+ if(valid.length)eventL(g,...valid[g.cash<0?0:rng19(g,g.week)(valid.length)])
+ }
+ checkL(g)
+}
+function afterL(g,w){
+ let o=lifeL(g),a=g.archive[0],t=pressureL[g.d]
+ o.last=g.week
+ if(w>0&&a.title17){
+ o.peak=true;eventL(g,'belt','Your family wants a photo with the belt.',0,['Celebrate together',60,1,12,-3,9],['Take a sponsor call',-230,1,1,5,-2,2])
+ }else if(w<0){
+ let p=o.people.slice(0,3).sort((a,b)=>b.bond-a.bond)[0]
+ o.sat=clamp8(o.sat-(form18(g)>=3?6:2))
+ if(o.peak&&form18(g)>=3&&g.cash<billsL(g)*8){o.fall=true;markL(g,'The Fall From Fame','Three straight losses and less than eight weeks of runway.')}
+ eventL(g,'loss',p.name+' checks in after the loss.',o.people.indexOf(p),['Watch tape together',0,1,6,-4,6],['Take a night alone',0,0,2,-3,0])
+ }else if(g.stage&&g.w-g.aw+g.l-g.al===1)eventL(g,'debut','Your friend made the trip to your pro debut.',2,['Dinner together',40,1,9,-2,8],['Head home',0,0,1,-4,0])
+ if(g.retired14)delete o.pending
+ checkL(g)
+}
+function resolveL(id,i){
+ let g=game,o=lifeL(g),p=o.pending
+ if(!p||p.id!==id||!p.opts[i]||g.phase!=='home'||g.retired14)return
+ let [name,c,d,s,f,b,r]=p.opts[i]
+ if(c>Math.max(0,g.cash))return alert('Not enough cash.')
+ delete o.pending;o.seq++
+ if(c)note8(g,name,-c)
+ if(r)trend8(g,p.publicity?name:'Community activity',r,2)
+ if(p.key==='local'&&i===0)o.good++
+ if(p.key==='shoot'&&i===0&&g.life.deal)g.life.deal.done=true
+ if(p.key==='coach'&&i===0)for(let id of g.fc18.team)g.fc18.bond[id]=Math.min(10,(g.fc18.bond[id]||0)+1)
+ if(p.key==='press'&&i===0){g.fans+=90;if(g.life.rep<40){trend8(g,'Podcast backlash',-2,5);postFeed(g,'Split Desk • opinion','Is '+g.n+' doing too much media this close to a fight?')}}
+ if(p.key==='support')o.help++
+ if(p.publicity)postFeed(g,'City Sports',g.n+' • '+p.title+' '+name+'.',0,true)
+ pass8(g,d);changeL(g,s,f,p.who,b,name+' • '+p.title);checkL(g);draw()
+}
+function inviteL(g){
+ let p=lifeL(g).pending
+ if(!p||g.retired14)return ''
+ return '<article><small>Decision • through W'+p.until+'</small><h3>'+esc(p.title)+'</h3>'+p.opts.map(([n,c,d,s,f,b,r],i)=>btn(n+' · '+d+'d'+(c?' · '+dollarsL(-c):'')+'<br><small>Joy '+signed8(s)+' · Fatigue '+signed8(f)+(b?' · Bond '+signed8(b):'')+(r?' · Rep +'+r:'')+'</small>','resolveL('+p.id+','+i+')')).join('')+'</article>'
+}
+function conflictL(g,c){
+ let o=lifeL(g)
+ if(o.auto||options12().auto||o.nextCamp>g.week||g.retired14)return
+ let i=o.people[4]&&g.week-o.people[4].start>=208?4:o.people[3]?3:1
+ let n=o.people[i].name
+ if(c.weeks===1||c.title||rng19(g,g.week)(4)===0){
+ let cost=2+pressureL[g.d]
+ let yes=confirm(n+' has a family gathering during camp. OK to attend (+6 satisfaction, +7 bond, +'+cost+' fatigue). Cancel to focus on the fight (−3 bond).')
+ o.nextCamp=g.week+12
+ changeL(g,yes?6:-1,yes?cost:0,i,yes?7:-3,(yes?'Attended':'Missed')+' a family gathering during camp')
+ if(!yes&&c.title)markL(g,'The Price of Greatness','Missed a family gathering during title camp.')
+ }
+}
+function toggleL(){
+ let g=game,o=lifeL(g);if(g.retired14||g.phase!=='home')return
+ o.auto=!o.auto;if(o.auto)delete o.pending;draw()
+}
+function recapL(g){
+ let o=lifeL(g),cash=dollarsL(g.cash),fee=billsL(g)
+ return '<article><small>'+esc(homesL[o.home][0])+' / '+ridesL[o.ride][0]+'</small><h2>'+cash+' available</h2><p>Net worth '+dollarsL(worthL(g))+' • '+Math.floor(Math.max(0,g.cash)/fee)+' weeks without income</p><p>Recurring '+dollarsL(fee)+'/wk · ≈ '+dollarsL(Math.round(fee*52/12))+'/month</p><p>Satisfaction '+o.sat+'/100 • Fatigue '+g.life.stress+' • Reputation '+g.life.rep+'</p><progress max=100 value='+o.sat+'></progress><p>Fight earnings '+dollarsL(g.archive.reduce((a,x)=>a+(x.pay14??x.basePay??0),0))+' • Career wear '+Math.round(g.miles14||0)+'/60</p>'+o.people.map(p=>esc(p.name)+' ('+p.role+' · '+p.bond+')').join(' / ')+'</article>'
+}
+function outsideL(g){
+ let o=lifeL(g),l=g.life
+ let h='<section class=outL><h2>Life outside the cage</h2>'+recapL(g)
+ if(!g.retired14){
+ let b=billsL(g),net=jobs[l.job][1]-b
+ h+='<article><small>'+esc(date8(g))+' · Week '+g.week+'</small><h3>'+signed8(net)+' / ordinary week</h3><p>'+esc(jobs[l.job][0])+' • '+dollarsL(jobs[l.job][1])+' pay before costs</p>'+(net<0?'<p>Weekly shortfall. Change jobs or downsize before your next camp.</p>':'')+(o.sat<40?'<p>Running on empty. Use Rest or take a quiet day at home.</p>':'')+'<p>Confidence '+start19(g).mind[0]+' • Composure '+start19(g).mind[1]+'</p></article>'
+ h+=inviteL(g)+btn(o.auto?'Quiet mode on • resume invitations':'Quiet mode • skip invites & camp conflicts','toggleL()')
+ h+='<label>Personal ambition<select onchange="game.outside.goal=+this.value;checkL(game);draw()">'+['90 satisfaction','Save a year of expenses','Reach 95 bond','5 community appearances'].map((s,i)=>'<option value="'+i+'" '+(i===o.goal?'selected':'')+'>'+s+'</option>').join('')+'</select></label>'
+ h+=panel19('Budget & savings','<p>Weekly • Housing '+dollarsL(homesL[o.home][2])+' / transport '+dollarsL(ridesL[o.ride][2])+' / food $75 / gym '+dollarsL(gyms[l.gym].fee)+' / family '+dollarsL(o.people[4]?95:0)+' / overhead '+dollarsL([5,0,10,18,30][g.d])+'</p><p>Last wages '+dollarsL(o.pay)+' • Cash kept counts as savings. Net worth uses resale value.</p>'+btn('Jobs & sponsors','go(10)')+l.ledger.slice(0,8).map(x=>'<p>'+esc(x)+'</p>').join(''))
+ for(let [k,a] of [homesL,ridesL].entries()){
+ let j=k?o.ride:o.home
+ h+=panel19(k?'Transport & resale':'Housing & property','<p>Replace your current asset to receive '+dollarsL(saleL(j,a))+'. '+(k?'Bike or car saves a day on visits. Cars unlock road trips.':'Comfort reduces fatigue on rest weeks. Privacy reduces fan interruptions.')+'</p>'+a.map(([name,price,w,p,r],i)=>i===j?'<p>✓ '+name+'</p>':btn(name+' • '+dollarsL(price)+' / '+dollarsL(w)+' wk'+(k?'':'<br><small>Privacy '+p+'/3 • Recovery +'+r+'</small>'),'ownL('+k+','+i+','+j+')')).join(''))
+ }
+ let locked=o.social>g.week,link=(i,k,n)=>btn(n,'socialL('+i+','+k+','+o.seq+')')
+ h+=panel19('People • '+o.people.length,'<p>One visit each week. Time passes normally. Bonds don’t decay when you take a break.</p>'+(locked?'<p>Free again next week</p>':'')+o.people.map((p,i)=>panel19(p.name+' • '+p.role+' / '+p.bond,'<p>'+p.type+(i>=3?' · Age '+((i===3?25:0)+Math.floor((g.week-p.start)/52)):'')+'</p>'+p.log.map(x=>'<p>'+esc(x)+'</p>').join('')+(locked?'':link(i,0,'Spend time • '+(o.ride>=2?1:2)+'d')+link(i,2,'Call • 1d')+(i<2?link(i,1,'Help with bills • $150 / 1d'):'')+(p.bond<55?link(i,7,'Talk things through • 1d'):'')+(i===3?link(i,6,'Dinner date • $55 / 1d')+(p.role==='Partner'?(p.bond>=80&&g.week-p.start>=12?link(i,4,'Get married • $600 / 3d'):'Marriage • 80 bond and 12 weeks'):!o.people[4]&&p.bond>=85?link(i,5,'Start a family • 3d'):''):'')))).join('')+(!locked&&!o.people[3]&&age17(g)>=18?link(3,3,'Meet Alex • 25 • first date / 1d'):''))
+ h+=panel19('Free time & appearances','<p>Days count toward weekly bills. Vacation pays half wages. Rest and supportive relationships help low satisfaction recover.</p>'+actsL.map(([n,c,d,s,f,r,v],i)=>!openL(g,i)?'<p>'+n+' • needs '+(i===12?'a car':[500,2500,10000][i-9]+' fans')+'</p>':o.cool[i]>g.week?'<p>'+n+' returns W'+o.cool[i]+'</p>':btn(n+' • '+d+'d '+dollarsL(-c)+'<br><small>Joy +'+s+' · Fatigue '+signed8(f)+(v?' · +'+v+' fans':'')+'</small>','actionL('+i+','+o.seq+')')).join(''))
+ }
+ return h+panel19('Personal milestones',Object.entries(o.marks).map(([s,w])=>'<p>W'+w+' • '+esc(s)+'</p>').join('')||'Your first milestone will appear here.')+'<h3>Private journal</h3>'+o.log.map(s=>'<p>'+esc(s)+'</p>').join('')+'</section>'
 }
 
 familiar18()
